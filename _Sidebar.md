@@ -11,7 +11,7 @@
 
 **Hardware**
 * [Architecture](https://github.com/ComThings/PandwaRF/wiki/Hardware-Architecture)
-* [Main Screen](https://github.com/ComThings/PandwaRF/wiki/Hardware-LEDs-IndicationState)
+* [LEDs Indication States](https://github.com/ComThings/PandwaRF/wiki/Hardware-LEDs-Indication-State)
 
 **Support**
 * [FAQ](https://github.com/ComThings/PandwaRF/wiki/Support-FAQ)
