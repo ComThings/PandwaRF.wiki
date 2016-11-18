@@ -16,7 +16,6 @@
 **Support**
 * [FAQ](https://github.com/ComThings/PandwaRF/wiki/Support-FAQ)
 * [Issues] (https://github.com/ComThings/PandwaRF/Support-Issues)
-* [Problems](https://github.com/ComThings/PandwaRF/Support-Problems)
 
 **Gimme moar!**
 * [Media Material](https://github.com/ComThings/PandwaRF/wiki/Media-Material)
