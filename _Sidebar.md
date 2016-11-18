@@ -12,7 +12,7 @@
 * [Main Screen](https://github.com/ComThings/PandwaRF/wiki/Main-Screen)
 * [Navigation Drawer](https://github.com/ComThings/PandwaRF/wiki/Navigation-Drawer)
 * [Preferences](https://github.com/ComThings/PandwaRF/wiki/Preferences)
-* [About AIMSICD](https://github.com/ComThings/PandwaRF/wiki/About-AIMSICD)
+
 
 **Support**
 * [FAQ](https://github.com/ComThings/PandwaRF/wiki/FAQ)
