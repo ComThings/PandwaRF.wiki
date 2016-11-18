@@ -2,7 +2,7 @@
 * [General Overview](https://github.com/ComThings/PandwaRF/wiki/General-Overview)
 * [Technical Overview](https://github.com/ComThings/PandwaRF/wiki/Technical-Overview)
 * [Development Status](https://github.com/ComThings/PandwaRF/wiki/Development-Status)
-* 
+
 **Android Application**
 * [Quick Start](https://github.com/ComThings/PandwaRF/wiki/Android-Quick-Start)
 * [Resources](https://github.com/ComThings/PandwaRF/wiki/Resources)
