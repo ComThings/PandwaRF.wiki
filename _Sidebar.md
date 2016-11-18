@@ -5,19 +5,18 @@
 
 **Android Application**
 * [Quick Start](https://github.com/ComThings/PandwaRF/wiki/Android-Quick-Start)
+* [Main Screen](https://github.com/ComThings/PandwaRF/wiki/Main-Screen)
+* [Navigation Drawer](https://github.com/ComThings/PandwaRF/wiki/Navigation-Drawer)
 * [Resources](https://github.com/ComThings/PandwaRF/wiki/Resources)
 
 **Hardware**
-* [Disclaimer](https://github.com/ComThings/PandwaRF/wiki/Disclaimer)
-* [Main Screen](https://github.com/ComThings/PandwaRF/wiki/Main-Screen)
-* [Navigation Drawer](https://github.com/ComThings/PandwaRF/wiki/Navigation-Drawer)
-* [Preferences](https://github.com/ComThings/PandwaRF/wiki/Preferences)
-
+* [Architecture](https://github.com/ComThings/PandwaRF/wiki/Hardware-Architecture)
+* [Main Screen](https://github.com/ComThings/PandwaRF/wiki/Hardware-LEDs-IndicationState)
 
 **Support**
-* [FAQ](https://github.com/ComThings/PandwaRF/wiki/FAQ)
-* [Issues] (https://github.com/ComThings/PandwaRF/issues)
-* [Problems](https://github.com/ComThings/PandwaRF/blob/development/.github/CONTRIBUTING.md#debugging)
+* [FAQ](https://github.com/ComThings/PandwaRF/wiki/Support-FAQ)
+* [Issues] (https://github.com/ComThings/PandwaRF/Support-Issues)
+* [Problems](https://github.com/ComThings/PandwaRF/Support-Problems)
 
 **Gimme moar!**
 * [Media Material](https://github.com/ComThings/PandwaRF/wiki/Media-Material)
