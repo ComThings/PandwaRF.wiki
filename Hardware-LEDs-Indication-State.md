@@ -4,11 +4,6 @@ LEDs indication states
 PandwaRF Big Rev.D (1.04)
 -------------------------
 
-[BSP indication states](https///developer.nordicsemi.com/nRF51_SDK/nRF51_SDK_v7.x.x/doc/7.2.0/s110/html/a00041.html)
-
-
-LEDs used are 1, 2, 3, 4
-
 |       |                |        |            |            | ISP130301 |                 | CC1111 |            |
 |-------|----------------|--------|------------|------------|-----------|-----------------|--------|------------|
 | Eye   | Android LED id | LED id | BSP LED id | Color      | Pin       | Used for        | Pin    | Used for   |
@@ -42,4 +37,3 @@ LEDs used are 1, 2, 3, 4
 | rfcat Firmware  | Spectrum Analyzer                     |                                              |                             | Blink fast             |
 | rfcat Firmware  | RF Jamming                            |                                              | Blink very fast             |                        |
 
-Cf also [PandwaRF  Battery Charging](pandwarf_battery_charge_leds_indication) for charging / charge complete pins meaning
