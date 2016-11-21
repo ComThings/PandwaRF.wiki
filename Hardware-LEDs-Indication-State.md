@@ -19,27 +19,6 @@ LEDs used are 1, 2, 3, 4
 
 ------------------------------------------------------------------------
 
-| BSP state                             | Nordic PCA10028                                                      | PandwaRF     |
-|---------------------------------------|---------------------------------------------------------------|--------------------------|
-| BSP\_INDICATE\_IDLE                   | All LEDs are off                                              | X                        |
-| BSP\_INDICATE\_SCANNING               | LED 1 is blinking (period 2 sec, duty cycle: 10%)             |                          |
-| BSP\_INDICATE\_ADVERTISING            | LED 1 is blinking (period 2 sec, duty cycle: 10%)             | X                        |
-| BSP\_INDICATE\_ADVERTISING\_WHITELIST | LED 1 is blinking fast (period 1 sec, duty cycle: 20%)        | X                        |
-| BSP\_INDICATE\_ADVERTISING\_SLOW      | LED 1 is blinking slowly (period 4.4 sec, duty cycle: 10%)    |                          |
-| BSP\_INDICATE\_ADVERTISING\_DIRECTED  | LED 1 is blinking very fast (period 0.6 sec, duty cycle: 50%) | WAIT\_CC1111\_CONNECTION |
-| BSP\_INDICATE\_BONDING                | LED 1 is blinking (period 200 msec, duty cycle: 50%)          |                          |
-| BSP\_INDICATE\_CONNECTED              | LED 1 is on                                                   | X                        |
-| BSP\_INDICATE\_SENT\_OK               | LED 2 is inverted for 100 msec                                |                          |
-| BSP\_INDICATE\_SEND\_ERROR            | LED 2 is inverted for 500 msec                                | CC1111\_DIS\_ERROR       |
-| BSP\_INDICATE\_RCV\_OK                | LED 2 is inverted for 100 msec                                |                          |
-| BSP\_INDICATE\_RCV\_ERROR             | LED 2 is inverted for 500 msec                                |                          |
-| BSP\_INDICATE\_FATAL\_ERROR           | All LEDs are on                                               |                          |
-| BSP\_INDICATE\_USER\_STATE\_OFF       | All LEDs are off                                              |                          |
-| BSP\_INDICATE\_USER\_STATE\_0         | LEDs 2, 3, and 4 are off, LED 1 is on                         |                          |
-| BSP\_INDICATE\_USER\_STATE\_1         | LEDs 1, 3, and 4 are off, LED 2 is on                         |                          |
-| BSP\_INDICATE\_USER\_STATE\_2         | LEDs 3 and 4 are off, LEDs 1 and 2 are on                     |                          |
-| BSP\_INDICATE\_USER\_STATE\_3         | All LEDs are on                                               |                          |
-| BSP\_INDICATE\_USER\_STATE\_ON        | All LEDs are on                                               | X                        |
 
 | Mode            | Phase                                 | Blue LED                                     | Green LED                   | Red LED                | Orange LED     |
 |-----------------|---------------------------------------|----------------------------------------------|-----------------------------|------------------------|----------------|
@@ -63,4 +42,4 @@ LEDs used are 1, 2, 3, 4
 | rfcat Firmware  | Spectrum Analyzer                     |                                              |                             | Blink fast             |
 | rfcat Firmware  | RF Jamming                            |                                              | Blink very fast             |                        |
 
-Cf also [Gollum V2 Battery Charging](gollum_v2_battery_charge_leds_indication) for charging / charge complete pins meaning
+Cf also [PandwaRF  Battery Charging](pandwarf_battery_charge_leds_indication) for charging / charge complete pins meaning
