@@ -29,6 +29,7 @@
 * [[Issues | Support-Issues]]
 
 **Gimme moar!**
+* [PandwaRF web site](http://pandwarf.com/)
 * [[Media Material | Media-Material]]
 * [[Press Releases | Press-Releases]]
 * [[Recommendations | Recommendations]]
