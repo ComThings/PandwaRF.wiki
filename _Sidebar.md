@@ -6,7 +6,14 @@
 **Android Application**
 * [Quick Start](https://github.com/ComThings/PandwaRF/wiki/Android-Quick-Start)
 * [Navigation](https://github.com/ComThings/PandwaRF/wiki/Android-Navigation-Drawer)
-* [Navigation](https://github.com/ComThings/PandwaRF/wiki/Android-Navigation-Drawer)
+* [Scan](https://github.com/ComThings/PandwaRF/wiki/Android-Fragment-Scan)
+* [Bus Service](https://github.com/ComThings/PandwaRF/wiki/Android-Fragment-Bus-Service)
+* [Rx/Tx](https://github.com/ComThings/PandwaRF/wiki/Android-Fragment-RX-TX)
+* [Spectrum Analyzer](https://github.com/ComThings/PandwaRF/wiki/Android-Fragment-Spectrum-Analyzer)
+* [RF Power](https://github.com/ComThings/PandwaRF/wiki/Android-Fragment-RF-Power)
+* [RF Brute Force](https://github.com/ComThings/PandwaRF/wiki/Android-Fragment-RF-Brute-Force)
+* [JavaScript](https://github.com/ComThings/PandwaRF/wiki/Android-Fragment-JavaScript)
+* [FW](https://github.com/ComThings/PandwaRF/wiki/Android-Fragment-FW)
 * [God Mode](https://github.com/ComThings/PandwaRF/wiki/Android-God-Mode)
 * [Resources](https://github.com/ComThings/PandwaRF/wiki/Resources)
 
