@@ -9,5 +9,4 @@
 <a href='https://postimg.org/image/p675gzyr1/' target='_blank'><img src='https://s6.postimg.org/p675gzyr1/Pandwa_RF_Logo.png' border='0' alt="PandwaRF Logo"/></a> 
 <a href='https://postimg.org/image/uivzv4mnh/' target='_blank'><img src='https://s6.postimg.org/uivzv4mnh/Pandwa_RF_Shipping_Note.jpg' border='0' alt="PandwaRF Shipping Note"/></a> 
 <a href='https://postimg.org/image/vz7id9pkd/' target='_blank'><img src='https://s6.postimg.org/vz7id9pkd/Pandwa_RF_Sticker.jpg' border='0' alt="PandwaRF Sticker"/></a> 
-<br /><a target='_blank' href='https://postimage.org/index.php?lang=french'>hebergeur d images</a><br /><br />
 <br/><br/>
