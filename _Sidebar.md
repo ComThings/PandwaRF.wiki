@@ -1,7 +1,7 @@
 **Project Information**
-* [[General Overview | General-Overview]]
-* [[Technical Overview | Technical-Overview]]
-* [[Development Status | Development-Status]]
+* [[General Overview | Project-Information-General-Overview]]
+* [[Technical Overview | Project-Information-Technical-Overview]]
+* [[Development Status | Project-Information-Development-Status]]
 
 **Android Application**
 * [[Quick Start | Android-Quick-Start]]
