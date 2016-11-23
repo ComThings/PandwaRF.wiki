@@ -3,6 +3,16 @@ This tab will display some information about the PandwaRF you are connected to.
 * Status: 
     * Connected: BLE Services and characteristics enumeration is ongoing.
     * Ready: BLE enumeration complete. Device ready to use.
+* Device Information: Company/Modem/HW revision
+* Nordic SW Information: this is the BLE chip
+    * Commit Id
+    * Associated SW version
+* CC1111 SW Information: this is the RF chip
+    * Commit Id
+    * Associated FW version
+* Battery level
+* RSSI level
+* Refresh Device Information button: use to force a reading of PandwaRF information, eg. after a FW update.
 
 
 [![PandwaRF_Android_Bus_Fragment_2.png](https://s6.postimg.org/gq7xon06p/Pandwa_RF_Android_Bus_Fragment_2.png)](https://postimg.org/image/8kpvqhbxp/)
