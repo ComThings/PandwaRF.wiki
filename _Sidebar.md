@@ -5,8 +5,9 @@
 
 **Android Application**
 * [Quick Start](https://github.com/ComThings/PandwaRF/wiki/Android-Quick-Start)
-* [Main Screen](https://github.com/ComThings/PandwaRF/wiki/Main-Screen)
-* [Navigation Drawer](https://github.com/ComThings/PandwaRF/wiki/Navigation-Drawer)
+* [Navigation](https://github.com/ComThings/PandwaRF/wiki/Android-Navigation-Drawer)
+* [Navigation](https://github.com/ComThings/PandwaRF/wiki/Android-Navigation-Drawer)
+* [God Mode](https://github.com/ComThings/PandwaRF/wiki/Android-God-Mode)
 * [Resources](https://github.com/ComThings/PandwaRF/wiki/Resources)
 
 **Hardware**
