@@ -1,4 +1,4 @@
-This tab will display some information about the PandwaRF you are connected to.
+This tab will display some information about the PandwaRF you are connected to:
 * 48-bits BLE MAC address
 * Status: 
     * Connected: BLE Services and characteristics enumeration is ongoing.
