@@ -7,12 +7,12 @@ If there is a PandwaRF nearby, you shall have a something like this:
 
 In this snapshot, we can see 2 PandwaRF advertising and available for connection.
 
-Note: You can stop & restart the scanning at any time.
-
 You have 2 options for connection: 
-* "Reconnect if link loss": will automatically attempt to reconnect the dongle if there is a disconnect (eg. due to app going in background).
-* "Connect refreshing the cache": the Android Bluetooth device cache will be cleared before reconnection forcing all BLE services and characteristics to be re-fetched from PandwaRF. Use this option in case you have some spurious disconnections just after you connect the PandwaRF. This option is _in theory_ longer than connecting using the Android cache.
+* **Reconnect if link loss**: will automatically attempt to reconnect the dongle if there is a disconnect (eg. due to app going in background).
+* **Connect refreshing the cache**: the Android Bluetooth device cache will be cleared before reconnection forcing all BLE services and characteristics to be re-fetched from PandwaRF. Use this option in case you have some spurious disconnections just after you connect the PandwaRF. This option is _in theory_ longer than connecting using the Android cache.
 
 Once you have decided which PandwaRF to connect, click on it.
 
-You will be automatically prompted to teh "Bus Service" tab.
+You will be automatically prompted to the "Bus Service" tab.
+
+Note: You can stop & restart the scanning at any time.
