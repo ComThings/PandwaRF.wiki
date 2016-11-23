@@ -23,7 +23,8 @@ Frame Length: you can specifiy the size of the packet the CC1111 transceiver nee
 # Capture and transmit data
 * Sniff button: send capture data order to the PandwaRF dongle, using setup parameters
 * Xmit: button: transmit whatever data is shown below this button, using setup parameters
-
+* Clear: erase RX/TX data buffer (Android side)
+* Display: uncheck if you are not interested in viewing the captured data. The most useless parameter of this app.
 
 
 
