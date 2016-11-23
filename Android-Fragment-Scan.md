@@ -13,6 +13,6 @@ You have 2 options for connection:
 
 Once you have decided which PandwaRF to connect, click on it.
 
-You will be automatically prompted to the [Bus Service tab](https://github.com/ComThings/PandwaRF/wiki/Android-Fragment-Bus-Service).
+You will be automatically prompted to the [[Bus Service tab | Android-Fragment-Bus-Service]].
 
 Note: You can stop & restart the scanning at any time.
