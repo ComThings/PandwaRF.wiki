@@ -15,9 +15,11 @@
 * [[JavaScript | Android-Fragment-JavaScript]]
 * [[FW | Android-Fragment-FW]]
 * [[God Mode | Android-God-Mode]]
-* [[Resources | Resources]]
+* [[Resources | Android-Resources]]
 
 **Linux**
+* [[Quick Start | Linux-Quick-Start]]
+* [[RfCat for PandwaRF | Linux-RfCat-For-PandwaRF]]
 
 **Hardware**
 * [[Architecture | Hardware-Architecture]]
@@ -30,6 +32,6 @@
 
 **Gimme moar!**
 * [PandwaRF web site](http://pandwarf.com/)
-* [[Media Material | Media-Material]]
-* [[Press Releases | Press-Releases]]
-* [[Recommendations | Recommendations]]
+* [[Media Material | More-Media-Material]]
+* [[Press Releases | More-Press-Releases]]
+* [[Recommendations | More-Recommendations]]
