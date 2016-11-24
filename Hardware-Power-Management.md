@@ -23,11 +23,11 @@ In case you need to shut down PandwaRF completely, the only method now is to ope
 
 PandwaRF will shut down completely and will stop advertising.
 
-Warning: in this mode, your smartphone will not be able to discover or connect to your PandwaRF.
+**Warning**: in this mode, your smartphone will not be able to discover or connect to your PandwaRF.
 
 Pressing any of the 5 buttons will wake up the PandwaRF.
 
-Note: we will soon release a new feature allowing to shut down PandwaRF from your smartphone.
+**Note**: we will soon release a new feature allowing to shut down PandwaRF from your smartphone.
 
 
 
