@@ -28,6 +28,15 @@ Frame Length: you can specifiy the size of the packet the CC1111 transceiver nee
 
 
 
+# Details on RF data reception (aka RF sniffing)
+It is important to remember that every RF data you request PandwaRF to capture will then travel to the phone using a Bluetooth Smart (BLE) connection. This connection is relativelly slow and depends on what smartphone you have (cf [[Measuring the throughput of the BLE link between your Android phone and PandwaRF | Android-Fragment-Ble-Perf]]).
+
+So it is important to capture data at a _correct_ rate.
+A _correct_ rate means:
+* not too high as it would be a waste of bandwitdh and might overload the BLE link
+* not too low as it could cause the capture data to be wrong (missing bits due to under-sampling)
+
+
 
 
 
