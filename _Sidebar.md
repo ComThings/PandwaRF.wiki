@@ -39,9 +39,9 @@
 **For developers**
 * [[Scripting with JavaScript | Developer-Scripting-JavaScript]]
 * [[JavaScript Functions Mapping | Developer-JavaScript-Functions-Mapping]]
+* [[Scripting with Python| Developer-Scripting-Python]]
 * [[CC1111 RfCat Commands | Developer-CC1111-RfCat-Commands]]
 * [[BLE Services & Characteristics | Developer-BLE-Services-Characteristics]]
-
 
 
 **Support**
