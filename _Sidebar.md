@@ -14,7 +14,7 @@
 * [[RF Power Amplifiers | Android-Fragment-RF-Power-Amplifiers]]
 * [[RF Brute Force | Android-Fragment-RF-Brute-Force]]
 * [[JavaScript | Android-Fragment-JavaScript]]
-* [[FW Update| Android-Fragment-FW-Update]]
+* [[FW Update | Android-Fragment-FW-Update]]
 * [[God Mode | Android-God-Mode]]
 * [[Resources | Android-Resources]]
 
@@ -34,7 +34,15 @@
 * [[LEDs Indication States | Hardware-LEDs-Indication-State]]
 * [Schematics](https://github.com/ComThings/PandwaRF/tree/master/HW/Schematics/Rev.D%201.60%2006_10_2016)
 * [[Programming | Hardware-Programming]]
-* [[Power Management| Hardware-Power-Management]]
+* [[Power Management | Hardware-Power-Management]]
+
+**For developers**
+* [[Scripting with JavaScript | Developer-Scripting-JavaScript]]
+* [[JavaScript Functions Mapping | Developer-JavaScript-Functions-Mapping]]
+* [[CC1111 RfCat Commands | Developer-CC1111-RfCat-Commands]]
+* [[BLE Services & Characteristics | Developer-BLE-Services-Characteristics]]
+
+
 
 **Support**
 * [[FAQ | Support-FAQ]]
