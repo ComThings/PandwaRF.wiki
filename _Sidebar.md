@@ -34,6 +34,7 @@
 * [[LEDs Indication States | Hardware-LEDs-Indication-State]]
 * [Schematics](https://github.com/ComThings/PandwaRF/tree/master/HW/Schematics/Rev.D%201.60%2006_10_2016)
 * [[Programming | Hardware-Programming]]
+* [[Power Management| Hardware-Power-Management]]
 
 **Support**
 * [[FAQ | Support-FAQ]]
