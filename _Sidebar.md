@@ -3,19 +3,27 @@
 * [[Technical Overview | Project-Information-Technical-Overview]]
 * [[Development Status | Project-Information-Development-Status]]
 
-**Android Application**
+**Android Application (Normal Mode)**
 * [[Quick Start | Android-Quick-Start]]
 * [[Navigation | Android-Navigation-Drawer]]
 * [[Scan | Android-Fragment-Scan]]
 * [[Bus Service | Android-Fragment-Bus-Service]]
 * [[Rx/Tx | Android-Fragment-RX-TX]]
+* [[Rx Data Rate Measurement | Android-Data-Rate-Measurement]]
 * [[Spectrum Analyzer | Android-Fragment-Spectrum-Analyzer]]
-* [[RF Power | Android-Fragment-RF-Power]]
+* [[RF Power Amplifiers | Android-Fragment-RF-Power-Amplifiers]]
 * [[RF Brute Force | Android-Fragment-RF-Brute-Force]]
 * [[JavaScript | Android-Fragment-JavaScript]]
-* [[FW | Android-Fragment-FW]]
+* [[FW Update| Android-Fragment-FW-Update]]
 * [[God Mode | Android-God-Mode]]
 * [[Resources | Android-Resources]]
+
+**Android Application (GodMode)**
+* [[BLE Perf measurement | Android-Fragment-Ble-Perf]]
+* [[CC1111 RF registers direct access | Android-Fragment-CC1111-RF-Registers]]
+* [[BLE Errors | Android-Fragment-BLE_Errors]]
+* [[Bus Service Extended | Android-Fragment-Bus-Service-Extended]]
+* [[BLE Parameters | Android-Fragment-BLE-Parameters]]
 
 **Linux**
 * [[Quick Start | Linux-Quick-Start]]
