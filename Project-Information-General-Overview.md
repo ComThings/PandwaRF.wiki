@@ -1,0 +1,17 @@
+PandwaRF is a RF hacking tool used to:
+
+# Receive
+* Capture any data in ASK/OOK/MSK/2-FSK/GFSK modulation from the 300-928 MHz band
+* Transfer the captured data to your smartphone & save/share it
+* Send the captured data in JSON to your own server for post-processing
+* Write your own scripts or use a provided one
+
+# Transmit
+* Transmit previously captured data or write your own
+* Transmit data from a smartphone or directly from PandwaRF
+* Brute force with a predefined transmission pattern (encoders or devices)
+* Transmit power: +10dBm
+
+# Analyze
+* Visualize the frequency used by any device using the PandwaRF built-in Spectrum Analyzer
+* Directly show the maximum and average RSSI for a specific frequency band
