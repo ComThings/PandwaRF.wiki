@@ -8,7 +8,9 @@ It is based on the well-known RfCat & Yard Stick One tools with the Texas Instru
 
 **Cheaper, simpler, smaller than a SDR.**
  
-[![GollumRF becomes PandwaRF.jpg](https://s6.postimg.org/oz1w3ghbl/Gollum_RF_becomes_Pandwa_RF.jpg)](https://postimg.org/image/kd5rv3vsd/)
+
+<a href='http://pandwarf.com/' target='_blank'><img src='https://s6.postimg.org/oz1w3ghbl/Gollum_RF_becomes_Pandwa_RF.jpg' border='0' alt='GollumRF becomes PandwaRF'/>
+
 
 <a href='https://play.google.com/store/apps/details?id=com.comthings.pandwarf' target='_blank'>
 <img src='https://s6.postimg.org/98gt9ty29/google_play_badge.png' border='0' alt='PandwaRF google-play-badge'/>
