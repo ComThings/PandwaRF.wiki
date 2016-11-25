@@ -1,7 +1,6 @@
 **Warning: this wiki is currently under construction. Please be patient.**
 
 
-
 [PandwaRF](http://pandwarf.com/) ([formerly GollumRF](http://gollumrf.com/news/no-more-gollumrf/)) is a RF analysis tool with a sub-1 GHz wireless transceiver controlled by a smartphone or a PC.
 Its purpose is to capture, display & transmit RF data very easily.
 It can be connected to an Android smartphone using BLE or USB, and to Linux using USB.
@@ -9,8 +8,6 @@ It is based on the well-known RfCat & Yard Stick One tools with the Texas Instru
 
 **Cheaper, simpler, smaller than a SDR.**
  
-![PandwaRF logo](http://gollumrf.com/wp/wp-content/uploads/2016/10/panda-logo_white_ears_final.png)
-
 [![GollumRF becomes PandwaRF.jpg](https://s6.postimg.org/oz1w3ghbl/Gollum_RF_becomes_Pandwa_RF.jpg)](https://postimg.org/image/kd5rv3vsd/)
 
 <a href='https://play.google.com/store/apps/details?id=com.comthings.pandwarf' target='_blank'>
