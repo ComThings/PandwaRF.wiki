@@ -11,6 +11,7 @@ It is based on the well-known RfCat & Yard Stick One tools with the Texas Instru
  
 ![PandwaRF logo](http://gollumrf.com/wp/wp-content/uploads/2016/10/panda-logo_white_ears_final.png)
 
+[![GollumRF becomes PandwaRF.jpg](https://s6.postimg.org/oz1w3ghbl/Gollum_RF_becomes_Pandwa_RF.jpg)](https://postimg.org/image/kd5rv3vsd/)
 
 <a href='https://play.google.com/store/apps/details?id=com.comthings.pandwarf' target='_blank'>
 <img src='https://s6.postimg.org/98gt9ty29/google_play_badge.png' border='0' alt='PandwaRF google-play-badge'/>
