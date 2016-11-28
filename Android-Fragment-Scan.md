@@ -1,7 +1,7 @@
 Before you can use your PandwaRF device, you need to connect it to your smartphone.
 First scan for all nearby PandwaRF devices using the "SCAN" tab of the application.
 
-If there is a PandwaRF nearby, you shall have a something like this:
+If there is a PandwaRF nearby, you will have something like this:
 
 ![Pandwa_RF_Android_Scan](https://s6.postimg.org/6298mwwj5/Pandwa_RF_Android_Scan.png)
 
