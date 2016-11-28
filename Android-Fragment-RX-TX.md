@@ -4,7 +4,7 @@ This tab is used to:
 
 [![PandwaRF_Android_RX_TX_1.png](https://s6.postimg.org/6nt5lwl9t/Pandwa_RF_Android_RX_TX_1.png)](https://postimg.org/image/oqm8d4h4d/)
 
-# Parameters that need to be setup before use
+# Parameters that need to be set up before use
 * Frequency in Hz: range is [300000000, 928000000] Hz
 * Modulation: 2-FSK, GFSK, MSK, ASK, and OOK modulation formats are supported
 * Data rate: do not go higher than 10000 Bits/s if you are doing data capture. If you are doing [[Data Rate Measurement | Android-Data-Rate-Measurement]], you can go as high as 100000 Bits/s
