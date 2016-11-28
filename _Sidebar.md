@@ -17,6 +17,7 @@
 * [[JavaScript | Android-Fragment-JavaScript]]
 * [[FW Update | Android-Fragment-FW-Update]]
 * [[God Mode | Android-God-Mode]]
+* [[USB Connection | Android-USB-Connection]]
 * [[Resources | Android-Resources]]
 
 **Android Application (GodMode)**
