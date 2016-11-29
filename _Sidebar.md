@@ -49,6 +49,7 @@
 **Support**
 * [[FAQ | Support-FAQ]]
 * [[Issues | Support-Issues]]
+* [[Known Issues | Support-Known-Issues]]
 
 **Gimme moar!**
 * [PandwaRF web site](http://pandwarf.com/)
