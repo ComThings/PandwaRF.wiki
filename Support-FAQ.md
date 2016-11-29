@@ -14,3 +14,13 @@ A: This kind of disconnect can occur when:
 * when BLE RSSI level is too low (your phone is too far from PandwaRF). Get closer.
 
 
+***
+Q: How do I power PandwaRF off ?
+
+A: Right now, You don't. PandwaRF enters sleep mode when not connected.
+
+***
+Q: How do I power PandwaRF on ?
+
+A: Cf [[Hardware Power Management | Hardware-Power-Management]]
+
