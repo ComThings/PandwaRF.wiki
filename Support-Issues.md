@@ -1,6 +1,6 @@
 If you have an issue with PandwaRF, before dropping us an email, please check at the FAQ.
 
-If you still have the issue, then please include in your email teh information below:
+If you still have the issue, then please include in your email the information below:
 
 * What is the PandwaRF Android app version you have ?
 * What phone brand & model & Android version ?
