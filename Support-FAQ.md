@@ -1,9 +1,13 @@
 Here are some frequently asked questions:
 
 Q: I try to sniff many RF devices and PandwaRF never see anything. Is it normal ?
+
 A: To sniff you need to know the frequency. It is generally written on the device. Try also the specan page to have an idea of the frequency. Also the modulation needs to be known by PandwaRF. Have a look at the wiki for more details (link on PandwaRF home page)
 
+***
+
 Q: After selecting the PandwaRF in the Scan screen it shows a connected message and shortly after a disconnected message.
+
 A: This kind of disconnect can occur when:
 * there is a bluetooth service or characteristics change. Did you try checking the "Connect & refresh cache" checkbox in **Scan** page ? 
 * when battery is low. Is your PandwaRF charged completely ?
