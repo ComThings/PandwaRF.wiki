@@ -36,3 +36,7 @@
 |           gollumRfSleep                 |           1          |  Sleeps during x microseconds                    |
 |           gollumRfStartRfJamming        |           3          |  Sends a single msg to start frequency jamming         |
 |           gollumRfStopRfJamming         |           0          |  Sends a single msg to stop frequency jamming          |
+
+
+
+To do: add detailled description of parameters
