@@ -4,13 +4,13 @@ LEDs indication states
 PandwaRF Big Rev.D (1.04)
 -------------------------
 
-|       |                |        |            |            | ISP130301 |                 | CC1111 |            |
-|-------|----------------|--------|------------|------------|-----------|-----------------|--------|------------|
-| Eye   | Android LED id | LED id | BSP LED id | Color      | Pin       | Used for        | Pin    | Used for   |
-| Right | 2              | LED_2  | BSP_LED_1  | Orange LED | 2         | Charging status | P1_3   | USB        |
-| Right | 4              | LED_4  | BSP_LED_3  | Blue LED   | 8         | BLE state       | P1_0   | Do not use |
-| Left  | 1              | LED_1  | BSP_LED_0  | Green LED  | 1         | Do not use      | P1_2   | RX/TX      |
-| Left  | 3              | LED_3  | BSP_LED_2  | Red LED    | 0         | Error           | P1_1   | Error      |
+|       |        |            | ISP130301 |                 | CC1111 |            |
+|-------|--------|------------|-----------|-----------------|--------|------------|
+| Eye   | LED id | Color      | Pin       | Used for        | Pin    | Used for   |
+| Right | 2      | Orange LED | 2         | Charging status | P1_3   | USB        |
+| Right | 4      | Blue LED   | 8         | BLE state       | P1_0   | Do not use |
+| Left  | 1      | Green LED  | 1         | Do not use      | P1_2   | RX/TX      |
+| Left  | 3      | Red LED    | 0         | Error           | P1_1   | Error      |
 
 ------------------------------------------------------------------------
 
