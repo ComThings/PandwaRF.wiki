@@ -7,6 +7,7 @@
 **Android Application (Normal Mode)**
 * [[Quick Start | Android-Quick-Start]]
 * [[Navigation | Android-Navigation-Drawer]]
+* [[Navigation on Tablet | Android-Navigation-Drawer-Tablet]]
 * [[Scan | Android-Fragment-Scan]]
 * [[Bus Service | Android-Fragment-Bus-Service]]
 * [[Rx/Tx | Android-Fragment-RX-TX]]
@@ -44,7 +45,6 @@
 * [[Scripting with Python| Developer-Scripting-Python]]
 * [[CC1111 RfCat Commands | Developer-CC1111-RfCat-Commands]]
 * [[BLE Services & Characteristics | Developer-BLE-Services-Characteristics]]
-
 
 **Support**
 * [[FAQ | Support-FAQ]]
