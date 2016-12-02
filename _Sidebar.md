@@ -3,6 +3,7 @@
 * [[General Overview | Project-Information-General-Overview]]
 * [[Technical Overview | Project-Information-Technical-Overview]]
 * [[Development Status | Project-Information-Development-Status]]
+* [[Requirements | Project-Information-Requirements]]
 
 **Android Application (Normal Mode)**
 * [[Quick Start | Android-Quick-Start]]
