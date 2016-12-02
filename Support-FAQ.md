@@ -24,3 +24,9 @@ Q: How do I power PandwaRF on ?
 
 A: Cf [[Hardware Power Management | Hardware-Power-Management]]
 
+***
+Q: How can I know if my phone supports Bluetooth Smart (aka Bluetooth Low Energy) ?
+
+A: We you start PandwaRF application, if you see a message: "This device does not have a Bluetooth Smart feature :-(" it means that your phone doesn't meet the [requirement for BLE connection](Project-Information-Requirements). To double check, install [System Info for Android](https://play.google.com/store/apps/details?id=com.electricsheep.asi&hl=fr) and check in System/Functionnalities and check if you see **android.hardware.bluetooth.le** ?
+
+
