@@ -20,7 +20,7 @@ The PandwaRF dongle contains:
 * Debug connectors & GPIOs
 
 
-# PandwaRF Android application
+# PandwaRF Android app
 
 <a href='https://play.google.com/store/apps/details?id=com.comthings.pandwarf' target='_blank'>
 <img src='https://s6.postimg.org/98gt9ty29/google_play_badge.png' border='0' alt='PandwaRF google-play-badge'/>
