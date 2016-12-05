@@ -5,20 +5,20 @@ This tab is used to:
 [![PandwaRF_Android_RX_TX_1.png](https://s6.postimg.org/6nt5lwl9t/Pandwa_RF_Android_RX_TX_1.png)](https://postimg.org/image/oqm8d4h4d/)
 
 # Parameters that need to be set up before use
-* Frequency in Hz: range is [300000000, 928000000] Hz
+* Frequency in Hz: the range is [300000000, 928000000] Hz
 * Modulation: 2-FSK, GFSK, MSK, ASK, and OOK modulation formats are supported
 * Data rate: do not go higher than 10000 Bits/s if you are doing data capture. If you are doing [[Data Rate Measurement | Android-Data-Rate-Measurement]], you can go as high as 100000 Bits/s
 * Repeat: 0 (no repetition)
-* Desired Payload: Indicate how many bits you want to capture. Capture duration will be : Desired Payload x Data rate seconds
+* Desired Payload: Indicate how many bits you want to capture. The capture duration will be : Desired Payload x Data rate seconds
 * Captured Payload: indicates the number of bits already captured
-Frame Length: you can specifiy the size of the packet the CC1111 transceiver needs to capture before sending it to Android
+Frame Length: you can specifiy the size of the packet that the CC1111 transceiver needs to capture before sending it to Android
 
 # What to do with your captured data
 * Link to button: pressing a button will copy a previously captured data into the PandwaRF internal memory associated to a button (1 to 4 slots)
 * Post to API: you can send the captured data to your own server for processing. Cf. [[RX Data Post Rest API | Android-RX-Data-Post-Rest-API]
 * Save: save captured RX data to Android data storage
 * Load: load RX data from Android data storage
-* Delete all: erases previously save RX data from internal storage. Be carefull if you want to keep some data...
+* Delete all: erases previously saved RX data from internal storage. Be careful if you want to keep some data...
 
 # Capture and transmit data
 * Sniff button: send capture data order to the PandwaRF dongle, using setup parameters
@@ -29,7 +29,7 @@ Frame Length: you can specifiy the size of the packet the CC1111 transceiver nee
 
 
 # Details on RF data reception (aka RF sniffing)
-It is important to remember that every RF data you request PandwaRF to capture will then travel to the phone using a Bluetooth Smart (BLE) connection. This connection is relativelly slow and depends on what smartphone you have (see [[Measuring the throughput of the BLE link between your Android phone and PandwaRF | Android-Fragment-Ble-Perf]]).
+It is important to remember that every RF data you request PandwaRF to capture will then travel to the phone using a Bluetooth Smart (BLE) connection. This connection is relatively slow and depends on what smartphone you have (see [[Measuring the throughput of the BLE link between your Android phone and PandwaRF | Android-Fragment-Ble-Perf]]).
 
 So it is important to capture data at a _correct_ rate.
 A _correct_ rate means:
