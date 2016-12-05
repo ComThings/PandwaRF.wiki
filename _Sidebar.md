@@ -56,7 +56,7 @@
 
 
 **Gimme moar!**
-* [PandwaRF web site](http://pandwarf.com/)
+* [PandwaRF website](http://pandwarf.com/)
 * [[Media Material | More-Media-Material]]
 * [[Press Releases | More-Press-Releases]]
 * [[Recommendations | More-Recommendations]]
