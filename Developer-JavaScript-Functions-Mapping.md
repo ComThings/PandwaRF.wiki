@@ -39,4 +39,4 @@
 
 
 
-To do: add detailled description of parameters
+To do: add detailed description of parameters
