@@ -8,7 +8,7 @@ PandwaRF is composed of 2 elements:
 [![PandwaRF Big   Legend.jpg](https://s6.postimg.org/e3xh4tfap/Pandwa_RF_Big_Legend.jpg)](https://postimg.org/image/vtz5pusvh/)
 
 
-PandwaRF dongle contains:
+The PandwaRF dongle contains:
 * Bluetooth Smart Module ISP130301, based on nRF51
 * CC1111 Low-Power SoC with Sub-1 GHz RF Transceiver
 * 16 Mbit Flash Memory to save custom RF protocols
