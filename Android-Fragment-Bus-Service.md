@@ -15,8 +15,8 @@ This tab will display some information about the PandwaRF you are connected to:
 * Refresh Device Information button: use to force a reading of PandwaRF information, eg. after a FW update.
 * Enable RSSI measurement
 * Enable battery level notification: starts a 30s timer on PandwaRF to measure battery fuel gauge
-* Button pushed notification: allows Android app to receive a notification when a button is pushed on PandwaRF device
-* Enable USB: allow PandwaRF to be enumerated by a USB host (Linux only). Cf [[RfCat for PandwaRF | Linux-RfCat-PandwaRF]]
+* Button pushed notification: allows the Android app to receive a notification when a button is pushed on PandwaRF device
+* Enable USB: allows PandwaRF to be enumerated by a USB host (Linux only). Cf [[RfCat for PandwaRF | Linux-RfCat-PandwaRF]]
 * Disconnect button: used for... guess what ? Yes BLE disconnection.
 
 
