@@ -1,13 +1,13 @@
-Before trying to capture RF data, you need to know what is the data rate of the RF data being sent by your device.
+Before trying to capture RF data, you need to know what the data rate of the RF data being sent by your device is.
 
-# Setup the data rate measurement
+# Set up the data rate measurement
 
-In RX/TX tab:
-* Setup the frequency your device is using to transmit.
+In the RX/TX tab:
+* Set up the frequency your device is using to transmit.
 * Click on the **Measure** button
 * Warning: the data rate which was previously in the "Data rate" Edit Text will be erased.
 
-Note: PandwaRF uses as an internal sampling rate of 100 KBits/s.
+Note: PandwaRF uses an internal sampling rate of 100 KBits/s.
 
 [![PandwaRF_Android_Data_Rate_Meas_Start.png](https://s6.postimg.org/be1xcumr5/Pandwa_RF_Android_Data_Rate_Meas_Start.png)](https://postimg.org/image/6s5t4i17x/)
 
@@ -15,9 +15,9 @@ Note: PandwaRF uses as an internal sampling rate of 100 KBits/s.
 
 # Result of the data rate measurement
 
-* Data capture indication shall display "Data rate meas setup" and the progress bar shall be animated
+* Data capture indication will display "Data rate meas setup" and the progress bar will be animated
 * Force a transmission on the device you want to measure, eg. if it is a remote control, press the button
-* Data rate shall slowly converge to whatever the data rate of your device is, in our case: 1554 Bits/s
+* Data rate will slowly converge to whatever the data rate of your device is, in our case: 1554 Bits/s
 * Note: no RX data will be sent by PandwaRF when doing a Data rate measurement. PandwaRF measures the data rate internally and only sends the results to the Smartphone.
 
 [![PandwaRF_Android_Data_Rate_Meas_End.png](https://s6.postimg.org/7gennfzxt/Pandwa_RF_Android_Data_Rate_Meas_End.png)](https://postimg.org/image/5olosjgkt/)
