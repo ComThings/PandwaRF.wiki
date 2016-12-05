@@ -51,6 +51,9 @@
 * [[FAQ | Support-FAQ]]
 * [[Issues | Support-Issues]]
 * [[Known Issues | Support-Known-Issues]]
+* [Forum](http://pandwarf.boards.net/)
+* [Chat](https://gitter.im/ComThings/Lobby)
+
 
 **Gimme moar!**
 * [PandwaRF web site](http://pandwarf.com/)
