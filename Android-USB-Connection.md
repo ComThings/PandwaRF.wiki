@@ -1,4 +1,4 @@
-We have designed PandwaRF to be connected to a smartphone either using Bluetooth Smart or USB cable.
+We have designed PandwaRF to be connected to a smartphone either using Bluetooth Smart or a USB cable.
 
 To connect using USB, your phone needs to have the USB Host feature.
 
