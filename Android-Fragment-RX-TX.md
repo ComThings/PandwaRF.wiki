@@ -7,7 +7,7 @@ This tab is used to:
 # Parameters that need to be set up before use
 * Frequency in Hz: the range is [300000000, 928000000] Hz
 * Modulation: 2-FSK, GFSK, MSK, ASK, and OOK modulation formats are supported
-* Data rate: do not go higher than 10000 Bits/s if you are doing data capture. If you are doing [[Data Rate Measurement | Android-Data-Rate-Measurement]], you can go as high as 100000 Bits/s
+* Data rate: do not go higher than 10000 Bits/s if you are doing data capture. Remember: it is always better to know the target device data rate. See [[Data Rate Measurement | Android-Data-Rate-Measurement]] for more information.
 * Repeat: 0 (no repetition)
 * Desired Payload: Indicate how many bits you want to capture. The capture duration will be : Desired Payload x Data rate seconds
 * Captured Payload: indicates the number of bits already captured
