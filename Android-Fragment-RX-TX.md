@@ -11,7 +11,7 @@ This tab is used to:
 * Repeat: 0 (no repetition)
 * Desired Payload: Indicate how many bits you want to capture. The capture duration will be : Desired Payload x Data rate seconds
 * Captured Payload: indicates the number of bits already captured
-Frame Length: you can specifiy the size of the packet that the CC1111 transceiver needs to capture before sending it to Android
+* Frame Length: you can specifiy the size of the packet that the CC1111 transceiver needs to capture before sending it to Android
 
 # What to do with your captured data
 * Link to button: pressing a button will copy a previously captured data into the PandwaRF internal memory associated to a button (1 to 4 slots)
