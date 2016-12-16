@@ -54,9 +54,9 @@
 * [Forum](http://pandwarf.boards.net/)
 * [Chat](https://gitter.im/ComThings/Lobby)
 
-
 **Gimme moar!**
 * [PandwaRF website](http://pandwarf.com/)
+* [[App Screenshots | More-App-Screenshots]]
 * [[Media Material | More-Media-Material]]
 * [[Press Releases | More-Press-Releases]]
 * [[Recommendations | More-Recommendations]]
