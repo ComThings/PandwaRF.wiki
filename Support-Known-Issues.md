@@ -10,3 +10,13 @@ Please try to clear your phone Bluetooth device cache.
 
 
 [Google Search: "android clear bluetooth device cache"](https://www.google.fr/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=android%20clear%20bluetooth%20device%20cache)
+
+# OnePlus
+
+
+
+# Samsung Galaxy Sx
+
+
+
+
