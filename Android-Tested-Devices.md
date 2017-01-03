@@ -1,5 +1,5 @@
 The following is a list of devices that PandwaRF has been tested against.
-Please [post a status update on the forum if your phone is (not) working](http://pandwarf.boards.net/board/8/tested-devices) if your phone is not listed here.
+If your phone is not listed here please [post a status update on the forum with status indication (working/not working)](http://pandwarf.boards.net/board/8/tested-devices) 
 
 
 Google
