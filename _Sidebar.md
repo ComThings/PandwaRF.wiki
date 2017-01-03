@@ -21,7 +21,6 @@
 * [[God Mode | Android-God-Mode]]
 * [[USB Connection | Android-USB-Connection]]
 * [[Resources | Android-Resources]]
-* [[Tested Devices | Android-Tested-Devices]]
 
 **Android Application (GodMode)**
 * [[BLE Perf measurement | Android-Fragment-Ble-Perf]]
@@ -50,6 +49,7 @@
 
 **Support**
 * [[FAQ | Support-FAQ]]
+* [[Tested Devices | Android-Tested-Devices]]
 * [[Issues | Support-Issues]]
 * [[Known Issues | Support-Known-Issues]]
 * [Forum](http://pandwarf.boards.net/)
