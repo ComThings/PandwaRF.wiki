@@ -21,6 +21,7 @@
 * [[God Mode | Android-God-Mode]]
 * [[USB Connection | Android-USB-Connection]]
 * [[Resources | Android-Resources]]
+* [[Tested Devices | Android-Tested-Devices]]
 
 **Android Application (GodMode)**
 * [[BLE Perf measurement | Android-Fragment-Ble-Perf]]
