@@ -5,20 +5,20 @@ If your phone is not listed here please [post a status update on the forum](http
 Google
 ------
  * Nexus 4
- * Nexus 5X
+ * Nexus 5X - Android 7.1.1 - API level 25
 
 HTC
 ---
- * Desire 510
+ * Desire 510 - Android 4.4.3 - API level 19
 
 LG
 --
- * G4
+ * G4 - Android 6 - API level 23
 
 Motorola
 --------
- * Moto G
- * Moto E (2nd gen)
+ * Moto G - Android 5.1 - API level 22
+ * Moto E (2nd gen) - Android 6 - API level 23
 
 Samsung
 -------
@@ -27,8 +27,8 @@ Samsung
 
 Asus
 ----
- * ZenPad P023
+ * ZenPad P023 - Android 5.0.2 - API level 21
 
 Archos
 ----
- * 50 Helium+
+ * 50 Helium+ - Android 5.1 - API level 22
