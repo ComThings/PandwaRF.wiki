@@ -4,9 +4,14 @@ Here are some frequently asked questions. If you have a specific question, ask i
 
 # I try to sniff many RF devices and PandwaRF never sees anything. Is it normal ?         
 To sniff you need to know the frequency. It is generally written on the device. Try the specan page too to have an idea of the frequency. Also, the modulation needs to be known by PandwaRF. Have a look at the [[Rx/Tx wiki section| Android-Fragment-RX-TX]] for more details.
-                              
-# After selecting the PandwaRF in the Scan screen it shows a connected message and shortly after a disconnected message.
+         
+# Captured data looks like garbage and seems not related to real data sent by my device
+Check the data rate at which you capture data. If data rate is tool low compared to the device you want to capture, you will have inconsistent data. See [[RX Parameters that need to be set up before use | Android-Fragment-RX-TX#parameters-that-need-to-be-set-up-before-use]]
+                     
+# How can I check that PandwaRF data capture is reliable ?
+A simple test with a [[low cost 433MHz transmitter | (http://www.robotshop.com/eu/fr/tx-rx-433mhz-a-faible-cout-seeedstudio.html?gclid=CMrgn-2aptECFY8V0wodmr4DPg]] and [[low cost signal generator | https://www.amazon.com/Qianson-Function-Generator-Triangle-1Hz-1MHz/dp/B01JHZH3EO/ref=zg_bs_5011665011_4?_encoding=UTF8&psc=1&refRID=Y4SRYQ8KJ4NGBVY2RZBP]] will allow you to send an OOK modulated square signal. According to the Data rate you set in PandwaRF app, you shall see data like 0xAAAAAAAAA... or 0x55555555 or 0xC71C71C7 etc...  
 
+# After selecting the PandwaRF in the Scan screen it shows a connected message and shortly after a disconnected message.
 This kind of disconnect can occur when:
 * there is a bluetooth service or characteristics change. Did you try checking the "Connect & refresh cache" checkbox in **Scan** page ? 
 * when battery is low. Is your PandwaRF charged completely ?
