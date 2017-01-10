@@ -1,4 +1,4 @@
-**Warning: this wiki is currently under construction. Please be patient.**
+Bluetooth Smart (BLE) to Sub-1 GHz module. PandwaRF can be used to bridge any BLE capable smartphone to the world of Sub-1 GHz devices.
 
 [![PandwaRF Big   Full case (for white background).png](https://s6.postimg.org/pf04t6m5t/Pandwa_RF_Big_Full_case_for_white_background.png)](https://postimg.org/image/5ke3726y5/)
 
@@ -15,3 +15,5 @@ It is based on the well-known RfCat & Yard Stick One tools with the Texas Instru
 
 <a href='https://play.google.com/store/apps/details?id=com.comthings.pandwarf' target='_blank'>
 <img src='https://s6.postimg.org/98gt9ty29/google_play_badge.png' border='0' alt='PandwaRF google-play-badge'/>
+
+**Warning: this wiki is currently under construction. Please be patient and ask us if something is missing.**
