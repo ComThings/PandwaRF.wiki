@@ -1,10 +1,6 @@
 [![Join the chat at https://gitter.im/ComThings/Lobby](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/ComThings/Lobby?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 [![Join the forum at http://pandwarf.boards.net/](https://img.shields.io/badge/forum-join-orange.svg)](https://gitter.im/ComThings/Lobby?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
-[![GitHub issues](https://img.shields.io/github/issues/ComThings/PandwaRF.svg)](https://github.com/ComThings/PandwaRF/issues)
-[![GitHub forks](https://img.shields.io/github/forks/ComThings/PandwaRF.svg)](https://github.com/ComThings/PandwaRF/network)
-[![GitHub stars](https://img.shields.io/github/stars/ComThings/PandwaRF.svg)](https://github.com/ComThings/PandwaRF/stargazers)
 [![Twitter Follow](https://img.shields.io/twitter/url/https/github.com/ComThings/PandwaRF.svg?style=social&label=Follow)](https://twitter.com/Pandwa_RF)
-[![Twitter](https://img.shields.io/twitter/url/https/github.com/ComThings/PandwaRF.svg?style=social)](https://twitter.com/intent/tweet?text=Wow:&url=%5Bobject%20Object%5D)
 
 
 Bluetooth Smart (BLE) to Sub-1 GHz module. PandwaRF can be used to bridge any BLE capable smartphone to the world of Sub-1 GHz devices.
