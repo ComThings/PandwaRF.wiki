@@ -1,5 +1,5 @@
-[![Join the chat at https://gitter.im/ComThings/Lobby](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/ComThings/Lobby?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
-[![Join the forum at http://pandwarf.boards.net/](https://img.shields.io/badge/forum-join-orange.svg)](https://gitter.im/ComThings/Lobby?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+[![Join the chat at https://gitter.im/ComThings/Lobby](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/ComThings/Lobby)
+[![Join the forum at http://pandwarf.boards.net/](https://img.shields.io/badge/forum-join-orange.svg)](http://pandwarf.boards.net/)
 [![Twitter Follow](https://img.shields.io/twitter/url/https/github.com/ComThings/PandwaRF.svg?style=social&label=Follow)](https://twitter.com/Pandwa_RF)
 
 
