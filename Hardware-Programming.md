@@ -69,6 +69,7 @@ Used with a [nRF51 Dongle](http://www.nordicsemi.com/eng/Products/nRF51-Dongle) 
 
 Bonus: nRF51 Dongle can also be used by [Wireshark](https://www.wireshark.org/) to sniff and display BLE packets.
 
+[nRF Sniffer User Guide v1.1](http://infocenter.nordicsemi.com/pdf/nRF_Sniffer_UG_v1.1.pdf)
 
 
 ## Flashing
