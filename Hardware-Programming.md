@@ -55,10 +55,16 @@ It is used mainly for trace output from nRF51 microcontroller to host PC Windows
 
 Used with a [nRF51 Dongle](http://www.nordicsemi.com/eng/Products/nRF51-Dongle) to test your device BLE characteristic and services.
 
+### 
+[nRF51 Dongle](http://www.nordicsemi.com/eng/Products/nRF51-Dongle) can be used as a useful and highly cost-effective Bluetooth low energy packet sniffer using Nordic nRF Sniffer software allowing detailed data related to Bluetooth low energy communication to be captured and analyzed. Using the Master Emulator firmware and the Master Control Panel Software it enables setting up of a peer device that you can use to test the connection of your application.
+
+Bonus: nRF51 Dongle can also be used by [Wireshark](https://www.wireshark.org/) to sniff and display BLE packets.
+
+
+
 ## Flashing
 
 [nRFgo Studio](https://www.nordicsemi.com/eng/Products/2.4GHz-RF/nRFgo-Studio) allows you to flash a bootloader or a SoftDevice to your nRF51822 flash memory.
-
 
 
 
