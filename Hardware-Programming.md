@@ -29,13 +29,19 @@ CC1111 can be flashed with [CC-Debugger](http://www.ti.com/tool/CC-DEBUGGER) and
 
 The Nordic Semiconductor nRF51822 is a multiprotocol Bluetooth low energy/2.4 GHz RF System on Chip with 2.4 GHz transceiver and ARM® Cortex-M0 32 bit processor.
 
-PandwaRF nRF51822 can be programmed using 
+PandwaRF nRF51822 can be programmed using either:
+* [Segger  J-Link/J-Trace Debug Probes](https://www.segger.com/jlink-debug-probes.html) or
+* [nRF51 DK single-board development kit](http://www.nordicsemi.com/eng/Products/Bluetooth-low-energy/nRF51822#nrf51sdk). The nRF51 DK board supports programming and debugging of external boards. To debug an external 
+board, connect to the Debug out (P19) connector with a 10 pin cable. 
+
+We have a preference for the nRF51 DK option, as it allows you to also write code for the nRF51822 embedded on this DK, for an unbeatable price (about 50€).
 
 
 ## Resources
 You can find many documentation and source code for nRF51822 here:
 * [nRF51822 resources](http://www.nordicsemi.com/eng/Products/Bluetooth-low-energy/nRF51822)
 * [Nordic Developer Zone](https://devzone.nordicsemi.com/questions/)
+* [Nordic Semiconductor Github page](https://github.com/NordicSemiconductor)
 
 ## Building
 
