@@ -48,7 +48,7 @@ There is a free version with 32KBytes code size limit.
 
 Included in nRF5x-Command-Line-Tools-Win32
 
-[[https://www.segger.com/jlink-rtt.html | Segger J-Link Real Time Transfer]] allows to output information from the target microcontroller as well as sending input to the application at a very high speed without affecting the target's real time behavior.
+[Segger J-Link Real Time Transfer](https://www.segger.com/jlink-rtt.html) allows to output information from the target microcontroller as well as sending input to the application at a very high speed without affecting the target's real time behavior.
 It is used mainly for trace output from nRF51 microcontroller to host PC Windows).
 
 ### Master Control Panel
