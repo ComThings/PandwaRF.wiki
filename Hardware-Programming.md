@@ -5,7 +5,9 @@ The Texas Instruments CC1111 is a Low-Power SoC (System-on-Chip) with 8051 MCU, 
 
 ## Sample source code
 You can find many source code for CC1111 here:
-
+* [CC1110-CC1111 Application notes](http://www.ti.com/product/CC1110-CC1111/technicaldocuments)
+* [RfCat](https://bitbucket.org/atlas0fd00m/rfcat/overview)
+* [TeleMini](http://altusmetrum.org/TeleMini/)
 
 ## Building
 Source code for CC1111 can be built using [SDCC](http://sdcc.sourceforge.net/)
@@ -14,7 +16,10 @@ Source code for CC1111 can be built using [SDCC](http://sdcc.sourceforge.net/)
 CC1111 FW can also be built for test & debug using [IAR Embedded Workbench for 8051 (Windows)](https://www.iar.com/iar-embedded-workbench/8051/)
 
 ## Flashing
-CC1111 can be flashed with [SmartRF Flash Programmer](http://www.ti.com/tool/flash-programmer).
+CC1111 can be flashed with [CC-Debugger](http://www.ti.com/tool/CC-DEBUGGER) and [SmartRF Flash Programmer](http://www.ti.com/tool/flash-programmer).
+
+
+***
 
 
 # Programming the Nordic BLE module
