@@ -6,8 +6,11 @@ The Texas Instruments CC1111 is a Low-Power SoC (System-on-Chip) with 8051 MCU, 
 ## Sample source code
 You can find many source code for CC1111 here:
 * [CC1110-CC1111 Application notes](http://www.ti.com/product/CC1110-CC1111/technicaldocuments)
-* [RfCat](https://bitbucket.org/atlas0fd00m/rfcat/overview)
-* [TeleMini](http://altusmetrum.org/TeleMini/)
+* [Atlas RfCat](https://bitbucket.org/atlas0fd00m/rfcat/overview)
+* [AltOS TeleMini](http://altusmetrum.org/TeleMini/)
+* [Paul's Wasteland](http://paulswasteland.blogspot.fr/2015/01/building-your-own-firmware-for-ciseco.html)
+* [CC1111 Github projects](https://github.com/search?utf8=%E2%9C%93&q=cc1111)
+* and a lot more...
 
 ## Building
 Source code for CC1111 can be built using [SDCC](http://sdcc.sourceforge.net/)
