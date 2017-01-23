@@ -29,5 +29,36 @@ CC1111 can be flashed with [CC-Debugger](http://www.ti.com/tool/CC-DEBUGGER) and
 
 The Nordic Semiconductor nRF51822 is a multiprotocol Bluetooth low energy/2.4 GHz RF System on Chip with 2.4 GHz transceiver and ARM® Cortex-M0 32 bit processor.
 
+PandwaRF nRF51822 can be programmed using 
+
+
+## Resources
+You can find many documentation and source code for nRF51822 here:
+* [nRF51822 resources](http://www.nordicsemi.com/eng/Products/Bluetooth-low-energy/nRF51822)
+* [Nordic Developer Zone](https://devzone.nordicsemi.com/questions/)
+
+## Building
+
+[Keil µVision](http://www2.keil.com/mdk5) is an excellent choice for programming the Cortex-M chips.
+There is a free version with 32KBytes code size limit.
+
+
+## Debugging
+### J-Link RTT Viewer
+
+Included in nRF5x-Command-Line-Tools-Win32
+
+[[https://www.segger.com/jlink-rtt.html | Segger J-Link Real Time Transfer]] allows to output information from the target microcontroller as well as sending input to the application at a very high speed without affecting the target's real time behavior.
+It is used mainly for trace output from nRF51 microcontroller to host PC Windows).
+
+### Master Control Panel
+
+Used with a [nRF51 Dongle](http://www.nordicsemi.com/eng/Products/nRF51-Dongle) to test your device BLE characteristic and services.
+
+## Flashing
+
+[nRFgo Studio](https://www.nordicsemi.com/eng/Products/2.4GHz-RF/nRFgo-Studio) allows you to flash a bootloader or a SoftDevice to your nRF51822 flash memory.
+
+
 
 
