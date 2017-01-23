@@ -35,6 +35,7 @@ PandwaRF nRF51822 can be programmed using either:
 board, connect to the Debug out (P19) connector with a 10 pin cable. 
 
 [![nRF51_DK_debugging_external_boards.jpg](https://s6.postimg.org/a3d3hsqlt/n_RF51_DK_debugging_external_boards.jpg)](https://postimg.org/image/k0o4auy7h/)
+Source: [nRF51 Development Kit User Guide v1.1](http://infocenter.nordicsemi.com/pdf/nRF51_DK_UG_v1.1.pdf)
 
 We have a preference for the nRF51 DK option, as it allows you to also write code for the nRF51822 embedded on this DK, for an unbeatable price (about 50€).
 
