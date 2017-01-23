@@ -1,4 +1,4 @@
-# Programming the CC1111 RF Transceiver
+# CC1111 RF Transceiver
 
 The Texas Instruments CC1111 is a Low-Power SoC (System-on-Chip) with 8051 MCU, Memory, Sub-1 GHz RF Transceiver, and USB Controller.
 
@@ -25,7 +25,7 @@ CC1111 can be flashed with [CC-Debugger](http://www.ti.com/tool/CC-DEBUGGER) and
 ***
 
 
-# Programming the Nordic BLE module
+# Nordic nRF51822 BLE module
 
 The Nordic Semiconductor nRF51822 is a multiprotocol Bluetooth low energy/2.4 GHz RF System on Chip with 2.4 GHz transceiver and ARM® Cortex-M0 32 bit processor.
 
