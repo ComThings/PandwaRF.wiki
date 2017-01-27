@@ -18,6 +18,9 @@ Unexpected BLE disconnect
 # Samsung Galaxy Sx
 Unexpected BLE disconnect
 
+# PandwaRF app cannot find any device when pressing the "Scan" button
+After upgrading to Android version 6.0 Bluetooth Low Energy (BLE) scanning will only work if Location services are enabled on the device.
+Please check that you have enabled your phone GPS.
 
 #Sending data bigger than size 250 may cause the PandwaRF to hang or disconnect
 We are currently working to fix this.
