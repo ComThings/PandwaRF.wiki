@@ -1,6 +1,7 @@
 The following is a list of devices that PandwaRF has been tested against.
 If your phone is not listed here please [post a status update on the forum](http://pandwarf.boards.net/board/8/tested-devices) with status indication (working/not working).
 
+# ComThings Tested Devices
 
 Google
 ------
@@ -32,3 +33,8 @@ Asus
 Archos
 ----
  * 50 Helium+ - Android 5.1 - API level 22
+
+
+# Customer Tested Devices
+
+ * Nexus 10 with CM13 (BLE enabled by CM13, BLE not available on stock rom Android 5.1.1 without rooting and using BLE enabler)
