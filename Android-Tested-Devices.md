@@ -37,4 +37,4 @@ Archos
 
 # Customer Tested Devices
 
- * Nexus 10 with CM13 (BLE enabled by CM13, BLE not available on stock rom Android 5.1.1 without rooting and using BLE enabler)
+ * Nexus 10 with CM13 (BLE enabled by CM13, BLE not available on stock rom Android 5.1.1 without rooting and using BLE enabler). Thanks Sébastien.
