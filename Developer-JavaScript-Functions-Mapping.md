@@ -77,7 +77,8 @@ gollumRfSetFrequency(435000000);
 -------
 
 ## gollumRfSetRfConfigPredefined
-programs the full list of RF parameter in 1 step, using a predefined RF configuration
+programs the full list of RF parameter in 1 step, using a predefined RF configuration.
+TODO: add predefined RF configuration details  
 
 | Parameters | Type | Role |
 |------------|------|------|
@@ -96,21 +97,34 @@ gollumRfSetRfConfigPredefined(0);
 -------
 
 ## gollumRfSetOutputPower
-Sets the CC1111 output power
+Sets the CC1111 'standard' output power
+For more complex power shaping this will need to be done manually.
 
 | Parameters | Type | Role |
 |------------|------|------|
-| AAAAA      | ZZZ  | EEEE |
-| aaa        | ddd  | fff  |
+| power      | unsigned int  | Output power as defined in table below |
+
+| Output Power (dBm) | 315 MHz | 433 MHz | 868 MHz | 915 MHz |
+|--------------------|---------|---------|---------|---------|
+| –30                | 0x12    | 0x12    | 0x03    | 0x03    |
+| –20                | 0x0D    | 0x0E    | 0x0E    | 0x0D    |
+| –15                | 0x1C    | 0x1D    | 0x1E    | 0x1D    |
+| –10                | 0x34    | 0x34    | 0x27    | 0x26    |
+| –5                 | 0x2B    | 0x2C    | 0x8F    | 0x57    |
+| 0                  | 0x51    | 0x60    | 0x50    | 0x8E    |
+| 5                  | 0x85    | 0x84    | 0x84    | 0x83    |
+| 7                  | 0xCB    | 0xC8    | 0xCB    | 0xC7    |
+| 10                 | 0xC2    | 0xC0    | 0xC2    | 0xC0    |
 
 | Return value | Type | Role |
 |--------------|------|------|
-| RRRRR       | TTTTTT  | RTRTRTRT |
+| None       | -  | - |               
 
 
 Usage:  
 ```
-gollumRfSetOutputPower(10);
+gollumRfSetFrequency(433000000);
+gollumRfSetOutputPower(0x60);  // Sets output power to 0dBm
 ```
 
 -------
@@ -120,13 +134,11 @@ Sets the CC1111 Data Rate
 
 | Parameters | Type | Role |
 |------------|------|------|
-| AAAAA      | ZZZ  | EEEE |
-| aaa        | ddd  | fff  |
+| datarate      | unsigned int  | Data rate in bits/s |
 
 | Return value | Type | Role |
 |--------------|------|------|
-| RRRRR       | TTTTTT  | RTRTRTRT |
-
+| None       | -  | - |
 
 Usage:  
 ```
@@ -140,12 +152,19 @@ Sets the CC1111 Modulation
 
 | Parameters | Type | Role |
 |------------|------|------|
-| AAAAA      | ZZZ  | EEEE |
-| aaa        | ddd  | fff  |
+| mod        | unsigned int  | Modulation value  |
+
+| Modulation  | Value |
+|-------------|-------|
+| MOD_2FSK    | 0x00  |
+| MOD_4FSK    | 0x40  |
+| MOD_GFSK    | 0x10  |
+| MOD_ASK_OOK | 0x30  |
+| MOD_MSK     | 0x70  |
 
 | Return value | Type | Role |
 |--------------|------|------|
-| RRRRR       | TTTTTT  | RTRTRTRT |
+| None       | -  | - |
 
 
 Usage:  
@@ -165,23 +184,22 @@ Sets the CC1111 RX filter bandwidth
 
 | Parameters | Type | Role |
 |------------|------|------|
-| AAAAA      | ZZZ  | EEEE |
-| aaa        | ddd  | fff  |
+| bandwidth        | unsigned int (32 bits)  | Bandwidth, in Hz, min 53571  max 812500  |
 
 | Return value | Type | Role |
 |--------------|------|------|
-| RRRRR       | TTTTTT  | RTRTRTRT |
+| None       | -  | - |
 
 
 Usage:  
 ```
-gollumRfSetFilterBandwidth(90);
+gollumRfSetFilterBandwidth(100000);
 ```
 
 -------
 
-## gollumRfSend0
-Sends a data 0 (disabled)   
+## gollumRfSend0 (disabled, do not use)
+Sends a data 0   
 
 | Parameters | Type | Role |
 |------------|------|------|
@@ -190,7 +208,7 @@ Sends a data 0 (disabled)
 
 | Return value | Type | Role |
 |--------------|------|------|
-| RRRRR       | TTTTTT  | RTRTRTRT |
+| None       | -  | - |
 
 
 Usage:  
@@ -200,8 +218,8 @@ Usage:
 
 -------
 
-## gollumRfSend1
-Sends a data 1 (disabled)   
+## gollumRfSend1 (disabled, do not use) 
+Sends a data 1   
 
 | Parameters | Type | Role |
 |------------|------|------|
@@ -209,7 +227,7 @@ Sends a data 1 (disabled)
 
 | Return value | Type | Role |
 |--------------|------|------|
-| RRRRR       | TTTTTT  | RTRTRTRT |
+| None       | -  | - |
 
 
 Usage:  
@@ -219,17 +237,17 @@ Usage:
 
 -------
 
-## gollumRfSendByte
+## gollumRfSendByte (disabled, do not use)
 Sends a data byte    
 
 | Parameters | Type | Role |
 |------------|------|------|
-| AAAAA      | ZZZ  | EEEE |
-| aaa        | ddd  | fff  |
+| data        | unsigned char  | byte to transmit  |
+| duration_us        | unsigned int  | byte duration  |
 
 | Return value | Type | Role |
 |--------------|------|------|
-| RRRRR       | TTTTTT  | RTRTRTRT |
+| None       | -  | - |
 
 
 Usage:  
@@ -240,36 +258,36 @@ Usage:
 -------
 
 ## gollumRfSendStream
-sends an array of data to the CC11xx
+Sends an array of data to the CC11xx
+WARNING: Data is directly sent without conversion.
 
 | Parameters | Type | Role |
 |------------|------|------|
-| AAAAA      | ZZZ  | EEEE |
-| aaa        | ddd  | fff  |
+| data        | Array of unsigned char  | Array of data to send |
 
 | Return value | Type | Role |
 |--------------|------|------|
-| RRRRR       | TTTTTT  | RTRTRTRT |
+| None       | -  | - |
 
 
 Usage:  
 ```
 gollumRfSendStream("test");
+gollumRfSendStream([ 0x80, 0x00, 0x00, 0x00 ]);
 ```
 
 -------
 
-## gollumRfDelay
+## gollumRfDelay (disabled, do not use)
 disabled
 
 | Parameters | Type | Role |
 |------------|------|------|
-| AAAAA      | ZZZ  | EEEE |
-| aaa        | ddd  | fff  |
+| delay      | unsigned int  | duration of the delay (us) |
 
 | Return value | Type | Role |
 |--------------|------|------|
-| RRRRR       | TTTTTT  | RTRTRTRT |
+| None       | -  | - |
 
 
 Usage:  
@@ -302,12 +320,24 @@ sets the led
 
 | Parameters | Type | Role |
 |------------|------|------|
-| AAAAA      | ZZZ  | EEEE |
-| aaa        | ddd  | fff  |
+| led_id      | ZZZ  | id of led |
+| value        | ddd  | value that we will set. 0: OFF, 1: ON  |
+
+
+|       |        |            |
+|-------|--------|------------|
+| Eye   | LED id | Color      |
+| Right | 2      | Orange LED |
+| Right | 4      | Blue LED   |
+| Left  | 1      | Green LED  |
+| Left  | 3      | Red LED    |
+
+Cf [[ Hardware LEDs Indication State | Hardware-LEDs-Indication-State]] for more details about LEDs.
+
 
 | Return value | Type | Role |
 |--------------|------|------|
-| RRRRR       | TTTTTT  | RTRTRTRT |
+| None       | -  | - |
 
 
 Usage:  
@@ -318,16 +348,15 @@ gollumRfSetLed(2, 1); // Set LED 2 to ON
 -------
 
 ## gollumRfCC1111Sleep
-sends a sleep command to the CC1111          
+Sends a sleep command to the CC1111          
 
 | Parameters | Type | Role |
 |------------|------|------|
-| AAAAA      | ZZZ  | EEEE |
-| aaa        | ddd  | fff  |
+| pm        | uint16_t  | C1111 Power Management mode of the sleep (between 0 and 3)  |
 
 | Return value | Type | Role |
 |--------------|------|------|
-| RRRRR       | TTTTTT  | RTRTRTRT |
+| None       | -  | - |
 
 
 Usage:  
@@ -378,12 +407,11 @@ Prints a string to the output console
 
 | Parameters | Type | Role |
 |------------|------|------|
-| AAAAA      | ZZZ  | EEEE |
-| aaa        | ddd  | fff  |
+| str      | String  | string to print on the console of the smartphone |
 
 | Return value | Type | Role |
 |--------------|------|------|
-| RRRRR       | TTTTTT  | RTRTRTRT |
+| None       | -  | - |
 
 
 Usage:  
@@ -414,16 +442,18 @@ gollumRfRxStop();
 -------
 
 ## gollumRfRxSetup
-Configures RX
+Configures PandwaRF for data reception
 
 | Parameters | Type | Role |
 |------------|------|------|
-| AAAAA      | ZZZ  | EEEE |
-| aaa        | ddd  | fff  |
+| freq      | uint32_t  | frequence |
+| modulation        | uint8_t  | modulation. Cf [[ gollumRfSetModulation | Developer-JavaScript-Functions-Mapping#gollumrfsetmodulation]]     |
+| drate        | uint32_t  | Data rate  |
+| flen        | uint8_t  | frame length  |
 
 | Return value | Type | Role |
 |--------------|------|------|
-| RRRRR       | TTTTTT  | RTRTRTRT |
+| None       | -  | - |
 
 
 Usage:  
@@ -438,12 +468,11 @@ Send Tx message over radio interface
 
 | Parameters | Type | Role |
 |------------|------|------|
-| AAAAA      | ZZZ  | EEEE |
-| aaa        | ddd  | fff  |
+| data        | String  | buffer containing data to Transmit  |
 
 | Return value | Type | Role |
 |--------------|------|------|
-| RRRRR       | TTTTTT  | RTRTRTRT |
+| None       | -  | - |
 
 
 Usage:  
@@ -491,8 +520,8 @@ read the radio registers starting at addr (first setting RF state to IDLE, then 
 
 | Parameters | Type | Role |
 |------------|------|------|
-| AAAAA      | ZZZ  | EEEE |
-| aaa        | ddd  | fff  |
+| addr      | uint16_t  | register start address |
+| length        | uint16_t  | number of register to read  |
 
 | Return value | Type | Role |
 |--------------|------|------|
@@ -516,12 +545,12 @@ set the radio register 'addr' to 'data' (first setting RF state to IDLE, then re
 
 | Parameters | Type | Role |
 |------------|------|------|
-| AAAAA      | ZZZ  | EEEE |
-| aaa        | ddd  | fff  |
+| data      | String  | register value to write(array of bytes) |
+| addr        | uint16_t  | register address  |
 
 | Return value | Type | Role |
 |--------------|------|------|
-| RRRRR       | TTTTTT  | RTRTRTRT |
+| None       | -  | - |
 
 
 Usage:  
@@ -558,17 +587,18 @@ Config radio before sending Tx message over radio interface
 
 | Parameters | Type | Role |
 |------------|------|------|
-| AAAAA      | ZZZ  | EEEE |
-| aaa        | ddd  | fff  |
+| freq      | uint32_t  | frequence |
+| modulation        | uint8_t  | modulation. Cf [[ gollumRfSetModulation | Developer-JavaScript-Functions-Mapping#gollumrfsetmodulation]]     |
+| drate        | uint32_t  | Data rate  |
 
 | Return value | Type | Role |
 |--------------|------|------|
-| RRRRR       | TTTTTT  | RTRTRTRT |
+| None       | -  | - |
 
 
 Usage:  
 ```
-gollumRfTxSetup(433913879, 0, 3200);
+gollumRfTxSetup(433913879, 0, 3200); // Transmit on 433MHz at 3200 bits/s using 2-FSK modulation
 ```
 
 -------
@@ -578,23 +608,23 @@ Allocates memory, and fills the given buffer with radio data
 
 | Parameters | Type | Role |
 |------------|------|------|
-| AAAAA      | ZZZ  | EEEE |
-| aaa        | ddd  | fff  |
+| bufsize        | int  | size to allocate to the buffer  |
 
 | Return value | Type | Role |
 |--------------|------|------|
-| RRRRR       | TTTTTT  | RTRTRTRT |
+| None       | -  | - |
 
 
 Usage:  
 ```    
-data = gollumRfRxListen(100); // 100 is the size to allocate to the buffer
+data = gollumRfRxListen(100); // 100 is the size to allocate to the RX buffer
 ```
 
 -------
 
 ## gollumRfSetupConfig
-Init CC1111 configuration structure 
+Initialization of CC1111 configuration structure 
+Shall be done before dongle initialization.
 
 | Parameter | Type | Role |
 |--------------|------|------|
@@ -606,13 +636,16 @@ Init CC1111 configuration structure
   
 Usage:  
 ```
-gollumRfSetupConfig();
+  gollumRfSetupConfig();
+  gollumRfInitDongle();
+  gollumRfSetModulation(mod, invert);
 ```
 
 -------
 
 ## gollumRfInitDongle
-CC1111 init functions      
+Dongle initialization functions.  
+Shall be done after C1111 configuration structure initialization.
 
 | Parameter | Type | Role |
 |--------------|------|------|
@@ -624,7 +657,9 @@ CC1111 init functions
   
 Usage:  
 ```
-gollumRfInitDongle();
+  gollumRfSetupConfig();
+  gollumRfInitDongle();
+  gollumRfSetModulation(mod, invert);
 ```
 
 -------
@@ -634,57 +669,64 @@ Sets the CC1111 max transmit power
 
 | Parameters | Type | Role |
 |------------|------|------|
-| AAAAA      | ZZZ  | EEEE |
-| aaa        | ddd  | fff  |
+| maxpower      | uint8_t  | Max TX power value. Cf. [[ gollumRfSetOutputPower | Developer-JavaScript-Functions-Mapping#gollumrfsetoutputpower]]  |
 
 | Return value | Type | Role |
 |--------------|------|------|
-| RRRRR       | TTTTTT  | RTRTRTRT |
+| None       | -  | - |
 
 
 Usage:  
 ```
-gollumRfSetMaxPower(0);
+gollumRfSetMaxPower(0x0E); // Max TX power is -20dBm
 ```
 
 -------
 
 ## gollumRfXmitAsync
-Asynchronous data send over Rf interface
+Sends Asynchronous data over RF interface
 
 | Parameters | Type | Role |
 |------------|------|------|
-| AAAAA      | ZZZ  | EEEE |
-| aaa        | ddd  | fff  |
+| data_buffer      | String  | EEEE |
+| repeat        | uint16_t  | number of repeat times, CC1111 RF firmware handles repeatition  |
+| offset        | uint16_t  | repeat from byte number |
+| delay        | uint16_t  | 'millis' delay between each send  |
+| transmit_times        | uint16_t  | umber of repeated sends inside this function  |
 
 | Return value | Type | Role |
 |--------------|------|------|
-| RRRRR       | TTTTTT  | RTRTRTRT |
+| None       | -  | - |
 
 
 Usage:  
 ```
-
+  var word = "\xB2\xCB\x2C\xB2\xC8\x00\x00\x00\x00";
+  gollumRfSetupConfig();
+  gollumRfInitDongle();
+  gollumRfSetModulation(mod, invert);
+  gollumRfSetBitRate(rate);
+  gollumRfSetMaxPower(0);
+  gollumRfXmitAsync(word, 10, 0, 0, 1);
 ```
 
 -------
 
 ## gollumRfSleep
-Sleeps during x microseconds  
+Pause the script execution during x microseconds          
 
 | Parameters | Type | Role |
 |------------|------|------|
-| AAAAA      | ZZZ  | EEEE |
-| aaa        | ddd  | fff  |
+| duration_us        | uint32_t  | duration to sleep  | 
 
 | Return value | Type | Role |
 |--------------|------|------|
-| RRRRR       | TTTTTT  | RTRTRTRT |
+| None       | -  | - |
 
 
 Usage:  
 ```
-
+gollumRfSleep(1000 * 1000); // Sleep for 1s
 ```
 
 -------
@@ -694,12 +736,13 @@ Sends a single msg to start frequency jamming
 
 | Parameters | Type | Role |
 |------------|------|------|
-| AAAAA      | ZZZ  | EEEE |
-| aaa        | ddd  | fff  |
+| baseFreq      | uint32_t  | Base frequency in Hz |
+| datarate        | uint32_t  | Data rate for TX in Hz  |
+| mod        | uint16_t  | Modulation  |
 
 | Return value | Type | Role |
 |--------------|------|------|
-| RRRRR       | TTTTTT  | RTRTRTRT |
+| None       | -  | - |
 
 
 Usage:  
