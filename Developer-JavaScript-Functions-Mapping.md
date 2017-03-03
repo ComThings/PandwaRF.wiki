@@ -1,7 +1,7 @@
 
 | JavaScript Function                     | Number of parameters | Description                           |
 |-----------------------------------------|----------------------|---------------------------------------|
-| gollumOpen                              |           0          |  opens the communication path to CC11xx and power it up |
+| [[ gollumOpen |gollumOpen]]                             |           0          |  opens the communication path to CC11xx and power it up |
 |           gollumClose                   |           0          |  closes the communication path to CC11xx and power it down|
 |           gollumRfResetRadioChip        |           0          |  SW reset of CC1111|
 |           gollumRfSetFrequency          |           1          |  programs a frequency into CC1111|
@@ -38,5 +38,12 @@
 |           gollumRfStopRfJamming         |           0          |  Sends a single msg to stop frequency jamming          |
 
 
+## gollumOpen
+opens the communication path to CC11xx and power it up
+
+| Parameters | Type | Role |
+|------------|------|------|
+| AAAAA      | ZZZ  | EEEE |
+| aaa        | ddd  | fff  |
 
 To do: add detailed description of parameters
