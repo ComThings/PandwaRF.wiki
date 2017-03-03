@@ -2,7 +2,7 @@
 | JavaScript Function                     | Description                           |
 |-----------------------------------------|---------------------------------------|
 | [[ gollumRfResetRadioChip | Developer-JavaScript-Functions-Mapping#gollumrfresetradiochip]]               |  SW reset of CC1111|
-| [[ gollumRfSetFrequency | Developer-JavaScript-Functions-Mapping#gollumrfsetfrequency]]                   |  Programs a frequency into CC1111|
+| [[ gollumRfSetFrequency | Developer-JavaScript-Functions-Mapping#gollumrfsetfrequency]]                   |  Sets the TX/RX frequency of CC1111|
 | [[ gollumRfSetRfConfigPredefined | Developer-JavaScript-Functions-Mapping#gollumrfsetrfconfigpredefined]] |  Programs the full list of RF parameter in 1 step, using a	predefined RF configuration|
 | [[ gollumRfSetOutputPower | Developer-JavaScript-Functions-Mapping#gollumrfsetoutputpower]]               |  Sets the CC1111 output power         |
 | [[ gollumRfSetBitRate | Developer-JavaScript-Functions-Mapping#gollumrfsetbitrate]]                       |  Sets the CC1111 Data Rate             |
@@ -57,7 +57,7 @@ gollumRfResetRadioChip();
 -------
 
 ## gollumRfSetFrequency
-Programs a frequency into CC1111
+Sets the TX/RX frequency of CC1111
 
 | Parameters | Type | Role |
 |------------|------|------|
