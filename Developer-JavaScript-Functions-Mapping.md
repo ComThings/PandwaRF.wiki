@@ -1,15 +1,27 @@
 
+# Initialization
+
 | JavaScript Function                     | Description                           |
 |-----------------------------------------|---------------------------------------|
 | [[ gollumRfSetRfConfigPredefined | Developer-JavaScript-Functions-Mapping#gollumrfsetrfconfigpredefined]] |  Programs the full list of RF parameter in 1 step, using a	predefined RF configuration|
 | [[ gollumRfSetupConfig | Developer-JavaScript-Functions-Mapping#gollumrfsetupconfig]]                     |  Init CC1111 configuration structure             |
 | [[ gollumRfInitDongle | Developer-JavaScript-Functions-Mapping#gollumrfinitdongle]]                       |  CC1111 init functions              |
+
+# Setup
+
+| JavaScript Function                     | Description                           |
+|-----------------------------------------|---------------------------------------|
 | [[ gollumRfSetFrequency | Developer-JavaScript-Functions-Mapping#gollumrfsetfrequency]]                   |  Sets the TX/RX frequency of CC1111|
 | [[ gollumRfSetOutputPower | Developer-JavaScript-Functions-Mapping#gollumrfsetoutputpower]]               |  Sets the CC1111 output power         |
 | [[ gollumRfSetBitRate | Developer-JavaScript-Functions-Mapping#gollumrfsetbitrate]]                       |  Sets the CC1111 Data Rate             |
 | [[ gollumRfSetModulation | Developer-JavaScript-Functions-Mapping#gollumrfsetmodulation]]                 |  Sets the CC1111 Modulation           |
 | [[ gollumRfSetFilterBandwidth | Developer-JavaScript-Functions-Mapping#gollumrfsetfilterbandwidth]]       |  Sets the CC1111 RX filter bandwidth     |
 | [[ gollumRfSetMaxPower | Developer-JavaScript-Functions-Mapping#gollumrfsetmaxpower]]                     |  Sets the CC1111 max transmit power            |
+
+# Transmission
+
+| JavaScript Function                     | Description                           |
+|-----------------------------------------|---------------------------------------|
 | [[ gollumRfTxFlush | Developer-JavaScript-Functions-Mapping#gollumrftxflush]]                             |  Flushes the TX FIFO                 |
 | [[ gollumRfTxSetup | Developer-JavaScript-Functions-Mapping#gollumrftxsetup]]                             |  Config radio before sending Tx message over radio interface                 |
 | [[ gollumRfSend0 | Developer-JavaScript-Functions-Mapping#gollumrfsend0]]                                 |  Sends a data 0 (disabled)                   |
@@ -20,25 +32,35 @@
 | [[ gollumRfXmitAsync | Developer-JavaScript-Functions-Mapping#gollumrfxmitasync]]                         |  Asynchronous data send over Rf interface               |
 | [[ gollumRfStartRfJamming | Developer-JavaScript-Functions-Mapping#gollumrfstartrfjamming]]               |  Sends a single msg to start frequency jamming         |
 | [[ gollumRfStopRfJamming | Developer-JavaScript-Functions-Mapping#gollumrfstoprfjamming]]                 |  Sends a single msg to stop frequency jamming          |
+
+# Reception
+
+| JavaScript Function                     | Description                           |
+|-----------------------------------------|---------------------------------------|
 | [[ gollumRfRxSetup | Developer-JavaScript-Functions-Mapping#gollumrfrxsetup]]                             |  Configures RX                 |
 | [[ gollumRfRxListen | Developer-JavaScript-Functions-Mapping#gollumrfrxlisten]]                           |  Allocates memory, and fills the given buffer with radio data                |
 | [[ gollumRfRxStop | Developer-JavaScript-Functions-Mapping#gollumrfrxstop]]                               |  Stops RX data reception |
-| [[ gollumRfSetLed | Developer-JavaScript-Functions-Mapping#gollumrfsetled]]                               |  Sets the led                   |
+
+# CC1111
+
+| JavaScript Function                     | Description                           |
+|-----------------------------------------|---------------------------------------|
+| [[ gollumGetCC1111RfRegisters | Developer-JavaScript-Functions-Mapping#gollumgetcc1111rfregisters]]       |  Returns the names and values of CC1111 registers  |
+| [[ gollumRfRegisterRead | Developer-JavaScript-Functions-Mapping#gollumrfregisterread]]                   |  Read the radio registers starting at addr (first setting RF state to IDLE, then returning to RX/TX)            |
+| [[ gollumRfRegisterWrite | Developer-JavaScript-Functions-Mapping#gollumrfregisterwrite]]                 |  Set the radio register 'addr' to 'data' (first setting RF state to IDLE, then returning to RX/TX)           |
 | [[ gollumRfCC1111Sleep | Developer-JavaScript-Functions-Mapping#gollumrfcc1111sleep]]                     |  Sends a sleep command to the CC1111             |
-| [[ gollumRfGetBuildType | Developer-JavaScript-Functions-Mapping#gollumrfgetbuildtype]]                   |  Return the build type of the dongle           |
+| [[ gollumRfGetBuildType | Developer-JavaScript-Functions-Mapping#gollumrfgetbuildtype]]                   |  Return the CC1111 build type of the dongle           |
+| [[ gollumRfResetRadioChip | Developer-JavaScript-Functions-Mapping#gollumrfresetradiochip]]               |  SW reset of CC1111|
+
+# System
+
+| JavaScript Function                     | Description                           |
+|-----------------------------------------|---------------------------------------|
+| [[ gollumRfSetLed | Developer-JavaScript-Functions-Mapping#gollumrfsetled]]                               |  Sets the led                   |
 | [[ gollumRfPing | Developer-JavaScript-Functions-Mapping#gollumrfping]]                                   |  Sends a ping in order to get an alive response                     |
 | [[ gollumPrint | Developer-JavaScript-Functions-Mapping#gollumprint]]                                     |  Prints a string to the output console             |
 | [[ gollumRfDelay | Developer-JavaScript-Functions-Mapping#gollumrfdelay]]                                 |  Disabled                    |
 | [[ gollumRfSleep | Developer-JavaScript-Functions-Mapping#gollumrfsleep]]                                 |  Pause during x microseconds                    |              
-| [[ gollumGetCC1111RfRegisters | Developer-JavaScript-Functions-Mapping#gollumgetcc1111rfregisters]]       |  Returns the names and values of CC1111 registers  |
-| [[ gollumRfRegisterRead | Developer-JavaScript-Functions-Mapping#gollumrfregisterread]]                   |  Read the radio registers starting at addr (first setting RF state to IDLE, then returning to RX/TX)            |
-| [[ gollumRfRegisterWrite | Developer-JavaScript-Functions-Mapping#gollumrfregisterwrite]]                 |  Set the radio register 'addr' to 'data' (first setting RF state to IDLE, then returning to RX/TX)           |
-| [[ gollumRfResetRadioChip | Developer-JavaScript-Functions-Mapping#gollumrfresetradiochip]]               |  SW reset of CC1111|
-
-
-
-
-
 
 
 
