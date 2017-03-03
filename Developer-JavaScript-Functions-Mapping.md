@@ -40,8 +40,10 @@
 
 ## gollumRfResetRadioChip
 SW reset of CC1111
-
-Parameter: None  
+ 
+| Parameter | Type | Role |
+|--------------|------|------|
+| None       | -  | - |
 
 | Return value | Type | Role |
 |--------------|------|------|
@@ -280,8 +282,14 @@ gollumRfDelay(100);
 ## gollumRfTxFlush
 flushes the TX FIFO 
 
-Parameter: None  
-Return value: None  
+| Parameter | Type | Role |
+|--------------|------|------|
+| None       | -  | - |  
+
+| Return value | Type | Role |
+|--------------|------|------|
+| None       | -  | - |
+  
 Usage:  
 ```
 gollumRfTxFlush();
@@ -332,7 +340,9 @@ gollumRfCC1111Sleep(3); // Enters PM mode 3
 ## gollumRfGetBuildType
 Return the build type of the dongle 
 
-Parameter: None  
+| Parameter | Type | Role |
+|--------------|------|------|
+| None       | -  | - |  
 
 | Return value | Type | Role |
 |--------------|------|------|
@@ -348,8 +358,14 @@ gollumPrint("Build type is: " + gollumRfGetBuildType());
 ## gollumRfPing
 sends a ping in order to get an alive response    
 
-Parameter: None  
-Return value: None  
+| Parameter | Type | Role |
+|--------------|------|------|
+| None       | -  | - |  
+
+| Return value | Type | Role |
+|--------------|------|------|
+| None       | -  | - |
+  
 Usage:  
 ```
 gollumRfPing();
@@ -382,8 +398,14 @@ var a = gollumRfGetBuildType();
 ## gollumRfRxStop
 stops RX data reception 
 
-Parameter: None  
-Return value: None  
+| Parameter | Type | Role |
+|--------------|------|------|
+| None       | -  | - |  
+
+| Return value | Type | Role |
+|--------------|------|------|
+| None       | -  | - |
+  
 Usage:  
 ```
 gollumRfRxStop();
@@ -442,7 +464,9 @@ Usage:
 ## gollumGetCC1111RfRegisters
 Returns the names and values of cc1111 registers  
 
-Parameter: None  
+| Parameter | Type | Role |
+|--------------|------|------|
+| None       | -  | - |  
 
 | Return value | Type | Role |
 |--------------|------|------|
@@ -572,8 +596,14 @@ data = gollumRfRxListen(100); // 100 is the size to allocate to the buffer
 ## gollumRfSetupConfig
 Init CC1111 configuration structure 
 
-Parameter: None  
-Return value: None  
+| Parameter | Type | Role |
+|--------------|------|------|
+| None       | -  | - |  
+
+| Return value | Type | Role |
+|--------------|------|------|
+| None       | -  | - |
+  
 Usage:  
 ```
 gollumRfSetupConfig();
@@ -584,8 +614,14 @@ gollumRfSetupConfig();
 ## gollumRfInitDongle
 CC1111 init functions      
 
-Parameter: None  
-Return value: None  
+| Parameter | Type | Role |
+|--------------|------|------|
+| None       | -  | - |  
+
+| Return value | Type | Role |
+|--------------|------|------|
+| None       | -  | - |
+  
 Usage:  
 ```
 gollumRfInitDongle();
@@ -686,8 +722,14 @@ Usage:
 ## gollumRfStopRfJamming
 Sends a single msg to stop frequency jamming
 
-Parameter: None  
-Return value: None  
+| Parameter | Type | Role |
+|--------------|------|------|
+| None       | -  | - |  
+
+| Return value | Type | Role |
+|--------------|------|------|
+| None       | -  | - |
+  
 Usage:  
 ```
  var baseFreq = 434000000;
