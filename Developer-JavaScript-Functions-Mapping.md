@@ -1,3 +1,4 @@
+# Summary
 
 | JavaScript Function                     | Description                           |
 |-----------------------------------------|---------------------------------------|
@@ -37,8 +38,9 @@
 | [[ gollumRfStartRfJamming | Developer-JavaScript-Functions-Mapping#gollumrfstartrfjamming]]               |  Sends a single msg to start frequency jamming         |
 | [[ gollumRfStopRfJamming | Developer-JavaScript-Functions-Mapping#gollumrfstoprfjamming]]                 |  Sends a single msg to stop frequency jamming          |
 
+***
 
-
+# Detailled description
 
 ## gollumOpen
 Opens the communication path to CC11xx and power it up
