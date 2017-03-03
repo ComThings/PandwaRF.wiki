@@ -1,7 +1,6 @@
 
 | JavaScript Function                     | Description                           |
 |-----------------------------------------|---------------------------------------|
-
 | [[ gollumRfSetRfConfigPredefined | Developer-JavaScript-Functions-Mapping#gollumrfsetrfconfigpredefined]] |  Programs the full list of RF parameter in 1 step, using a	predefined RF configuration|
 | [[ gollumRfSetupConfig | Developer-JavaScript-Functions-Mapping#gollumrfsetupconfig]]                     |  Init CC1111 configuration structure             |
 | [[ gollumRfInitDongle | Developer-JavaScript-Functions-Mapping#gollumrfinitdongle]]                       |  CC1111 init functions              |
