@@ -1,9 +1,6 @@
-# Summary
 
 | JavaScript Function                     | Description                           |
 |-----------------------------------------|---------------------------------------|
-| [[ gollumOpen | Developer-JavaScript-Functions-Mapping#gollumopen]]                                       |  opens the communication path to CC11xx and power it up |
-| [[ gollumClose | Developer-JavaScript-Functions-Mapping#gollumclose]]                                     |  closes the communication path to CC11xx and power it down|
 | [[ gollumRfResetRadioChip | Developer-JavaScript-Functions-Mapping#gollumrfresetradiochip]]               |  SW reset of CC1111|
 | [[ gollumRfSetFrequency | Developer-JavaScript-Functions-Mapping#gollumrfsetfrequency]]                   |  programs a frequency into CC1111|
 | [[ gollumRfSetRfConfigPredefined | Developer-JavaScript-Functions-Mapping#gollumrfsetrfconfigpredefined]] |  programs the full list of RF parameter in 1 step, using a	predefined RF configuration|
@@ -38,31 +35,6 @@
 | [[ gollumRfStartRfJamming | Developer-JavaScript-Functions-Mapping#gollumrfstartrfjamming]]               |  Sends a single msg to start frequency jamming         |
 | [[ gollumRfStopRfJamming | Developer-JavaScript-Functions-Mapping#gollumrfstoprfjamming]]                 |  Sends a single msg to stop frequency jamming          |
 
-***
-
-# Detailled description
-
-## gollumOpen
-Opens the communication path to CC11xx and power it up
-
-Parameter: None  
-Return value: None  
-Usage:  
-```
-
-```
-
--------
-
-## gollumClose
-closes the communication path to CC11xx and power it down
-
-Parameter: None  
-Return value: None  
-Usage:  
-```
-
-```
 
 -------
 
@@ -70,10 +42,14 @@ Usage:
 SW reset of CC1111
 
 Parameter: None  
-Return value: None  
+
+| Return value | Type | Role |
+|--------------|------|------|
+| None       | -  | - |
+
 Usage:  
 ```
-
+gollumRfResetRadioChip();     
 ```
 
 -------
@@ -83,18 +59,17 @@ programs a frequency into CC1111
 
 | Parameters | Type | Role |
 |------------|------|------|
-| AAAAA      | ZZZ  | EEEE |
-| aaa        | ddd  | fff  |
+| freq      | unsigned int  | Frequency in Hz |
 
 
 | Return value | Type | Role |
 |--------------|------|------|
-| RRRRR       | TTTTTT  | RTRTRTRT |
+| None       | -  | - |
 
 
 Usage:  
 ```
-
+gollumRfSetFrequency(435000000);
 ```
 
 -------
@@ -104,17 +79,16 @@ programs the full list of RF parameter in 1 step, using a predefined RF configur
 
 | Parameters | Type | Role |
 |------------|------|------|
-| AAAAA      | ZZZ  | EEEE |
-| aaa        | ddd  | fff  |
+| configId      | unsigned int  | Id of the predefined RF configuration to use |
 
 | Return value | Type | Role |
 |--------------|------|------|
-| RRRRR       | TTTTTT  | RTRTRTRT |
+| None       | -  | - |
 
 
 Usage:  
 ```
-
+gollumRfSetRfConfigPredefined(0);
 ```
 
 -------
@@ -134,7 +108,7 @@ Sets the CC1111 output power
 
 Usage:  
 ```
-
+gollumRfSetOutputPower(10);
 ```
 
 -------
@@ -154,7 +128,7 @@ Sets the CC1111 Data Rate
 
 Usage:  
 ```
-
+gollumRfSetBitRate(2500);
 ```
 
 -------
@@ -174,7 +148,12 @@ Sets the CC1111 Modulation
 
 Usage:  
 ```
-
+  //MOD_2FSK = 0x00
+  //MOD_4FSK = 0x40
+  //MOD_GFSK = 0x10
+  //MOD_ASK_OOK = 0x30
+  //MOD_MSK = 0x70
+  gollumRfSetModulation(0x30);
 ```
 
 -------
@@ -194,7 +173,7 @@ Sets the CC1111 RX filter bandwidth
 
 Usage:  
 ```
-
+gollumRfSetFilterBandwidth(90);
 ```
 
 -------
@@ -204,8 +183,8 @@ Sends a data 0 (disabled)
 
 | Parameters | Type | Role |
 |------------|------|------|
-| AAAAA      | ZZZ  | EEEE |
-| aaa        | ddd  | fff  |
+| duration      | int  | duration of the data (us) |
+
 
 | Return value | Type | Role |
 |--------------|------|------|
@@ -224,8 +203,7 @@ Sends a data 1 (disabled)
 
 | Parameters | Type | Role |
 |------------|------|------|
-| AAAAA      | ZZZ  | EEEE |
-| aaa        | ddd  | fff  |
+| duration      | int  | duration of the data (us) |
 
 | Return value | Type | Role |
 |--------------|------|------|
@@ -274,7 +252,7 @@ sends an array of data to the CC11xx
 
 Usage:  
 ```
-
+gollumRfSendStream("test");
 ```
 
 -------
@@ -294,7 +272,7 @@ disabled
 
 Usage:  
 ```
-
+gollumRfDelay(100);
 ```
 
 -------
@@ -306,7 +284,7 @@ Parameter: None
 Return value: None  
 Usage:  
 ```
-
+gollumRfTxFlush();
 ```
 
 -------
@@ -326,7 +304,7 @@ sets the led
 
 Usage:  
 ```
-
+gollumRfSetLed(2, 1); // Set LED 2 to ON
 ```
 
 -------
@@ -346,19 +324,23 @@ sends a sleep command to the CC1111
 
 Usage:  
 ```
-
+gollumRfCC1111Sleep(3); // Enters PM mode 3
 ```
 
 -------
 
 ## gollumRfGetBuildType
-return the build type of the dongle 
+Return the build type of the dongle 
 
 Parameter: None  
-Return value: None  
+
+| Return value | Type | Role |
+|--------------|------|------|
+| BuildType       | String  | build type of the dongle |
+
 Usage:  
 ```
-
+gollumPrint("Build type is: " + gollumRfGetBuildType());
 ```
 
 -------
@@ -370,7 +352,7 @@ Parameter: None
 Return value: None  
 Usage:  
 ```
-
+gollumRfPing();
 ```
 
 -------
@@ -390,7 +372,9 @@ Prints a string to the output console
 
 Usage:  
 ```
+var a = gollumRfGetBuildType();
 
+	gollumPrint("Build version is: " + a);
 ```
 
 -------
@@ -402,7 +386,7 @@ Parameter: None
 Return value: None  
 Usage:  
 ```
-
+gollumRfRxStop();
 ```
 
 -------
@@ -422,7 +406,7 @@ Configures RX
 
 Usage:  
 ```
-
+gollumRfRxSetup(433913879, 0, 3200, 50);
 ```
 
 -------
@@ -442,7 +426,15 @@ Send Tx message over radio interface
 
 Usage:  
 ```
+  var string = "\x88\x8e\x88";
+  var size = 20;
+  var freq = 433920000;
+  var mod = 0x30;
+  var drate = 3200;
 
+  gollumRfTxSetup(freq, mod, drate);
+
+  gollumRfTxSend("" + string);
 ```
 
 -------
@@ -451,7 +443,12 @@ Usage:
 Returns the names and values of cc1111 registers  
 
 Parameter: None  
-Return value: None  
+
+| Return value | Type | Role |
+|--------------|------|------|
+| data[0]       | String[]  | Register Names |
+| data[1]       | String[]  | Register Values |
+
 Usage:                
 ```
 var values, names, i;
@@ -475,12 +472,17 @@ read the radio registers starting at addr (first setting RF state to IDLE, then 
 
 | Return value | Type | Role |
 |--------------|------|------|
-| RRRRR       | TTTTTT  | RTRTRTRT |
+| Object array       | Object array  | object containing the data read |
 
 
 Usage:  
 ```
-
+  var s = gollumRfRegisterRead(0xDF01, 5); // we start to read registers a "0xDF01",
+                                           // and we finally read 5 registers
+  var i;
+  for(i = 0; i < s.length; i++){
+    gollumPrint("Value read - "+ s[i].toString(16));
+  }
 ```
 
 -------
@@ -500,7 +502,29 @@ set the radio register 'addr' to 'data' (first setting RF state to IDLE, then re
 
 Usage:  
 ```
+  gollumPrint("---------- Before writting registers --------- ");
+  var before =
+      gollumRfRegisterRead(0xDF01, 5); // we start to read registers a "0xDF01",
+                                       // and we finally read 5 registers
 
+  for (var z = 0; z < before.length; z++) {
+    gollumPrint("Value read - " + before[z].toString(16));
+  }
+
+  var values = [ 0xAB, 0xEF, 0xFF ]; // values in hexa
+
+  gollumRfRegisterWrite(values, 0xDF01); // we start to write a value at
+                                         // register which has address "0xDF01",
+                                         // We write in 3 registers
+
+  gollumPrint("---------- After writting registers --------- ");
+  var after =
+      gollumRfRegisterRead(0xDF01, 5); // we start to read registers a "0xDF01",
+                                       // and we finally read 5 registers
+
+  for (var i = 0; i < after.length; i++) {
+    gollumPrint("Value read - " + after[i].toString(16));
+  }
 ```
 
 -------
@@ -520,7 +544,7 @@ Config radio before sending Tx message over radio interface
 
 Usage:  
 ```
-
+gollumRfTxSetup(433913879, 0, 3200);
 ```
 
 -------
@@ -539,8 +563,8 @@ Allocates memory, and fills the given buffer with radio data
 
 
 Usage:  
-```
-
+```    
+data = gollumRfRxListen(100); // 100 is the size to allocate to the buffer
 ```
 
 -------
@@ -552,7 +576,7 @@ Parameter: None
 Return value: None  
 Usage:  
 ```
-
+gollumRfSetupConfig();
 ```
 
 -------
@@ -564,7 +588,7 @@ Parameter: None
 Return value: None  
 Usage:  
 ```
-
+gollumRfInitDongle();
 ```
 
 -------
@@ -584,7 +608,7 @@ Sets the CC1111 max transmit power
 
 Usage:  
 ```
-
+gollumRfSetMaxPower(0);
 ```
 
 -------
@@ -644,7 +668,17 @@ Sends a single msg to start frequency jamming
 
 Usage:  
 ```
+ var baseFreq = 434000000;
+ var rate = 25449;
+ var mod = 0x30;
 
+ gollumPrint("-- Start RF jamming --");
+ gollumRfStartRfJamming(baseFreq, rate, mod);
+
+ gollumRfSleep(6000000); // in microseconds
+
+ gollumRfStopRfJamming();
+ gollumPrint("-- Stop RF jamming --");
 ```
 
 -------
@@ -656,7 +690,17 @@ Parameter: None
 Return value: None  
 Usage:  
 ```
+ var baseFreq = 434000000;
+ var rate = 25449;
+ var mod = 0x30;
 
+ gollumPrint("-- Start RF jamming --");
+ gollumRfStartRfJamming(baseFreq, rate, mod);
+
+ gollumRfSleep(6000000); // in microseconds
+
+ gollumRfStopRfJamming();
+ gollumPrint("-- Stop RF jamming --");
 ```
 
 -------
