@@ -1,7 +1,7 @@
 
 | JavaScript Function                     | Number of parameters | Description                           |
 |-----------------------------------------|----------------------|---------------------------------------|
-| [[ gollumOpen |gollumOpen]]                             |           0          |  opens the communication path to CC11xx and power it up |
+| [[ gollumOpen | Developer-JavaScript-Functions-Mapping#gollumopen]]                             |           0          |  opens the communication path to CC11xx and power it up |
 |           gollumClose                   |           0          |  closes the communication path to CC11xx and power it down|
 |           gollumRfResetRadioChip        |           0          |  SW reset of CC1111|
 |           gollumRfSetFrequency          |           1          |  programs a frequency into CC1111|
