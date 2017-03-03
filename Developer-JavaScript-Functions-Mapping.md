@@ -41,28 +41,40 @@
 
 
 ## gollumOpen
-opens the communication path to CC11xx and power it up
+Opens the communication path to CC11xx and power it up
 
-| Parameters | Type | Role |
-|------------|------|------|
-| AAAAA      | ZZZ  | EEEE |
-| aaa        | ddd  | fff  |
+Parameter: None  
+Return value: None  
+Usage:  
+```
+
+```
+
+-------
 
 ## gollumClose
 closes the communication path to CC11xx and power it down
 
-| Parameters | Type | Role |
-|------------|------|------|
-| AAAAA      | ZZZ  | EEEE |
-| aaa        | ddd  | fff  |
+Parameter: None  
+Return value: None  
+Usage:  
+```
+
+```
+
+-------
 
 ## gollumRfResetRadioChip
 SW reset of CC1111
 
-| Parameters | Type | Role |
-|------------|------|------|
-| AAAAA      | ZZZ  | EEEE |
-| aaa        | ddd  | fff  |
+Parameter: None  
+Return value: None  
+Usage:  
+```
+
+```
+
+-------
 
 ## gollumRfSetFrequency
 programs a frequency into CC1111
@@ -72,6 +84,19 @@ programs a frequency into CC1111
 | AAAAA      | ZZZ  | EEEE |
 | aaa        | ddd  | fff  |
 
+
+| Return value | Type | Role |
+|--------------|------|------|
+| RRRRR       | TTTTTT  | RTRTRTRT |
+
+
+Usage:  
+```
+
+```
+
+-------
+
 ## gollumRfSetRfConfigPredefined
 programs the full list of RF parameter in 1 step, using a predefined RF configuration
 
@@ -79,6 +104,18 @@ programs the full list of RF parameter in 1 step, using a predefined RF configur
 |------------|------|------|
 | AAAAA      | ZZZ  | EEEE |
 | aaa        | ddd  | fff  |
+
+| Return value | Type | Role |
+|--------------|------|------|
+| RRRRR       | TTTTTT  | RTRTRTRT |
+
+
+Usage:  
+```
+
+```
+
+-------
 
 ## gollumRfSetOutputPower
 Sets the CC1111 output power
@@ -88,6 +125,18 @@ Sets the CC1111 output power
 | AAAAA      | ZZZ  | EEEE |
 | aaa        | ddd  | fff  |
 
+| Return value | Type | Role |
+|--------------|------|------|
+| RRRRR       | TTTTTT  | RTRTRTRT |
+
+
+Usage:  
+```
+
+```
+
+-------
+
 ## gollumRfSetBitRate
 Sets the CC1111 Data Rate
 
@@ -95,6 +144,18 @@ Sets the CC1111 Data Rate
 |------------|------|------|
 | AAAAA      | ZZZ  | EEEE |
 | aaa        | ddd  | fff  |
+
+| Return value | Type | Role |
+|--------------|------|------|
+| RRRRR       | TTTTTT  | RTRTRTRT |
+
+
+Usage:  
+```
+
+```
+
+-------
 
 ## gollumRfSetModulation
 Sets the CC1111 Modulation
@@ -104,6 +165,18 @@ Sets the CC1111 Modulation
 | AAAAA      | ZZZ  | EEEE |
 | aaa        | ddd  | fff  |
 
+| Return value | Type | Role |
+|--------------|------|------|
+| RRRRR       | TTTTTT  | RTRTRTRT |
+
+
+Usage:  
+```
+
+```
+
+-------
+
 ## gollumRfSetFilterBandwidth
 Sets the CC1111 RX filter bandwidth
 
@@ -111,6 +184,18 @@ Sets the CC1111 RX filter bandwidth
 |------------|------|------|
 | AAAAA      | ZZZ  | EEEE |
 | aaa        | ddd  | fff  |
+
+| Return value | Type | Role |
+|--------------|------|------|
+| RRRRR       | TTTTTT  | RTRTRTRT |
+
+
+Usage:  
+```
+
+```
+
+-------
 
 ## gollumRfSend0
 Sends a data 0 (disabled)   
@@ -120,6 +205,18 @@ Sends a data 0 (disabled)
 | AAAAA      | ZZZ  | EEEE |
 | aaa        | ddd  | fff  |
 
+| Return value | Type | Role |
+|--------------|------|------|
+| RRRRR       | TTTTTT  | RTRTRTRT |
+
+
+Usage:  
+```
+
+```
+
+-------
+
 ## gollumRfSend1
 Sends a data 1 (disabled)   
 
@@ -127,6 +224,18 @@ Sends a data 1 (disabled)
 |------------|------|------|
 | AAAAA      | ZZZ  | EEEE |
 | aaa        | ddd  | fff  |
+
+| Return value | Type | Role |
+|--------------|------|------|
+| RRRRR       | TTTTTT  | RTRTRTRT |
+
+
+Usage:  
+```
+
+```
+
+-------
 
 ## gollumRfSendByte
 Sends a data byte    
@@ -136,6 +245,18 @@ Sends a data byte
 | AAAAA      | ZZZ  | EEEE |
 | aaa        | ddd  | fff  |
 
+| Return value | Type | Role |
+|--------------|------|------|
+| RRRRR       | TTTTTT  | RTRTRTRT |
+
+
+Usage:  
+```
+
+```
+
+-------
+
 ## gollumRfSendStream
 sends an array of data to the CC11xx
 
@@ -143,6 +264,18 @@ sends an array of data to the CC11xx
 |------------|------|------|
 | AAAAA      | ZZZ  | EEEE |
 | aaa        | ddd  | fff  |
+
+| Return value | Type | Role |
+|--------------|------|------|
+| RRRRR       | TTTTTT  | RTRTRTRT |
+
+
+Usage:  
+```
+
+```
+
+-------
 
 ## gollumRfDelay
 disabled
@@ -152,13 +285,29 @@ disabled
 | AAAAA      | ZZZ  | EEEE |
 | aaa        | ddd  | fff  |
 
+| Return value | Type | Role |
+|--------------|------|------|
+| RRRRR       | TTTTTT  | RTRTRTRT |
+
+
+Usage:  
+```
+
+```
+
+-------
+
 ## gollumRfTxFlush
 flushes the TX FIFO 
 
-| Parameters | Type | Role |
-|------------|------|------|
-| AAAAA      | ZZZ  | EEEE |
-| aaa        | ddd  | fff  |
+Parameter: None  
+Return value: None  
+Usage:  
+```
+
+```
+
+-------
 
 ## gollumRfSetLed
 sets the led    
@@ -168,6 +317,18 @@ sets the led
 | AAAAA      | ZZZ  | EEEE |
 | aaa        | ddd  | fff  |
 
+| Return value | Type | Role |
+|--------------|------|------|
+| RRRRR       | TTTTTT  | RTRTRTRT |
+
+
+Usage:  
+```
+
+```
+
+-------
+
 ## gollumRfCC1111Sleep
 sends a sleep command to the CC1111          
 
@@ -176,21 +337,41 @@ sends a sleep command to the CC1111
 | AAAAA      | ZZZ  | EEEE |
 | aaa        | ddd  | fff  |
 
+| Return value | Type | Role |
+|--------------|------|------|
+| RRRRR       | TTTTTT  | RTRTRTRT |
+
+
+Usage:  
+```
+
+```
+
+-------
+
 ## gollumRfGetBuildType
 return the build type of the dongle 
 
-| Parameters | Type | Role |
-|------------|------|------|
-| AAAAA      | ZZZ  | EEEE |
-| aaa        | ddd  | fff  |
+Parameter: None  
+Return value: None  
+Usage:  
+```
+
+```
+
+-------
 
 ## gollumRfPing
 sends a ping in order to get an alive response    
 
-| Parameters | Type | Role |
-|------------|------|------|
-| AAAAA      | ZZZ  | EEEE |
-| aaa        | ddd  | fff  |
+Parameter: None  
+Return value: None  
+Usage:  
+```
+
+```
+
+-------
 
 ## gollumPrint
 Prints a string to the output console 
@@ -200,13 +381,29 @@ Prints a string to the output console
 | AAAAA      | ZZZ  | EEEE |
 | aaa        | ddd  | fff  |
 
+| Return value | Type | Role |
+|--------------|------|------|
+| RRRRR       | TTTTTT  | RTRTRTRT |
+
+
+Usage:  
+```
+
+```
+
+-------
+
 ## gollumRfRxStop
 stops RX data reception 
 
-| Parameters | Type | Role |
-|------------|------|------|
-| AAAAA      | ZZZ  | EEEE |
-| aaa        | ddd  | fff  |
+Parameter: None  
+Return value: None  
+Usage:  
+```
+
+```
+
+-------
 
 ## gollumRfRxSetup
 Configures RX
@@ -216,6 +413,18 @@ Configures RX
 | AAAAA      | ZZZ  | EEEE |
 | aaa        | ddd  | fff  |
 
+| Return value | Type | Role |
+|--------------|------|------|
+| RRRRR       | TTTTTT  | RTRTRTRT |
+
+
+Usage:  
+```
+
+```
+
+-------
+
 ## gollumRfTxSend
 Send Tx message over radio interface   
 
@@ -224,13 +433,35 @@ Send Tx message over radio interface
 | AAAAA      | ZZZ  | EEEE |
 | aaa        | ddd  | fff  |
 
+| Return value | Type | Role |
+|--------------|------|------|
+| RRRRR       | TTTTTT  | RTRTRTRT |
+
+
+Usage:  
+```
+
+```
+
+-------
+
 ## gollumGetCC1111RfRegisters
 Returns the names and values of cc1111 registers  
 
-| Parameters | Type | Role |
-|------------|------|------|
-| AAAAA      | ZZZ  | EEEE |
-| aaa        | ddd  | fff  |
+Parameter: None  
+Return value: None  
+Usage:                
+```
+var values, names, i;
+var res = gollumGetCC1111RfRegisters();
+names = res[0];
+values = res[1];
+for (i = 0; i < names.length; i++) {
+  gollumPrint("" + names[i] + " - " + values[i]);
+}
+```
+
+-------
 
 ## gollumRfRegisterRead
 read the radio registers starting at addr (first setting RF state to IDLE, then returning to RX/TX)            
@@ -240,6 +471,18 @@ read the radio registers starting at addr (first setting RF state to IDLE, then 
 | AAAAA      | ZZZ  | EEEE |
 | aaa        | ddd  | fff  |
 
+| Return value | Type | Role |
+|--------------|------|------|
+| RRRRR       | TTTTTT  | RTRTRTRT |
+
+
+Usage:  
+```
+
+```
+
+-------
+
 ## gollumRfRegisterWrite
 set the radio register 'addr' to 'data' (first setting RF state to IDLE, then returning to RX/TX)           
 
@@ -247,6 +490,18 @@ set the radio register 'addr' to 'data' (first setting RF state to IDLE, then re
 |------------|------|------|
 | AAAAA      | ZZZ  | EEEE |
 | aaa        | ddd  | fff  |
+
+| Return value | Type | Role |
+|--------------|------|------|
+| RRRRR       | TTTTTT  | RTRTRTRT |
+
+
+Usage:  
+```
+
+```
+
+-------
 
 ## gollumRfTxSetup
 Config radio before sending Tx message over radio interface
@@ -256,6 +511,18 @@ Config radio before sending Tx message over radio interface
 | AAAAA      | ZZZ  | EEEE |
 | aaa        | ddd  | fff  |
 
+| Return value | Type | Role |
+|--------------|------|------|
+| RRRRR       | TTTTTT  | RTRTRTRT |
+
+
+Usage:  
+```
+
+```
+
+-------
+
 ## gollumRfRxListen
 Allocates memory, and fills the given buffer with radio data 
 
@@ -264,21 +531,41 @@ Allocates memory, and fills the given buffer with radio data
 | AAAAA      | ZZZ  | EEEE |
 | aaa        | ddd  | fff  |
 
+| Return value | Type | Role |
+|--------------|------|------|
+| RRRRR       | TTTTTT  | RTRTRTRT |
+
+
+Usage:  
+```
+
+```
+
+-------
+
 ## gollumRfSetupConfig
 Init CC1111 configuration structure 
 
-| Parameters | Type | Role |
-|------------|------|------|
-| AAAAA      | ZZZ  | EEEE |
-| aaa        | ddd  | fff  |
+Parameter: None  
+Return value: None  
+Usage:  
+```
+
+```
+
+-------
 
 ## gollumRfInitDongle
 CC1111 init functions      
 
-| Parameters | Type | Role |
-|------------|------|------|
-| AAAAA      | ZZZ  | EEEE |
-| aaa        | ddd  | fff  |
+Parameter: None  
+Return value: None  
+Usage:  
+```
+
+```
+
+-------
 
 ## gollumRfSetMaxPower
 Sets the CC1111 max transmit power  
@@ -288,6 +575,18 @@ Sets the CC1111 max transmit power
 | AAAAA      | ZZZ  | EEEE |
 | aaa        | ddd  | fff  |
 
+| Return value | Type | Role |
+|--------------|------|------|
+| RRRRR       | TTTTTT  | RTRTRTRT |
+
+
+Usage:  
+```
+
+```
+
+-------
+
 ## gollumRfXmitAsync
 Asynchronous data send over Rf interface
 
@@ -295,6 +594,18 @@ Asynchronous data send over Rf interface
 |------------|------|------|
 | AAAAA      | ZZZ  | EEEE |
 | aaa        | ddd  | fff  |
+
+| Return value | Type | Role |
+|--------------|------|------|
+| RRRRR       | TTTTTT  | RTRTRTRT |
+
+
+Usage:  
+```
+
+```
+
+-------
 
 ## gollumRfSleep
 Sleeps during x microseconds  
@@ -304,6 +615,18 @@ Sleeps during x microseconds
 | AAAAA      | ZZZ  | EEEE |
 | aaa        | ddd  | fff  |
 
+| Return value | Type | Role |
+|--------------|------|------|
+| RRRRR       | TTTTTT  | RTRTRTRT |
+
+
+Usage:  
+```
+
+```
+
+-------
+
 ## gollumRfStartRfJamming
 Sends a single msg to start frequency jamming 
 
@@ -312,10 +635,26 @@ Sends a single msg to start frequency jamming
 | AAAAA      | ZZZ  | EEEE |
 | aaa        | ddd  | fff  |
 
+| Return value | Type | Role |
+|--------------|------|------|
+| RRRRR       | TTTTTT  | RTRTRTRT |
+
+
+Usage:  
+```
+
+```
+
+-------
+
 ## gollumRfStopRfJamming
 Sends a single msg to stop frequency jamming
 
-| Parameters | Type | Role |
-|------------|------|------|
-| AAAAA      | ZZZ  | EEEE |
-| aaa        | ddd  | fff  |
+Parameter: None  
+Return value: None  
+Usage:  
+```
+
+```
+
+-------
