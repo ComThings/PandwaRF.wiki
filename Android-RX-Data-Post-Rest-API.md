@@ -13,3 +13,17 @@ When pushing captured data, the following formats are supported:
 
 The content of the JSON data pushed is:
 
+```
+{
+"nameOfGate": String const = "fromAPI",
+"Frequency": Int,
+"Modulation": Int,
+"Data rate": Int,
+"Repeat": String,
+"Desired Payload": String,
+"Captured Payload": String,
+"Frame length": Int,
+"Data": String,
+"key_Size":Int
+}
+```
