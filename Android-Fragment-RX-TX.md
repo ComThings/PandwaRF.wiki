@@ -17,7 +17,7 @@ This tab is used to:
 
 # What to do with your captured data
 * **Link to button**: pressing a button will copy a previously captured data into the PandwaRF internal memory associated to a button (1 to 4 slots). You can then use this data by pressing the [[physical button on the PandwaRF board | Hardware-Architecture#button-position]] (not convenient since you have to open the enclosure, or navigate to [[Bus Service Extended page | Android-Fragment-Bus-Service-Extended]] (not very easy too since you have to enable GodMode). _Todo: make this button usage easier._
-* **Post to API**: you can send the captured data to your own server for processing. Cf. [[RX Data Post Rest API | Android-RX-Data-Post-Rest-API]
+* **Post to API**: you can send the captured data to your own server for processing. Cf. [[RX Data Post Rest API | Android-RX-Data-Post-Rest-API]]
 * **Save**: save captured RX data to Android data storage
 * **Load**: load RX data from Android data storage
 * **Delete all**: erases previously saved RX data from internal storage. Be careful if you want to keep some data...
