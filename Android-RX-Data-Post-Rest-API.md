@@ -1,6 +1,6 @@
+You can send the captured RX data to your own server for processing.
 
-
-When pushing captured data to your own server for processing, the following format are supported:
+When pushing captured data, the following formats are supported:
 * ip
 * ip:port
 * http://hostUrl
@@ -9,3 +9,7 @@ When pushing captured data to your own server for processing, the following form
 * https://hostUrl
 * https://hostUrl:port
 * https://ip:port
+
+
+The content of the JSON data pushed is:
+
