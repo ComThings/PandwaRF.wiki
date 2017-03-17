@@ -45,4 +45,4 @@ When pushing captured data, the following formats are supported:
 
 ```
 
-Warning : The value of "Data" begins and ends by '\n'
+**Warning : The value of "Data" begins and ends by '\n'**
