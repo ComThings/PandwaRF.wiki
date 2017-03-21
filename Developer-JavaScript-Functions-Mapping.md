@@ -28,8 +28,8 @@
 | [[ gollumRfSend1 | Developer-JavaScript-Functions-Mapping#gollumrfsend1]]                                 |  Sends a data 1 (disabled)                        |
 | [[ gollumRfSendByte | Developer-JavaScript-Functions-Mapping#gollumrfsendbyte]]                           |  Sends a data byte                |
 | [[ gollumRfSendStream | Developer-JavaScript-Functions-Mapping#gollumrfsendstream]]                       |  Sends an array of data to the CC11xx              |
-| [[ gollumRfTxSend | Developer-JavaScript-Functions-Mapping#gollumrftxsend]]                               |  Send Tx message over radio interface                  |
-| [[ gollumRfXmitAsync | Developer-JavaScript-Functions-Mapping#gollumrfxmitasync]]                         |  Asynchronous data send over Rf interface               |
+| [[ gollumRfTxSend | Developer-JavaScript-Functions-Mapping#gollumrftxsend]]                               |  Send Tx message asynchronously over radio interface                  |
+| [[ gollumRfTxSendRepeat | Developer-JavaScript-Functions-Mapping#gollumrftxsendrepeat]]                         |  Send Tx message asynchronously over radio interface with repetition               |
 | [[ gollumRfStartRfJamming | Developer-JavaScript-Functions-Mapping#gollumrfstartrfjamming]]               |  Sends a single msg to start frequency jamming         |
 | [[ gollumRfStopRfJamming | Developer-JavaScript-Functions-Mapping#gollumrfstoprfjamming]]                 |  Sends a single msg to stop frequency jamming          |
 
@@ -492,7 +492,7 @@ gollumRfRxSetup(433913879, 0, 3200, 50);
 -------
 
 ## gollumRfTxSend
-Send Tx message over radio interface   
+Send TX message over radio interface   
 
 | Parameters | Type | Role |
 |------------|------|------|
@@ -727,16 +727,16 @@ gollumRfSetMaxPower(0x0E); // Max TX power is -20dBm
 
 -------
 
-## gollumRfXmitAsync
-Sends Asynchronous data over RF interface
+## gollumRfTxSendRepeat
+Send TX message asynchronously over radio interface with repetition
 
 | Parameters | Type | Role |
 |------------|------|------|
-| data_buffer      | String  | EEEE |
+| data_buffer      | String  | data to be sent |
 | repeat        | uint16_t  | number of repeat times, CC1111 RF firmware handles repetition  |
-| offset        | uint16_t  | repeat from byte number |
-| delay        | uint16_t  | 'millis' delay between each send  |
-| transmit_times        | uint16_t  | umber of repeated sends inside this function  |
+| offset        | uint16_t  | repeat from byte number 'offset' |
+| delay        | uint16_t  | delay in ms between each transmission |
+| transmit_times        | uint16_t  | number of time to repeat data_buffer     |
 
 | Return value | Type | Role |
 |--------------|------|------|
