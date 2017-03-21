@@ -733,7 +733,7 @@ Sends Asynchronous data over RF interface
 | Parameters | Type | Role |
 |------------|------|------|
 | data_buffer      | String  | EEEE |
-| repeat        | uint16_t  | number of repeat times, CC1111 RF firmware handles repeatition  |
+| repeat        | uint16_t  | number of repeat times, CC1111 RF firmware handles repetition  |
 | offset        | uint16_t  | repeat from byte number |
 | delay        | uint16_t  | 'millis' delay between each send  |
 | transmit_times        | uint16_t  | umber of repeated sends inside this function  |
