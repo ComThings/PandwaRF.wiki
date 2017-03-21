@@ -651,8 +651,11 @@ data = gollumRfRxListen(100); // 100 is the size to allocate to the RX buffer
 -------
 
 ## gollumRfSetupConfig
-Initialization of CC1111 configuration structure 
-Shall be done before dongle initialization.
+Initialization of Gollum Native Library CC1111 configuration structure.
+Used before other PandwaRF JS functions to query the state of CC1111 HW registers and cache it internally. This shall speed up subsequent CC1111 HW registers. However, it can be omitted.
+If used, shall be done before dongle initialization.
+
+Optional.
 
 | Parameter | Type | Role |
 |--------------|------|------|
@@ -673,7 +676,20 @@ Usage:
 
 ## gollumRfInitDongle
 Dongle initialization functions.  
-Shall be done after C1111 configuration structure initialization.
+If used, shall be done after CC1111 configuration structure initialization (gollumRfSetupConfig).
+It is equivalent to:
+* gollumRfSetFrequency(433920000)
+* SetMdmSyncMode(CS carrier-sense above threshold)
+* SetMdmSyncWord()
+* SetPktPQT(0)
+* MakePktFlen(250 bytes)
+* SetPktDataWhitening(Disabled)
+* SetMdmFEC(Disabled)
+* SetPktCRC(Disabled)
+* SetRxSensitivity(Default)
+* SetRxFilterBW(Default)
+
+Optional.
 
 | Parameter | Type | Role |
 |--------------|------|------|
