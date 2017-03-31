@@ -483,7 +483,8 @@ Usage:
 -------
 
 ## gollumRfXmitAsync (Deprecated)
-Send TX message asynchronously over radio interface with repetition
+Send TX message asynchronously over radio interface with repetition.
+Deprecated. Use gollumRfTxSendRepeat() instead.
 
 | Parameters | Type | Role |
 |------------|------|------|
