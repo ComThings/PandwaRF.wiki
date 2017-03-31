@@ -30,6 +30,7 @@
 | [[ gollumRfSendStream | Developer-JavaScript-Functions-Mapping#gollumrfsendstream]]                       |  Sends an array of data to the CC11xx              |
 | [[ gollumRfTxSend | Developer-JavaScript-Functions-Mapping#gollumrftxsend]]                               |  Send Tx message asynchronously over radio interface                  |
 | [[ gollumRfTxSendRepeat | Developer-JavaScript-Functions-Mapping#gollumrftxsendrepeat]]                         |  Send Tx message asynchronously over radio interface with repetition               |
+| [[ gollumRfXmitAsync| Developer-JavaScript-Functions-Mapping#gollumrfxmitasync]]                         |  (DEPRECATED) Send Tx message asynchronously over radio interface with repetition    
 | [[ gollumRfStartRfJamming | Developer-JavaScript-Functions-Mapping#gollumrfstartrfjamming]]               |  Sends a single msg to start frequency jamming         |
 | [[ gollumRfStopRfJamming | Developer-JavaScript-Functions-Mapping#gollumrfstoprfjamming]]                 |  Sends a single msg to stop frequency jamming          |
 
