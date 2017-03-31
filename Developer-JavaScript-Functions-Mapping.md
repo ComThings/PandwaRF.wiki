@@ -1,5 +1,5 @@
 
-# Initialization
+# [[Initialization | Developer-JavaScript-Functions-Mapping#initialization]]
 
 | JavaScript Function                     | Description                           |
 |-----------------------------------------|---------------------------------------|
@@ -7,7 +7,7 @@
 | [[ gollumRfSetupConfig | Developer-JavaScript-Functions-Mapping#gollumrfsetupconfig]]                     |  Init CC1111 configuration structure             |
 | [[ gollumRfInitDongle | Developer-JavaScript-Functions-Mapping#gollumrfinitdongle]]                       |  CC1111 init functions              |
 
-# Setup
+# [[Setup | Developer-JavaScript-Functions-Mapping#setup]]
 
 | JavaScript Function                     | Description                           |
 |-----------------------------------------|---------------------------------------|
@@ -18,7 +18,7 @@
 | [[ gollumRfSetFilterBandwidth | Developer-JavaScript-Functions-Mapping#gollumrfsetfilterbandwidth]]       |  Sets the CC1111 RX filter bandwidth     |
 | [[ gollumRfSetMaxPower | Developer-JavaScript-Functions-Mapping#gollumrfsetmaxpower]]                     |  Sets the CC1111 max transmit power            |
 
-# Transmission
+# [[Transmission | Developer-JavaScript-Functions-Mapping#transmission]]          
 
 | JavaScript Function                     | Description                           |
 |-----------------------------------------|---------------------------------------|
@@ -34,7 +34,7 @@
 | [[ gollumRfStartRfJamming | Developer-JavaScript-Functions-Mapping#gollumrfstartrfjamming]]               |  Sends a single msg to start frequency jamming         |
 | [[ gollumRfStopRfJamming | Developer-JavaScript-Functions-Mapping#gollumrfstoprfjamming]]                 |  Sends a single msg to stop frequency jamming          |
 
-# Reception
+# [[Reception | Developer-JavaScript-Functions-Mapping#reception]]
 
 | JavaScript Function                     | Description                           |
 |-----------------------------------------|---------------------------------------|
@@ -42,7 +42,7 @@
 | [[ gollumRfRxListen | Developer-JavaScript-Functions-Mapping#gollumrfrxlisten]]                           |  Allocates memory, and fills the given buffer with radio data                |
 | [[ gollumRfRxStop | Developer-JavaScript-Functions-Mapping#gollumrfrxstop]]                               |  Stops RX data reception |
 
-# CC1111
+# [[CC1111 | Developer-JavaScript-Functions-Mapping#cc1111]]
 
 | JavaScript Function                     | Description                           |
 |-----------------------------------------|---------------------------------------|
@@ -53,7 +53,7 @@
 | [[ gollumRfGetBuildType | Developer-JavaScript-Functions-Mapping#gollumrfgetbuildtype]]                   |  Return the CC1111 build type of the dongle           |
 | [[ gollumRfResetRadioChip | Developer-JavaScript-Functions-Mapping#gollumrfresetradiochip]]               |  SW reset of CC1111|
 
-# System
+# [[System | Developer-JavaScript-Functions-Mapping#system]]
 
 | JavaScript Function                     | Description                           |
 |-----------------------------------------|---------------------------------------|
