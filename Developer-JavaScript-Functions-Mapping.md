@@ -473,8 +473,35 @@ Send TX message asynchronously over radio interface with repetition
 Usage:  
 ```
   var word = "\xB2\xCB\x2C\xB2\xC8\x00\x00\x00\x00";
-  gollumRfSetupConfig();
-  gollumRfInitDongle();
+  gollumRfSetupConfig();  
+  gollumRfSetModulation(mod, invert);
+  gollumRfSetBitRate(rate);
+  gollumRfSetMaxPower(0);
+  gollumRfTxSendRepeat(word, 10, 0, 0, 1);
+```
+
+-------
+
+## gollumRfXmitAsync (Deprecated)
+Send TX message asynchronously over radio interface with repetition
+
+| Parameters | Type | Role |
+|------------|------|------|
+| data_buffer      | String  | data to be sent |
+| repeat        | uint16_t  | number of repeat times, CC1111 RF firmware handles repetition  |
+| offset        | uint16_t  | repeat from byte number 'offset' |
+| delay        | uint16_t  | delay in ms between each transmission |
+| transmit_times        | uint16_t  | number of time to repeat data_buffer     |
+
+| Return value | Type | Role |
+|--------------|------|------|
+| None       | -  | - |
+
+
+Usage:  
+```
+  var word = "\xB2\xCB\x2C\xB2\xC8\x00\x00\x00\x00";
+  gollumRfSetupConfig();  
   gollumRfSetModulation(mod, invert);
   gollumRfSetBitRate(rate);
   gollumRfSetMaxPower(0);
@@ -539,8 +566,6 @@ Usage:
  gollumRfStopRfJamming();
  gollumPrint("-- Stop RF jamming --");
 ```
-
--------
 
 -------
 
