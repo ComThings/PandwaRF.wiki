@@ -64,6 +64,7 @@
 **Gimme moar!**
 * [PandwaRF website](http://pandwarf.com/)
 * [[App Screenshots | More-App-Screenshots]]
+* [Demo Videos](https://www.youtube.com/channel/UCq028F7CzShaL_Jj0_r85pg)
 * [[Media Material | More-Media-Material]]
 * [[Press Releases | More-Press-Releases]]
 * [[Recommendations | More-Recommendations]]
