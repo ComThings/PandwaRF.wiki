@@ -19,6 +19,7 @@ PandwaRF Big Rev.D (1.04)
 |-----------------|---------------------------------------|----------------------------------------------|-----------------------------|------------------------|----------------|
 | ISP130301       |                                       | BLE activity                                 |                             | Error                  | Battery status |
 | CC1111          |                                       |                                              | rfcat TX/RX activity        | Error                  | USB            |
+|||||||
 | CCTL Bootloader | Waiting trigger to enter upgrade mode |                                              | Blink                       | Blink                  |
 | CCTL Bootloader | Waiting in upgrade mode               |                                              | ON                          | ON                     |
 | CCTL Bootloader | Error                                 |                                              |                             | ON                     |
