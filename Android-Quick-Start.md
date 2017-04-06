@@ -9,7 +9,7 @@ To wake up:
 
 3. For an explanation on the LEDs' meaning, check [[LEDs Indication States | Hardware-LEDs-Indication-State]]
 
-4. If Android displays a message asking you if you want to pair with your PandwaRF, **refuse** the pairing. I repeat: **Do not pair Android with PandwaRF**. Pairing causes a lot of issues, and generally PandwaRF BLE services are wrongly discovered when pairing is used, causing the PandwaRF to be unusable. If you previously have already done pairing, [[clear the Bluetooth Device cache | Support-Known-Issues#unexpected-disconnect]].
+4. If Android displays a message asking you if you want to pair with your PandwaRF, **refuse** the pairing. I repeat: **Do not pair Android with PandwaRF**. Pairing causes a lot of issues, and generally PandwaRF BLE services are wrongly discovered when pairing is used, causing the PandwaRF to be unusable. If you previously have already done pairing, [[clear the Bluetooth Device cache | Support-Known-Issues#to-clear-the-bluetooth-device-cache]].
 
 5. Start the PandwaRF Android app. From the [[Scan tab | Android-Fragment-Scan]], all the nearby PandwaRF devices will be searched automatically.
 
