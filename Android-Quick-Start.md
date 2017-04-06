@@ -9,10 +9,12 @@ To wake up:
 
 3. For an explanation on the LEDs' meaning, check [[LEDs Indication States | Hardware-LEDs-Indication-State]]
 
-4. Start the PandwaRF Android app. From the [[Scan tab | Android-Fragment-Scan]], all the nearby PandwaRF devices will be searched automatically.
+4. If Android displays a message asking you if you want to pair with your PandwaRF, **refuse** the pairing. I repeat: **Do not pair Android with PandwaRF**. Pairing causes a lot of issues, and generally PandwaRF BLE services are wrongly discovered when pairing is used, causing the PandwaRF to be unusable.
 
-5. Choose the PandwaRF to connect to by clicking on it. The blue LED will stop blinking and remain ON. The app screen will change to [[Bus Service tab | Android-Fragment-Bus-Service]], showing you the device information (MAC address, battery level, RSSI level, enabled features, etc...).
+5. Start the PandwaRF Android app. From the [[Scan tab | Android-Fragment-Scan]], all the nearby PandwaRF devices will be searched automatically.
 
-6. Navigate to "RX/TX" to start having fun...
+6. Choose the PandwaRF to connect to by clicking on it. The blue LED will stop blinking and remain ON. The app screen will change to [[Bus Service tab | Android-Fragment-Bus-Service]], showing you the device information (MAC address, battery level, RSSI level, enabled features, etc...).
 
-7. When you are done having fun, you can disconnect from the device using the "Disconnect" button.
+7. Navigate to "RX/TX" to start having fun...
+
+8. When you are done having fun, you can disconnect from the device using the "Disconnect" button.
