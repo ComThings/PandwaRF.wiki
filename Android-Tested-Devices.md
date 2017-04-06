@@ -3,6 +3,14 @@ If your phone is not listed here please [post a status update on the forum](http
 
 # ComThings Tested Devices
 
+Archos
+----
+ * 50 Helium+ - Android 5.1 - API level 22
+
+Asus
+----
+ * ZenPad P023 - Android 5.0.2 - API level 21
+
 Google
 ------
  * Nexus 4
@@ -24,16 +32,12 @@ Motorola
 Samsung
 -------
  * Galaxy Ace 2
- * Galaxy Tab S2
+ * Galaxy Tab S2 - Android 6 - API level 23
+ * Galaxy J3-6 - Android 5.1.1 - API level 22
 
-Asus
-----
- * ZenPad P023 - Android 5.0.2 - API level 21
-
-Archos
-----
- * 50 Helium+ - Android 5.1 - API level 22
-
+Wiko
+--
+ * Lenny 3- Android 6 - API level 23
 
 # Customer Tested Devices
 
