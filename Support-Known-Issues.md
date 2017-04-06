@@ -2,6 +2,7 @@
 
 After selecting the PandwaRF in the Scan screen, if it shows a Connected and shortly after a Disconnected message, please try to clear your phone Bluetooth device cache.
 
+## To clear the Bluetooth Device cache
 [Google Search "Android remove a Bluetooth pairing"](https://www.google.fr/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=Android+remove+a+Bluetooth+pairing)
 
 [Google Search: "android clear bluetooth device cache"](https://www.google.fr/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=android%20clear%20bluetooth%20device%20cache)
