@@ -12,7 +12,7 @@ This tab is used to:
 * **Desired Payload**: Indicate how many bytes you want to capture. The capture duration will be : Desired Payload x Data rate seconds. 
   * If value is too low, captured sequence may not be complete. 
   * If value is too high, PandwaRF app will not stop the capture by itself and you will have to stop it manually.
-* **Captured Payload**: indicates the number of bits already captured
+* **Captured Payload**: indicates the number of bytes already captured
 * **Frame Length**: you can specifiy the size of the packet that the CC1111 transceiver needs to capture before sending it to Android
 
 # What to do with your captured data
