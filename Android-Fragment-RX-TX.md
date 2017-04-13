@@ -9,7 +9,7 @@ This tab is used to:
 * **Modulation**: 2-FSK, GFSK, MSK, ASK, and OOK modulation formats are supported
 * **Data rate**: do not go higher than 10000 Bits/s if you are doing data capture. Remember: it is always better to know the target device data rate. See [[Data Rate Measurement | Android-Data-Rate-Measurement]] for more information.
 * **Repeat**: 0 (no repetition)
-* **Desired Payload**: Indicate how many bits you want to capture. The capture duration will be : Desired Payload x Data rate seconds. 
+* **Desired Payload**: Indicate how many bytes you want to capture. The capture duration will be : Desired Payload x Data rate seconds. 
   * If value is too low, captured sequence may not be complete. 
   * If value is too high, PandwaRF app will not stop the capture by itself and you will have to stop it manually.
 * **Captured Payload**: indicates the number of bits already captured
