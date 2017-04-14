@@ -27,5 +27,42 @@
 ## 0.9.7 - 15 Nov 2016
 * Initial release
 
+***
 
-## CC1111
+# CC1111  
+
+## 1.0.7 - 6 Apr 2017    
+* Brute Force: replace Sync/Tail words local copy by direct copy to byte table
+* Brute Force: fix wrong TX data sent when delay between frame > 0
+* minor bit macro replacement for RX/TX/Idle mode entering
+
+## 1.0.6 - 31 Mar 2017 
+* Brute Force: re-arrange Brute Force structure field order
+* fix minor warnings and add comments
+* Brute Force: add security checks on code length size
+* Brute Force: add Brute Force structure init
+* Brute force: code simplification & refactor
+* Brute Force: avoid sending twice BRUTE_FORCE_STATUS_UPDATE message + remove un-needed status global variable
+* Brute Force: copy full sync and tail words instead of storing pointers
+* Brute Force: reduce flash memory usage by replacing memcpy
+
+## 1.0.5 - 29 Mar 2017 
+* remove unused code to reduce flash usage
+* fix wrong computation of number of BF updates per seconds
+* Brute Force: apply Function mask and value to the data to be sent
+* handle Brute Force Function Setup message
+* Brute force: add support for Little-Endian/Big-Endian transmission
+* Brute force: add frame repetition support for SC and SCT patterns
+* minor refactor of modulation constants
+
+## 1.0.4 - 10 Feb 2017 
+* fixes for Brute Force tail word support
+* use optimized RAM version for macro to generate 16/32 bits value from little endian
+* use common data structure for freq/mod/datarate
+* add Brute Force setup and start Variable/Fixed support
+* fix synchro word sent only for first code word
+* Brute force: add ternary and quaternary encoding
+* fix wrong bit rate computed - Do not divide by 2
+
+## 1.0.3 - 22 Nov 2016
+* Initial release
