@@ -53,6 +53,11 @@ GollumDongle.getInstance(getActivity()).searchDevice(new ScannerListener() {
 GollumDongle.getInstance(getActivity()).stopSearchDevice();
 ```
 
+### Open PandwaRF connection
+```
+GollumDongle.getInstance(getActivity()).openDevice(currentDevice, true, false, bleManagerCallbacks);
+```
+
 ### Close PandwaRF connection
 ```
 GollumDongle.getInstance(getActivity()).closeDevice();
@@ -64,6 +69,7 @@ GollumDongle.getInstance(getActivity()).closeDevice();
 GollumDongle.getInstance(getActivity()).txSetup(freq, mod, drate);
 GollumDongle.getInstance(getActivity()).txSend(data.getBytes(), data.getBytes().length / 2, true);
 ```
+
 ## 4. Check the API documentation
 
 [PandwaRF API documentation can be found here.](https://comthings.github.io/PandwaRF/)
