@@ -35,4 +35,10 @@ GollumDongle.getInstance(getActivity()).txSend(data.getBytes(), data.getBytes().
 ```
 ## 4. Check the API documentation
 
+## 5. Check our Sample Android Applications
+
+* Spectrum Analyzer sample application
+* RX/TX sample application
+* JavaScript sample application
+
 
