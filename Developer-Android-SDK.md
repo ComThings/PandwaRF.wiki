@@ -1,4 +1,36 @@
-We will soon publish an Android SDK to a Maven repository.
-You will be able to include this library module to your Android project and develop your own application to drive your PandwaRF.
+PandwaRF has an Android SDK. 
+You can include this library module to your Android project and develop your own application to drive your PandwaRF.
 
-Stay tuned for more details.
+# Installation
+## 1. In you **project** build.gradle, add the Repo Read URL for PandwaRF Gollum Android Lib:
+```
+allprojects {
+    repositories {
+        ...
+        maven {
+            // Repo Read URL for PandwaRF Gollum Android Lib
+            url "http://mymavenrepo.com/repo/l8uzsKQuWwYGByPmlbZ4/"
+        }
+    }
+}
+```
+
+## 2. In you **application Module** build.gradle, provide the gradle dependency:
+```
+dependencies {
+    ...
+    compile 'com.comthings.pandwarf:gollum:0.7.0'
+    ...
+}
+```
+
+## 3. Usage
+All PandwaRF methods are accesible using a singleton instance of GollumDongle
+
+```
+GollumDongle.getInstance(getActivity()).txSetup(freq, mod, drate);
+GollumDongle.getInstance(getActivity()).txSend(data.getBytes(), data.getBytes().length / 2, true);
+```
+## 4. Check the API documentation
+
+
