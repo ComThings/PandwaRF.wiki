@@ -1,9 +1,9 @@
-At least, PandwaRF has an Android SDK.
+At last, PandwaRF has an Android SDK.
 The library is called _gollum_.
 You can include this library module to your Android project and develop your own application to drive your PandwaRF.
 
 # Installation
-## 1. In you **project** build.gradle, add the Repo Read URL for PandwaRF Gollum Android Lib:
+## 1. In your **project** build.gradle, add the Repo Read URL for PandwaRF Gollum Android Lib:
 ```
 allprojects {
     repositories {
@@ -16,7 +16,7 @@ allprojects {
 }
 ```
 
-## 2. In you **application Module** build.gradle, provide the gradle dependency:
+## 2. In your **application Module** build.gradle, provide the gradle dependency:
 ```
 dependencies {
     ...
