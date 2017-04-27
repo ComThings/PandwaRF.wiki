@@ -28,7 +28,37 @@ dependencies {
 ## 3. Usage
 All PandwaRF methods are accessible using a singleton instance of GollumDongle class.
 
-Ex.:
+### Scanning for PandwaRF devices
+```
+GollumDongle.getInstance(getActivity()).searchDevice(new ScannerListener() {
+	@Override
+	public void onSignalNewDevice(final ExtendedBluetoothDevice device) {
+...
+          GollumDongle.getInstance(getActivity()).openDevice(currentDevice, true, false, bleManagerCallbacks);
+...
+	}
+
+	@Override
+	public void onSignalUpdateDevice(ExtendedBluetoothDevice device) {
+	}
+
+	@Override
+	public void onSignalEndScan(Exception e) {     
+	}
+});
+```
+
+### Stop scanning for PandwaRF devices
+```
+GollumDongle.getInstance(getActivity()).stopSearchDevice();
+```
+
+### Close PandwaRF connection
+```
+GollumDongle.getInstance(getActivity()).closeDevice();
+```
+
+### Send data
 
 ```
 GollumDongle.getInstance(getActivity()).txSetup(freq, mod, drate);
