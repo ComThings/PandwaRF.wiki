@@ -51,7 +51,7 @@
 * [[Scripting with Python| Developer-Scripting-Python]]
 * [[CC1111 RfCat Commands | Developer-CC1111-RfCat-Commands]]
 * [[BLE Services & Characteristics | Developer-BLE-Services-Characteristics]]
-* [[Android SDK | Android-Developer-SDK]]
+* [[Android Developer SDK | Android-Developer-SDK]]
 * [[RX Data Post Rest API | Android-RX-Data-Post-Rest-API]]
 
 **Support**
