@@ -78,6 +78,41 @@ GollumDongle.getInstance(getActivity()).txSend(data.getBytes(), data.getBytes().
 
 ### Spectrum Analyzer
 ```
+// Set the delay between each RSSI packet
+GollumDongle.getInstance(getActivity()).rfSpecanSetPktDelay(0, progress, new GollumCallbackGetInteger() {
+  @Override
+  public void done(int integer) {
+    Log.d(TAG, "Delay between 2 SpecAn packets set");
+  }
+});
+
+...
+
+// Kick the SpecAn
+GollumDongle.getInstance(getActivity()).rfSpecanStart(0, (int) (basefreqMHz * MHZ_TO_HZ), incHz, specchans, measInterval);
+
+...
+
+// Store data (do this from background thread)
+while (true) {
+  // Array to store RSSI values
+  byte[] rssi_buffer = new byte[specchans];
+  
+  int numRssiMeas = GollumDongle.getInstance(activity).rfSpecanGetRssi(rssi_buffer, specchans);
+
+  // Now display the data...
+  ...
+}
+
+...
+
+// Stop the SpecAn
+GollumDongle.getInstance(getActivity()).rfSpecanStop(0, new GollumCallbackGetInteger() {
+  @Override
+  public void done(int integer) {
+    Log.d(TAG, "SpecAn successfully stopped");
+  }
+});
 
 ```
 
