@@ -1,4 +1,5 @@
-PandwaRF has an Android SDK. 
+At least, PandwaRF has an Android SDK.
+The library is called _gollum_.
 You can include this library module to your Android project and develop your own application to drive your PandwaRF.
 
 # Installation
@@ -34,6 +35,8 @@ GollumDongle.getInstance(getActivity()).txSetup(freq, mod, drate);
 GollumDongle.getInstance(getActivity()).txSend(data.getBytes(), data.getBytes().length / 2, true);
 ```
 ## 4. Check the API documentation
+
+[PandwaRF API documentation can be found here.](https://comthings.github.io/PandwaRF/)
 
 ## 5. Check our Sample Android Applications
 
