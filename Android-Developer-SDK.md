@@ -28,7 +28,7 @@ dependencies {
 ## 3. Usage
 All PandwaRF methods are accessible using a singleton instance of GollumDongle class.
 
-### Scanning for PandwaRF devices
+### Scan for PandwaRF devices
 ```
 GollumDongle.getInstance(getActivity()).searchDevice(new ScannerListener() {
 	@Override
@@ -69,6 +69,24 @@ GollumDongle.getInstance(getActivity()).closeDevice();
 GollumDongle.getInstance(getActivity()).txSetup(freq, mod, drate);
 GollumDongle.getInstance(getActivity()).txSend(data.getBytes(), data.getBytes().length / 2, true);
 ```
+
+### Receive data
+
+```
+
+```
+
+### Spectrum Analyzer
+```
+
+```
+
+### Brute Force
+```
+
+```
+
+
 
 ## 4. Check the API documentation
 
