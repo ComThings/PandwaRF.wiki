@@ -52,6 +52,7 @@
 * [[CC1111 RfCat Commands | Developer-CC1111-RfCat-Commands]]
 * [[BLE Services & Characteristics | Developer-BLE-Services-Characteristics]]
 * [[Android Developer SDK | Android-Developer-SDK]]
+* [Abdroid API documentation](https://comthings.github.io/PandwaRF/)
 * [[RX Data Post Rest API | Android-RX-Data-Post-Rest-API]]
 
 **Support**
