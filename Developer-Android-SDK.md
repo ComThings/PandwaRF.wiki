@@ -25,7 +25,9 @@ dependencies {
 ```
 
 ## 3. Usage
-All PandwaRF methods are accesible using a singleton instance of GollumDongle
+All PandwaRF methods are accessible using a singleton instance of GollumDongle class.
+
+Ex.:
 
 ```
 GollumDongle.getInstance(getActivity()).txSetup(freq, mod, drate);
