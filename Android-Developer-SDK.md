@@ -160,26 +160,26 @@ GollumDongle.getInstance(getActivity()).rfBruteForceAttackStart(0, 433000000, 50
 		new GollumCallbackGetInteger() {
 			@Override
 			public void done(int result) {
-				Log.d(TAG, "Brute Force  successfully started");
-
+				Log.d(TAG, "Brute Force successfully started");   
 			}
 		});
 
+...
 
 // Get Brute Force status: do this from background thread
 GollumDongle.getInstance(activity).rfBruteForceAttackStatusUpdate(0, new GollumCallbackGetInteger() {
   @Override
   public void done(int status) {							
-  		Log.d(TAG, "New Brute force Status update: " + status);
-  
+  		Log.d(TAG, "New Brute force Status update: " + status);    
     }
   });   
 
+...
 
 GollumDongle.getInstance(activity).rfBruteForceAttackStop(0, new GollumCallbackGetInteger() {
 	@Override
 	public void done(int result) {
-		Log.d(TAG, "rfBruteForceAttackStop finished: " + result);
+		Log.d(TAG, "Brute Force finished: " + result);
 	}
 });
 ```
