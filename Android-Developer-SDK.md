@@ -34,7 +34,7 @@ GollumDongle.getInstance(getActivity()).searchDevice(new ScannerListener() {
 	@Override
 	public void onSignalNewDevice(final ExtendedBluetoothDevice device) {
 ...
-          GollumDongle.getInstance(getActivity()).openDevice(currentDevice, true, false, bleManagerCallbacks);
+          GollumDongle.getInstance(getActivity()).openDevice(device, true, false, bleManagerCallbacks);
 ...
 	}
 
@@ -55,7 +55,7 @@ GollumDongle.getInstance(getActivity()).stopSearchDevice();
 
 ### Open PandwaRF connection
 ```
-GollumDongle.getInstance(getActivity()).openDevice(currentDevice, true, false, bleManagerCallbacks);
+GollumDongle.getInstance(getActivity()).openDevice(device, true, false, bleManagerCallbacks);
 ```
 
 ### Close PandwaRF connection
@@ -66,7 +66,11 @@ GollumDongle.getInstance(getActivity()).closeDevice();
 ### Send data
 
 ```
-GollumDongle.getInstance(getActivity()).txSetup(freq, mod, drate);
+GollumDongle.getInstance(getActivity()).txSetup(freq, mod, datarate);
+
+// txSend() takes an ASCII buffer as input
+// 1 byte = 2 hex digits ==> Eg. "0xAB0F" is stored in data[] as [0x41, 0x42, 0x30, 0x46, ...]
+byte[] data = { 0x41, 0x42, 0x30, 0x46, ... };
 GollumDongle.getInstance(getActivity()).txSend(data.getBytes(), data.getBytes().length / 2, true);
 ```
 
@@ -76,8 +80,12 @@ Receive from background task:
 ```
 GollumDongle.getInstance(getActivity()).rxSetup(freq, mod, drate, frameLength);
 while(true) {
-    byte[] bufferHexLocal = new byte[frameLength];    // Local Hex buffer : range [0x00 to 0xFF]
-    rx_size = GollumDongle.getInstance(getActivity()).rxListen(bufferHexLocal, frameLength);
+    byte[] bufferHex = new byte[frameLength];    // Hex buffer : range [0x00 to 0xFF]
+    rx_size = GollumDongle.getInstance(getActivity()).rxListen(bufferHex , frameLength);
+
+    // Convert buffer to ASCII. Since 1 byte is coded in 2 ASCII digits, bufferAsciiStr size = bufferHex size * 2
+    String bufferAsciiStr = Utils.byteArrayToHexString(bufferHex, rx_size);
+
 }
 ```
 
