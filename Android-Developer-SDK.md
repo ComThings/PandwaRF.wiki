@@ -152,7 +152,36 @@ GollumDongle.getInstance(getActivity()).rfSpecanStop(0, new GollumCallbackGetInt
 
 ### Brute Force
 ```
+GollumDongle.getInstance(getActivity()).rfBruteForceAttackStart(0, 433000000, 5000, 0x30,
+		8, 0, 100,        // CodeWord: 8 bits, starts brute from index 0 to 100
+		5, true, 100,     // repeat each frame 5 times, use Little Endian for transmission, 100ms interframe
+		0x8E, 0xEE, 0x00, 0x00, // Symbols encoding
+		4, "80000000",   // Synchro word
+		new GollumCallbackGetInteger() {
+			@Override
+			public void done(int result) {
+				Log.d(TAG, "Brute Force  successfully started");
 
+			}
+		});
+
+
+// Get Brute Force status: do this from background thread
+GollumDongle.getInstance(activity).rfBruteForceAttackStatusUpdate(0, new GollumCallbackGetInteger() {
+  @Override
+  public void done(int status) {							
+  		Log.d(TAG, "New Brute force Status update: " + status);
+  
+    }
+  });   
+
+
+GollumDongle.getInstance(activity).rfBruteForceAttackStop(0, new GollumCallbackGetInteger() {
+	@Override
+	public void done(int result) {
+		Log.d(TAG, "rfBruteForceAttackStop finished: " + result);
+	}
+});
 ```
 
 
