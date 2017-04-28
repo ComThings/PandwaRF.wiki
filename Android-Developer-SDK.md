@@ -72,8 +72,34 @@ GollumDongle.getInstance(getActivity()).txSend(data.getBytes(), data.getBytes().
 
 ### Receive data
 
+Receive from background task:
+```
+GollumDongle.getInstance(getActivity()).rxSetup(freq, mod, drate, frameLength);
+while(true) {
+    byte[] bufferHexLocal = new byte[frameLength];    // Local Hex buffer : range [0x00 to 0xFF]
+    rx_size = GollumDongle.getInstance(getActivity()).rxListen(bufferHexLocal, frameLength);
+}
 ```
 
+Receive from UI thread:
+```
+GollumDongle.getInstance(getActivity()).rxSetup(freq, mod, drate, frameLength, new GollumCallbackGetInteger() {
+    @Override
+    public void done(int result) {
+        Log.d(TAG, "rxSetup finished: " + result);
+
+        while (true) {
+            byte[] bufferHex = new byte[frameLength];    // Local Hex buffer : range [0x00 to 0xFF]
+            rx_size = GollumDongle.getInstance(getActivity()).rxListen(bufferHex, frameLength, new GollumCallbackGetInteger() {
+                @Override
+                public void done(int result) {
+                    Log.d(TAG, "rxListen finished: " + rx_size);
+  
+                }
+            });
+        }
+    }
+});
 ```
 
 ### Spectrum Analyzer
