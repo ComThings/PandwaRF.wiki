@@ -1,7 +1,7 @@
 If your PandwaRF LEDs keep blinking without any possibility to connect to it, even after pressing the reset button then you have the possibility to force a Nordic BLE FW update:
 
 * Download [Nordic Semiconductor nRF Connect for Mobile](https://play.google.com/store/apps/details?id=no.nordicsemi.android.mcp&hl=fr)
-* Download the latest PandwaRF BLE Nordic binary (zip file)
+* Download the [latest PandwaRF BLE Nordic binary (zip file)](https://github.com/ComThings/PandwaRF/tree/master/SW/releases/Nordic)
 * Open the case
 * Press the [SW4 button](Hardware-Architecture#button-position) and keep it pressed
 * While the SW4 button is down, **press and release** the [Reset button](Hardware-Architecture#button-position) **without releasing SW4** 
