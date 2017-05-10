@@ -16,10 +16,11 @@ If your PandwaRF LEDs keep blinking without any possibility to connect, even aft
 * Nordic FW update shall begin...
 
 
+
 **Note:**
 
 [nRF Connect also exists for iOS](https://itunes.apple.com/fr/app/nrf-connect/id1054362403?mt=8)
-, but the procedure above has not been tested with it. Though above procedure will be exactly the same.
+, but we have not tested it. The procedure above should be exactly the same.
 
 
 
