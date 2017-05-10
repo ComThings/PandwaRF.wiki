@@ -58,8 +58,8 @@
 **Support**
 * [[FAQ | Support-FAQ]]
 * [[Tested Devices | Android-Tested-Devices]]
-* [[Issues | Support-Issues]]
 * [[Known Issues | Support-Known-Issues]]
+* [[How to report an issue| Support-How-to-report-an-issue]]
 * [Forum](http://pandwarf.boards.net/)
 * [Chat](https://gitter.im/ComThings/Lobby)
 
