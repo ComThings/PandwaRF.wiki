@@ -4,7 +4,7 @@ If your PandwaRF LEDs keep blinking without any possibility to connect to it, ev
 * Download the latest PandwaRF BLE Nordic binary (zip file)
 * Open the case
 * Press the SW4 button [SW4 button](Hardware-Architecture#button-position)
-* With the SW4 button pressed, press and release Reset button **without releasing SW4** 
+* While the SW4 button is down, **press and release** the [Reset button](Hardware-Architecture#button-position) **without releasing SW4** 
 * Orange and Red LEDs shall stay ON
 * Release SW4 button
 * In nRF Connect Android app, press Scan.
