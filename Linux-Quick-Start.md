@@ -16,7 +16,7 @@ In BUS Service tab, make sure the Enable USB switch is in ON position.
 
 Use **lsusb** to check if device is correcly enumerated:
 
-    [2132|08:31:38] djamil@ComThingsDjam2:~/ism/droids/bitbucket/PandwaRF/SW/rfcat$ lsusb   
+    djamil@ComThingsDjam2:~/PandwaRF/SW/rfcat$ lsusb   
     Bus 002 Device 022: ID 1d50:60ff OpenMoko, Inc.
     Bus 002 Device 021: ID 1a40:0801 Terminus Technology Inc.
     Bus 002 Device 002: ID 8087:0024 Intel Corp. Integrated Rate Matching Hub
@@ -25,7 +25,7 @@ You shall see **1d50:60ff OpenMoko, Inc.** somewhere. PID:**60ff** is for Pandwa
 
 If you don't see OpenMoko, then try **dmesg**:
 
-    [2141|08:36:14] djamil@ComThingsDjam2:~/ism/droids/bitbucket/PandwaRF/SW/rfcat$ dmesg 
+    djamil@ComThingsDjam2:~/PandwaRF/SW/rfcat$ dmesg 
     [9590773.957862] usb 2-1.6.4: new full-speed USB device number 32 using ehci-pci
     [9590779.051822] usb 2-1.6.4: device descriptor read/64, error -110
 
@@ -34,7 +34,7 @@ then just reset the dongle while still connected to USB by pressing the PandwaRF
 
 When everything works you should see:
 
-    [2143|08:37:57] djamil@ComThingsDjam2:~/ism/droids/bitbucket/PandwaRF/SW/rfcat$ dmesg
+    djamil@ComThingsDjam2:~/PandwaRF/SW/rfcat$ dmesg
     [9590888.844866] usb 2-1.6.4: device not accepting address 42, error -32             
     [9590889.205286] usb 2-1.6.4: new full-speed USB device number 44 using ehci-pci
     [9590889.314205] usb 2-1.6.4: not running at top speed; connect to a high speed hub
@@ -54,7 +54,7 @@ Instead just run rfcat from the directory PandwaRF/SW/rfcat
 
 Here is what you should get:
 
-    [2131|08:27:38] djamil@ComThingsDjam2:~/ism/droids/bitbucket/PandwaRF/SW/rfcat$ ./rfcat -r
+    djamil@ComThingsDjam2:~/PandwaRF/SW/rfcat$ ./rfcat -r
     'RfCat, the greatest thing since Frequency Hopping!'
 
     Research Mode: enjoy the raw power of rflib
