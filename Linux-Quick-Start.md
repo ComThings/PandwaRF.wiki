@@ -1,6 +1,8 @@
 The following guidelines have been tested with Ubuntu 16.04 LTS on a physical machine.
 We didn't test it on an Ubuntu image on a virtual machine running on Windows.
 
+Be sure to check also the Youtube video [PandwaRF Demo: Connect to a Linux Computer Using USB](https://youtu.be/XXEtbntAeWo)
+
 ## Download PandwaRF custom RfCat version
 To use RfCat with PandwaRF, you need to use our [custom RfCat version](https://github.com/ComThings/PandwaRF/tree/master/SW/rfcat).
 
