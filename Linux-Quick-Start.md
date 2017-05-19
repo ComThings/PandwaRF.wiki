@@ -1,18 +1,18 @@
 The following guidelines have been tested with Ubuntu 16.04 LTS on a physical machine.
 We didn't test it on an Ubuntu image on a virtual machine running on Windows.
 
-# Download PandwaRF custom RfCat version
+## Download PandwaRF custom RfCat version
 To use RfCat with PandwaRF, you need to use our [custom RfCat version](https://github.com/ComThings/PandwaRF/tree/master/SW/rfcat).
 
-# Enable USB on PandwaRF
+## Enable USB on PandwaRF
 Using PandwaRF Android application, connect to PandwaRF device in BLE.
 In BUS Service tab, make sure the Enable USB switch is in ON position.
 
-# Disconnect from BLE
+## Disconnect from BLE
 
-# Unplug then re-plug USB in
+## Unplug then re-plug USB in
 
-# Check if PandwaRF is detected by Linux
+## Check if PandwaRF is detected by Linux
 
 Use **lsusb** to check if device is correcly enumerated:
 
@@ -44,9 +44,11 @@ When everything works you should see:
     [9590889.317091] usb 2-1.6.4: Manufacturer: ComThings
     [9590889.317094] usb 2-1.6.4: SerialNumber: 0824
 
-# Have fun with RfCat
+## Have fun with RfCat
 I recommend to not use use the setup.py to install rfcat, since you may want to have multiple rfcat versions on your PC.
-Instead just run rfcat from the directory PandwaRF/SW/rfcat:
+Instead just run rfcat from the directory PandwaRF/SW/rfcat
+
+### RfCat in research mode
 
     ./rfcat -r
 
@@ -67,3 +69,6 @@ Here is what you should get:
         >>> d.RFrecv()
         >>> print d.reprRadioConfig()
 
+### RfCat Spectrum Analyser (SpecAn):
+    ./rfcat -s -f 433e6 -c 25000 -n 51
+    ./rfcat -s -f 868e6 -c 25000 -n 51
