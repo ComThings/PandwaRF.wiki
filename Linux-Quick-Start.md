@@ -1,26 +1,20 @@
-I recommend to not use use the setup.py to install rfcat, since you may want to have multiple rfcat versions on your PC.
-Instead just run rfcat from the directory PandwaRF/SW/rfcat:
+The following guidelines have been tested with Ubuntu 16.04 LTS on a physical machine.
+We didn't test it on an Ubuntu image on a virtual machine running on Windows.
 
-    ./rfcat -r
+# Download PandwaRF custom RfCat version
+To use RfCat with PandwaRF, you need to use our [custom RfCat version](https://github.com/ComThings/PandwaRF/tree/master/SW/rfcat).
 
-Here is what you should get:
+# Enable USB on PandwaRF
+Using PandwaRF Android application, connect to PandwaRF device in BLE.
+In BUS Service tab, make sure the Enable USB switch is in ON position.
 
-    [2131|08:27:38] djamil@ComThingsDjam2:~/ism/droids/bitbucket/PandwaRF/SW/rfcat$ ./rfcat -r
-    'RfCat, the greatest thing since Frequency Hopping!'
+# Disconnect from BLE
 
-    Research Mode: enjoy the raw power of rflib
+# Unplug then re-plug USB in
 
-    currently your environment has an object called "d" for dongle.  this is how 
-    you interact with the rfcat dongle:
-        >>> d.ping()
-        >>> d.setFreq(433000000)
-        >>> d.setMdmModulation(MOD_ASK_OOK)
-        >>> d.makePktFLEN(250)
-        >>> d.RFxmit("HALLO")
-        >>> d.RFrecv()
-        >>> print d.reprRadioConfig()
+# Check if PandwaRF is detected by Linux
 
-If it doesn't work, please use **lsusb** to check device correcly enumerated:
+Use **lsusb** to check if device is correcly enumerated:
 
     [2132|08:31:38] djamil@ComThingsDjam2:~/ism/droids/bitbucket/PandwaRF/SW/rfcat$ lsusb   
     Bus 002 Device 022: ID 1d50:60ff OpenMoko, Inc.
@@ -49,3 +43,27 @@ When everything works you should see:
     [9590889.317089] usb 2-1.6.4: Product: GollumRF Hack Dongle
     [9590889.317091] usb 2-1.6.4: Manufacturer: ComThings
     [9590889.317094] usb 2-1.6.4: SerialNumber: 0824
+
+# Have fun with RfCat
+I recommend to not use use the setup.py to install rfcat, since you may want to have multiple rfcat versions on your PC.
+Instead just run rfcat from the directory PandwaRF/SW/rfcat:
+
+    ./rfcat -r
+
+Here is what you should get:
+
+    [2131|08:27:38] djamil@ComThingsDjam2:~/ism/droids/bitbucket/PandwaRF/SW/rfcat$ ./rfcat -r
+    'RfCat, the greatest thing since Frequency Hopping!'
+
+    Research Mode: enjoy the raw power of rflib
+
+    currently your environment has an object called "d" for dongle.  this is how 
+    you interact with the rfcat dongle:
+        >>> d.ping()
+        >>> d.setFreq(433000000)
+        >>> d.setMdmModulation(MOD_ASK_OOK)
+        >>> d.makePktFLEN(250)
+        >>> d.RFxmit("HALLO")
+        >>> d.RFrecv()
+        >>> print d.reprRadioConfig()
+
