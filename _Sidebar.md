@@ -54,6 +54,7 @@
 * [[Android Developer SDK | Android-Developer-SDK]]
 * [Android API documentation](https://comthings.github.io/PandwaRF/)
 * [[RX Data Post Rest API | Android-RX-Data-Post-Rest-API]]
+* [[Software and available applications | Software-and-available-applications]]
 
 **Support**
 * [[FAQ | Support-FAQ]]
