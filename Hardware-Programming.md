@@ -19,8 +19,11 @@ Source code for CC1111 can be built using [SDCC](http://sdcc.sourceforge.net/)
 CC1111 FW can also be built for test & debug using [IAR Embedded Workbench for 8051 (Windows)](https://www.iar.com/iar-embedded-workbench/8051/)
 
 ## Flashing
-CC1111 can be flashed with [CC-Debugger](http://www.ti.com/tool/CC-DEBUGGER) and [SmartRF Flash Programmer](http://www.ti.com/tool/flash-programmer).
+### Windows
+CC1111 can be flashed with [Texas Instruments CC-Debugger](http://www.ti.com/tool/CC-DEBUGGER) and [SmartRF Flash Programmer](http://www.ti.com/tool/flash-programmer).
 
+### Linux
+[cc-tool](https://sourceforge.net/projects/cctool/) provides support for [Texas Instruments CC-Debugger](http://www.ti.com/tool/CC-DEBUGGER) for Linux OS in order to program 8051-based System-On-Chip devices: CC254x CC253x CC243x CC251x CC111x 
 
 ***
 
