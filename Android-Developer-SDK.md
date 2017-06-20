@@ -192,8 +192,10 @@ GollumDongle.getInstance(activity).rfBruteForceAttackStop(0, new GollumCallbackG
 
 ## 5. Check our Sample Android Applications
 
-* [Spectrum Analyzer sample application](https://github.com/ComThings/PandwaRF/tree/master/SW/Android/SampleApps/SpectrumAnalyzer)
-* [RX/TX sample application](https://github.com/ComThings/PandwaRF/tree/master/SW/Android/SampleApps/RxTx)
-* [JavaScript sample application](https://github.com/ComThings/PandwaRF/tree/master/SW/Android/SampleApps/JavaScript)
+[Sample Android Application](https://github.com/ComThings/PandwaRF/tree/master/SW/Android/SampleApps)
+
+* Spectrum Analyzer sample application
+* RX/TX sample application
+* JavaScript sample application
 
 
