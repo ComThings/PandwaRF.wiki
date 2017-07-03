@@ -1,4 +1,16 @@
 # Nordic
+## 0.9.14 - 29 June 2017 - New PandwaRF shipping version, not deployed over OTA
+* avoid making SPI self tests that will fail or block due to previous SPI error
+* remove duplicate CCTL FSM init when connected event received
+* Marauder specific code
+
+## 0.9.13 - 16 May 2017 - New PandwaRF shipping version, not deployed over OTA
+* Watchdog enabled
+* fix wrong BUS config read value
+* add support for Rev. DE & E
+* Read the UART RXD HW register only if the RX FIFO is not full
+* do not try to transmit UART data if TX FIFO is full
+* Marauder specific code
 
 ## 0.9.12 - 29 Mar 2017
 * add Brute Force Setup Function Mask/Value message to supported message list
@@ -30,6 +42,21 @@
 ***
 
 # CC1111  
+## 1.0.10 - 19 June 2017 - New PandwaRF shipping version, not deployed over OTA    
+* update freq/mode/datarate common data structure
+* update TESTx registers to improve low data rate sensitivity
+* fix wrong freq and mode endianness format of RF_SEND_CONFIG and PARSE_EXEC_BUTTON msg
+* Rogue specific code
+* Marauder specific code
+
+## 1.0.9 - 16 May 2017 - New PandwaRF shipping version, not deployed over OTA    
+* Minor changes
+
+## 1.0.8 - 12 May 2017    
+* update I2S bootloader presence flag to match CCTL
+* fix wrong return value in CMD_RFMODE ack frame
+* add helper function for RX config (SYNC/PKT/DW/FEC/CRC)
+* Rogue specific code
 
 ## 1.0.7 - 6 Apr 2017    
 * Brute Force: replace Sync/Tail words local copy by direct copy to byte table
