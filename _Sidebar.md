@@ -43,7 +43,7 @@
 * [Schematics](https://github.com/ComThings/PandwaRF/tree/master/HW/Schematics/Rev.D%201.60%2006_10_2016)
 * [[Programming | Hardware-Programming]]
 * [[Antennas | Hardware-Antennas]]
-* [[FW versions| Firmware-Versions]]
+* [[FW releases| Firmware-Releases]]
 
 **For developers**
 * [[Scripting with JavaScript | Developer-Scripting-JavaScript]]
