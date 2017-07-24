@@ -1,5 +1,14 @@
-If your PandwaRF LEDs keep blinking without any possibility to connect, even after pressing the reset button then you can choose to force a Nordic BLE FW update:
+If your PandwaRF LEDs keep blinking without any possibility to connect, even after pressing the reset button then you can choose to force a Nordic BLE FW update.
 
+# Warning 
+[Provided FW are only for PandwaRF version](https://github.com/ComThings/PandwaRF/tree/master/SW/releases/Nordic)
+, not Rogue or Marauder. 
+
+* Flashing a PandwaRF FW on a Rogue or Marauder HW will **revert your device back to a PandwaRF** !
+* We sometime ship PandwaRF with Nordic FW version more recent than what is currently available for OTA FW update. If you use the recovery procedure to downgrade a PandwaRF, you may have to wait until a new OTA FW update is triggered or we provide latest .hex FW.
+
+
+# Procedure
 * Download [Nordic Semiconductor nRF Connect for Android](https://play.google.com/store/apps/details?id=no.nordicsemi.android.mcp&hl=fr)
 * Download the [latest PandwaRF BLE Nordic binary (zip file)](https://github.com/ComThings/PandwaRF/tree/master/SW/releases/Nordic)
 * Open the case
