@@ -29,7 +29,7 @@ PandwaRF Big Rev.D (1.04)
 | BLE Firmware    | Waiting                               | Blink slowly (1 Hz)                          |                             |                        |
 | BLE Firmware    | BLE Advertising                       | Blink (T:2 sec, duty cycle: 10%)             |                             |                        |
 | BLE Firmware    | BLE Connected                         | On                                           |                             |                        |
-| BLE Firmware    | Battery Charging                      |                                              |                             | Blink fast             |
+| BLE Firmware    | Battery Charging                      |                                              |                             |              | Blink fast |
 | BLE Firmware    | Battery Charged                       |                                              |                             |                        | On             |
 | BLE Firmware    | Battery Low                           |                                              |                             |                        | Blink slowly   |
 | BLE Firmware    | Battery Critical                      |                                              |                             | Blink slowly           | Blink slowly   |
