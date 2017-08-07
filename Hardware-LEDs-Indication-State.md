@@ -26,8 +26,8 @@ PandwaRF Big Rev.D (1.04)
 | CCTL Bootloader | CCTL not needed, entering PM3         |                                              | Toggle 10 times every 300ms <img src="https://gifyu.com/images/led_green_blink_300ms.gif" alt="led_green_blink_300ms.gif" width="20"> | Same in opposite phase |
 | BLE Bootloader  | OTA DFU ongoing                       | <img src="https://gifyu.com/images/led_blue_on.png" alt="led_blue_on.png" width="20">    |         | <img src="https://gifyu.com/images/led_red_on.png" alt="led_red_on.png" width="20">    |
 | BLE Firmware    | Waiting for BL response               | Blink very fast (T:0.6 sec, duty cycle: 50%) |                             |                        |
-| BLE Firmware    | Waiting                               | Blink slowly (1 Hz)                          |                             |                        |
-| BLE Firmware    | BLE Advertising                       | Blink (T:5 sec, duty cycle: 10%)             |                             |                        |
+| BLE Firmware    | Waiting                               | 1 Hz <img src="https://gifyu.com/images/led_blue_blink_1Hz.gif" alt="led_blue_blink_1Hz.gif" width="20">                          |                             |                        |
+| BLE Firmware    | BLE Advertising                       | 0.2 Hz <img src="https://gifyu.com/images/led_blue_0.2Hz.gif" alt="led_blue_0.2Hz.gif" width="20">             |                             |                        |
 | BLE Firmware    | BLE Connected                         | <img src="https://gifyu.com/images/led_blue_on.png" alt="led_blue_on.png" width="20">        |          |      |
 | BLE Firmware    | Battery Charging                      |                                              |                             |              | 1 Hz  |
 | BLE Firmware    | Battery Charged                       |                                              |                             |                        | <img src="https://gifyu.com/images/led_orange_on.png" alt="led_orange_on.png" width="20"> |
