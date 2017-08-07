@@ -31,8 +31,8 @@ PandwaRF Big Rev.D (1.04)
 | BLE Firmware    | BLE Connected                         | <img src="https://gifyu.com/images/led_blue_on.png" alt="led_blue_on.png" width="20">        |          |      |
 | BLE Firmware    | Battery Charging                      |                                              |                             |              | 1 Hz |
 | BLE Firmware    | Battery Charged                       |                                              |                             |                        | <img src="https://gifyu.com/images/led_orange_on.png" alt="led_orange_on.png" width="20"> |
-| BLE Firmware    | Battery Low                           |                                              |                             |                        | 0.2 Hz   |
-| BLE Firmware    | Battery Critical                      |                                              |                             | 0.1 Hz          | 0.1 Hz   |
+| BLE Firmware    | Battery Low                           |                                              |                             |                        | 0.2 Hz <img src="https://gifyu.com/images/led_orange_blink_0.2Hz.gif" alt="led_orange_blink_0.2Hz.gif" width="20">   |
+| BLE Firmware    | Battery Critical                      |                                              |                             | 0.1 Hz          | 0.1 Hz <img src="https://gifyu.com/images/led_orange_blink_0.1Hz.gif" alt="led_orange_blink_0.1Hz.gif" width="20">   |
 | rfcat Firmware  | Rfcat Alive                           |                                              |                             |                        |
 | rfcat Firmware  | Rfcat RX or TX activity               |                                              | Blink when TX/RX            |                        |
 | rfcat Firmware  | Spectrum Analyzer                     |                                              |                             | Blink fast             |
