@@ -21,18 +21,18 @@ PandwaRF Big Rev.D (1.04)
 | CC1111          |                                       |                                              | rfcat TX/RX activity        | Error                  | USB            |
 |||||||
 | CCTL Bootloader | Waiting trigger to enter upgrade mode |                                              | Blink                       | Blink                  |
-| CCTL Bootloader | Waiting in upgrade mode               |                                              | <img src="https://gifyu.com/images/led_green_on.png" alt="led_green_on.png" width="20">                          | <img src="https://gifyu.com/images/led_red_on.png" alt="led_red_on.png" width="20">                     |
-| CCTL Bootloader | Error                                 |                                              |                             | <img src="https://gifyu.com/images/led_red_on.png" alt="led_red_on.png" width="20">                     |
+| CCTL Bootloader | Waiting in upgrade mode               |                                              | <img src="https://gifyu.com/images/led_green_on.png" alt="led_green_on.png" width="20">    | <img src="https://gifyu.com/images/led_red_on.png" alt="led_red_on.png" width="20">    |
+| CCTL Bootloader | Error                                 |                                              |                             | <img src="https://gifyu.com/images/led_red_on.png" alt="led_red_on.png" width="20">   |
 | CCTL Bootloader | CCTL not needed, entering PM3         |                                              | Toggle 10 times every 300ms | Same in opposite phase |
-| BLE Bootloader  | OTA DFU ongoing                       | <img src="https://gifyu.com/images/led_blue_on.png" alt="led_blue_on.png" width="20">                                           |                             | <img src="https://gifyu.com/images/led_red_on.png" alt="led_red_on.png" width="20">                     |
+| BLE Bootloader  | OTA DFU ongoing                       | <img src="https://gifyu.com/images/led_blue_on.png" alt="led_blue_on.png" width="20">    |         | <img src="https://gifyu.com/images/led_red_on.png" alt="led_red_on.png" width="20">    |
 | BLE Firmware    | Waiting for BL response               | Blink very fast (T:0.6 sec, duty cycle: 50%) |                             |                        |
 | BLE Firmware    | Waiting                               | Blink slowly (1 Hz)                          |                             |                        |
-| BLE Firmware    | BLE Advertising                       | Blink (T:2 sec, duty cycle: 10%)             |                             |                        |
-| BLE Firmware    | BLE Connected                         | <img src="https://gifyu.com/images/led_blue_on.png" alt="led_blue_on.png" width="20">                                           |                             |                        |
-| BLE Firmware    | Battery Charging                      |                                              |                             |              | Blink fast |
-| BLE Firmware    | Battery Charged                       |                                              |                             |                        | <img src="https://gifyu.com/images/led_orange_on.png" alt="led_orange_on.png" width="20">             |
-| BLE Firmware    | Battery Low                           |                                              |                             |                        | Blink slowly   |
-| BLE Firmware    | Battery Critical                      |                                              |                             | Blink slowly           | Blink slowly   |
+| BLE Firmware    | BLE Advertising                       | Blink (T:5 sec, duty cycle: 10%)             |                             |                        |
+| BLE Firmware    | BLE Connected                         | <img src="https://gifyu.com/images/led_blue_on.png" alt="led_blue_on.png" width="20">        |          |      |
+| BLE Firmware    | Battery Charging                      |                                              |                             |              | 1 Hz |
+| BLE Firmware    | Battery Charged                       |                                              |                             |                        | <img src="https://gifyu.com/images/led_orange_on.png" alt="led_orange_on.png" width="20"> |
+| BLE Firmware    | Battery Low                           |                                              |                             |                        | 0.2 Hz   |
+| BLE Firmware    | Battery Critical                      |                                              |                             | 0.1 Hz          | 0.1 Hz   |
 | rfcat Firmware  | Rfcat Alive                           |                                              |                             |                        |
 | rfcat Firmware  | Rfcat RX or TX activity               |                                              | Blink when TX/RX            |                        |
 | rfcat Firmware  | Spectrum Analyzer                     |                                              |                             | Blink fast             |
