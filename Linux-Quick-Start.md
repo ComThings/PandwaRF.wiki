@@ -5,6 +5,7 @@ Be sure to check also the Youtube video [PandwaRF Demo: Connect to a Linux Compu
 
 ## Download PandwaRF custom RfCat version
 To use RfCat with PandwaRF, you need to use our [custom RfCat version](https://github.com/ComThings/PandwaRF/tree/master/SW/rfcat).
+[Original RfCat SW can be found here (new GitHub repo)](https://github.com/atlas0fd00m/rfcat). Warning, the original RfCat SW might not work with PandwaRF as we have different messages ID and new messages.
 
 ## Enable USB on PandwaRF
 Using PandwaRF Android application, connect to PandwaRF device in BLE.
