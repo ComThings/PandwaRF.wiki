@@ -45,6 +45,14 @@ In the Android app, if you notice you have a "**Current** [Nordic/CC1111] FW Ver
 ***
 
 # CC1111  
+## 1.0.12 - 31 August 2017 - New PandwaRF shipping version, **deployed over OTA**    
+* USB fixes
+
+## 1.0.11 - 29 June 2017 - New PandwaRF shipping version, not deployed over OTA    
+* Brute Force: change start/stop/status variable from 16 to 32 bits
+* Rogue specific code
+* Marauder specific code
+
 ## 1.0.10 - 19 June 2017 - New PandwaRF shipping version, not deployed over OTA    
 * update freq/mode/datarate common data structure
 * update TESTx registers to improve low data rate sensitivity
