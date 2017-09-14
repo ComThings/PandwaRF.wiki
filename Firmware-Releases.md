@@ -2,6 +2,17 @@ Note: It may happen that we ship new PandwaRF with more recent FW versions than 
 In the Android app, if you notice you have a "**Current** [Nordic/CC1111] FW Version" higher than "**Last** [Nordic/CC1111] FW Version", don't panic, there is no issue and no need to downgrade manually your PandwaRF. If needed your PandwaRF will be automatically upgraded during next FW OTA campaign.
 
 # Nordic
+## 0.9.16 - 14 Sept 2017 - New PandwaRF shipping version, not deployed over OTA
+* when USB plugged-in, shut down CC1111 only if no RF activity is ongoing
+* do not power down fuel gauge
+* do not shut down CC1111 if boot is ongoing
+* use UART PM sleep message to shut down CC1111 on USB unplug or BLE disconnect
+* remove CC_BT_GPIO_BL_RUNNING from pin calling the GPIOTE event handler
+* change BT_CC_RESET_CC1111 GPIO pin to no pull
+
+## 0.9.15 - 4 August 2017 - New PandwaRF shipping version, not deployed over OTA
+* make NVM write while SD is disabled
+
 ## 0.9.14 - 29 June 2017 - New PandwaRF shipping version, not deployed over OTA
 * avoid making SPI self tests that will fail or block due to previous SPI error
 * remove duplicate CCTL FSM init when connected event received
@@ -44,7 +55,13 @@ In the Android app, if you notice you have a "**Current** [Nordic/CC1111] FW Ver
 
 ***
 
-# CC1111  
+# CC1111
+## 1.0.14 - 15 Sept 2017 - New PandwaRF shipping version, not deployed over OTA   
+* add settings to automatically enable TX/RX power amplifiers
+
+## 1.0.13 - 14 Sept 2017 - New PandwaRF shipping version, not deployed over OTA  
+* Sleep mode: disable TX/RX amplifiers and force RF switches into shutdown mode on sleep
+
 ## 1.0.12 - 31 August 2017 - New PandwaRF shipping version, **deployed over OTA**    
 * USB fixes
 
