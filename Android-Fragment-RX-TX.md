@@ -6,6 +6,7 @@ This tab is used to:
 
 # Parameters that need to be set up before use
 * **Frequency** in Hz: the range is [300000000, 928000000] Hz
+* **RX Filter BW** in KHz: Receiver Channel Filter Bandwidth: For best performance, the channel filter bandwidth should be selected so that the signal bandwidth occupies at most 80% of the channel filter bandwidth. If you have strange results with the Auto value, it probably means that you signal you are trying to capture is not centered onto the **Frequency** value. Solution can be to adjust the **Frequency** or to increase the RX Filter BW (but doing so may capture also other side signals). The range is [54-750 KHz].
 * **Modulation**: 2-FSK, GFSK, MSK, ASK, and OOK modulation formats are supported
 * **Data rate**: do not go higher than 10000 Bits/s if you are doing data capture. Remember: it is always better to know the target device data rate. See [[Data Rate Measurement | Android-Data-Rate-Measurement]] for more information.
 * **Repeat**: 0 (no repetition)
