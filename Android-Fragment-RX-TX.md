@@ -43,6 +43,38 @@ To measure the data rate of the RF device you want to sniff, check [[Rx Data Rat
 
 
 
+# Step by step for capturing RF data from a keyfob
+* Find the frequency of the keyfob to capture 
+* Always try to know the center frequency onto which the keyfob is transmitting. 
+* Setting the correct frequency has an impact on RX data (of course). The less you know the exact frequency, the more you need to increase the RX channel filter bandwidth to get a chance to capture the keyfob signal. But you also get more RF noise...
+* For example 433 MHz is not enough information, you need to know if it is 433.42 MHz, 433.92 MHz, etc...
+* If you don't know exactly the frequency, you will need to fine tune the RX channel filter bandwidth and increase it step by step until you receive correct data. Data is assumed correct when it is not all zeros.
+* As a general rule, 80% of the signal to capture shall be within Frequency +/- RX channel filter bandwidth.
+Quoting the CC1111 specification: "For best performance, the channel filter bandwidth should be selected so that the signal bandwidth occupies at most 80% of the channel filter bandwidth."
+
+If you think it is around 433.x, but don't know really, I suggest try 433.92 with a RX filter bandwidth set to 150KHz.
+
+Note: You can measure the exact frequency by using the PandwaRF Spectrum analyzer. But it is as precise as a RTL-SDR, but it should do the trick.
+
+## Modulation
+You also need to know what is the modulation. Keyfobs are mostly OOK, but we have also seen PSK or 2-FSK.
+
+## Data rate
+* Measure the keyfob data rate by pressing the data rate "Measure" button. Press keyfob button to force transmission until data rate stops changing.
+* Increase desired payload to 250 bytes to be sure to receive enough data. You can always reduce it later if you see your keyfob transmits less than 250 bytes. 
+ 
+## Start the capture
+Press Sniff button and wait until PandwaRF is ready (status is "Receiving") 
+Force transmission by pressing the keyfob button
+
+The data captured should look like some random data. 
+* If there is no data captured, it means that the frequency is not correct at all.
+* If you get all zero, it means that frequency is almost correct, or RX filter bandwidth is too small.
+In both cases, try again with another frequency/RX filter bandwidth as described previously.
+
+Note:
+You need to be out of range of the keyfob receiver (aka car), as you don't want the code to be sent by the keyfob to be captured and used/invalidated by the car. Otherwise it will no more be valid when replayed by the PandwaRF.
+
 
 
 
