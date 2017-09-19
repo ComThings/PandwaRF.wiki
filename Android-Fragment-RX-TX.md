@@ -44,8 +44,8 @@ To measure the data rate of the RF device you want to sniff, check [[Rx Data Rat
 
 
 # Step by step for capturing RF data from a keyfob
-* Find the frequency of the keyfob to capture 
-* Always try to know the center frequency onto which the keyfob is transmitting. 
+## Find the frequency of the keyfob to capture 
+* Always try to know the center frequency onto which the keyfob is transmitting (!). 
 * Setting the correct frequency has an impact on RX data (of course). The less you know the exact frequency, the more you need to increase the RX channel filter bandwidth to get a chance to capture the keyfob signal. But you also get more RF noise...
 * For example 433 MHz is not enough information, you need to know if it is 433.42 MHz, 433.92 MHz, etc...
 * If you don't know exactly the frequency, you will need to fine tune the RX channel filter bandwidth and increase it step by step until you receive correct data. Data is assumed correct when it is not all zeros.
