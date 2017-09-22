@@ -60,6 +60,9 @@ In the Android app, if you notice you have a "**Current** [Nordic/CC1111] FW Ver
 ***
 
 # CC1111
+## 1.0.15 - 22Sept 2017 - New PandwaRF shipping version, deployed over OTA   
+* set AGC before entering RX mode
+
 ## 1.0.14 - 15 Sept 2017 - New PandwaRF shipping version, not deployed over OTA   
 * add settings to automatically enable TX/RX power amplifiers
 
