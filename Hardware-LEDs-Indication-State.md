@@ -4,13 +4,13 @@ LEDs indication states
 PandwaRF Big Rev.D (1.04)
 -------------------------
 
-|       |        |            | ISP130301 |                 | CC1111 |            |
-|-------|--------|------------|-----------|-----------------|--------|------------|
-| Eye   | LED id | Color      | Pin       | Used for        | Pin    | Used for   |
-| Right | 2      |  <img src="https://gifyu.com/images/led_orange_on.png" alt="led_orange_on.png" width="20"> Orange | 2         | Charging status | P1_3   | USB        |
-| Right | 4      | <img src="https://gifyu.com/images/led_blue_on.png" alt="led_blue_on.png" width="20"> Blue  | 8         | BLE state       | P1_0   | Do not use |
-| Left  | 1      | <img src="https://gifyu.com/images/led_green_on.png" alt="led_green_on.png" width="20"> Green | 1         | Do not use      | P1_2   | RX/TX      |
-| Left  | 3      | <img src="https://gifyu.com/images/led_red_on.png" alt="led_red_on.png" width="20"> Red   | 0         | Error           | P1_1   | Error      |
+|       |        |                                                                                                  | ISP130301 | ISP130301       | CC1111 | CC1111     |
+|-------|--------|--------------------------------------------------------------------------------------------------|-----------|-----------------|--------|------------|
+| Eye   | LED id | Color                                                                                            | Pin       | Used for        | Pin    | Used for   |
+| Right | 2      | <img src="https://gifyu.com/images/led_orange_on.png" alt="led_orange_on.png" width="20"> Orange | 2         | Charging status | P1_3   | USB        |
+| Right | 4      | <img src="https://gifyu.com/images/led_blue_on.png" alt="led_blue_on.png" width="20"> Blue       | 8         | BLE state       | P1_0   | Do not use |
+| Left  | 1      | <img src="https://gifyu.com/images/led_green_on.png" alt="led_green_on.png" width="20"> Green    | 1         | Do not use      | P1_2   | RX/TX      |
+| Left  | 3      | <img src="https://gifyu.com/images/led_red_on.png" alt="led_red_on.png" width="20"> Red          | 0         | Error           | P1_1   | Error      |
 
 ------------------------------------------------------------------------
 
