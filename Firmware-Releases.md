@@ -60,7 +60,14 @@ In the Android app, if you notice you have a "**Current** [Nordic/CC1111] FW Ver
 ***
 
 # CC1111
-## 1.0.15 - 22Sept 2017 - New PandwaRF shipping version, deployed over OTA   
+## 1.0.17 - 10 Oct 2017 - New PandwaRF shipping version, deployed over OTA   
+* fix missing USB init if USB unplugged when booting
+
+## 1.0.16 - 29 Sept 2017 - New PandwaRF shipping version, deployed over OTA   
+* brute force: always activate TX power amplifier
+* RF jamming: always activate TX power amplifier
+
+## 1.0.15 - 22 Sept 2017 - New PandwaRF shipping version, deployed over OTA   
 * set AGC before entering RX mode
 
 ## 1.0.14 - 15 Sept 2017 - New PandwaRF shipping version, not deployed over OTA   
