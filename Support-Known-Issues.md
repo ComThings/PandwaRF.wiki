@@ -33,6 +33,9 @@ We know the Specan has some issues. Please do not change the settings on the fly
 Reduce the Packet Interval. Warning: reducing packet interval too low may overflow the BLE link.
 If you still experience low data rate, then it is probably because your phone policy doesn't allow BLE connection with small Connection Interval value. This implies low throughput. Please have a look at [[Measuring the throughput of the BLE link between your Android phone and PandwaRF | Android-Fragment-Ble-Perf]]
 
+# HiSilicon Kirin chipsets
+There is very poor BLE throughput with the Kirin 655 chipset (Huawei Honor 6X).
+Probably many phones using the Kirin family chipset have same BLE performance issue, so we encourage you to use another brand.
 
 
 
