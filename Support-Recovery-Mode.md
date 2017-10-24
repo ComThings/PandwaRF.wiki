@@ -5,6 +5,7 @@ If your PandwaRF LEDs keep blinking without any possibility to connect, even aft
 , not Rogue or Marauder. 
 
 * Flashing a PandwaRF FW on a Rogue or Marauder HW will **revert your device back to a PandwaRF** !
+* If you own a Rogue or Marauder, please contact us before updating the FW.
 * We sometime ship PandwaRF with Nordic FW version more recent than what is currently available for OTA FW update. If you use the recovery procedure to downgrade a PandwaRF, you may have to wait until a new OTA FW update is triggered or we provide latest .hex FW.
 
 
