@@ -2,7 +2,14 @@ Note: It may happen that we ship new PandwaRF with more recent FW versions than 
 In the Android app, if you notice you have a "**Current** [Nordic/CC1111] FW Version" higher than "**Last** [Nordic/CC1111] FW Version", don't panic, there is no issue and no need to downgrade manually your PandwaRF. If needed your PandwaRF will be automatically upgraded during next FW OTA campaign.
 
 # Nordic
-## 0.9.19 - 17 Oct2017 - New PandwaRF shipping version, deployed over OTA
+## 0.9.20 - 26 Oct 2017 - New PandwaRF shipping version, not deployed over OTA
+* do not rise immediate USB enable GPIO to CC1111 when USB is enabled in BUS config (BLE has priority over USB)
+* enable CC1111 USB at boot if USB power source detected
+* remove duplicate CC1111 GPIO wakeup
+* add param in USB disable function to not generate rising edge on BT_CC_GPIO_ENABLE_USB
+* fix wrong advertizing name used, model name instead of adv. device name
+
+## 0.9.19 - 17 Oct 2017 - New PandwaRF shipping version, not deployed over OTA
 * fix self test value not cleared before set, causing wrong USB enable status
 
 ## 0.9.17 - 22 Sept 2017 - New PandwaRF shipping version, deployed over OTA
@@ -63,6 +70,13 @@ In the Android app, if you notice you have a "**Current** [Nordic/CC1111] FW Ver
 ***
 
 # CC1111
+## 1.0.18 - 10 Oct 2017 - New PandwaRF shipping version, deployed over OTA   
+* Brute Force: send a BF status update at each attempt if connected in USB
+* Data Rate Measurement: send meas report only if data detected
+* Data Rate Measurement: pass in DRM start message the number of occurence needed for a duration to be elected as the winner
+* add message to get the amplifier mode (RF amp external to CC1111)
+* remove duplicate USB init when deprecated CMD_USB_ENABLE msg is received
+
 ## 1.0.17 - 10 Oct 2017 - New PandwaRF shipping version, deployed over OTA   
 * fix missing USB init if USB unplugged when booting
 
