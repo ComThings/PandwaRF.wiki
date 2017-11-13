@@ -100,6 +100,5 @@ The nRF51822 FW is composed of:
 
 So take care to flash also a bootloader and a SoftDevice (S110 v8.0.0), otherwise PandwaRF won't start.
 
-
-
+[[https://github.com/ComThings/PandwaRF/blob/release/images/Nordic_FW_memory_regions.jpg|alt=Nordic FW memory regions]]
 
