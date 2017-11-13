@@ -91,6 +91,8 @@ Bonus: nRF51 Dongle can also be used by [Wireshark](https://www.wireshark.org/) 
 
 [nRFgo Studio](https://www.nordicsemi.com/eng/Products/2.4GHz-RF/nRFgo-Studio) allows you to flash a bootloader or a SoftDevice to your nRF51822 flash memory.
 
+
+### Nordic FW memory regions
 Warning: 
 Flashing the PandwaRF provided Nordic binaries to a blank device is not enough.
 The nRF51822 FW is composed of: 
@@ -98,7 +100,6 @@ The nRF51822 FW is composed of:
 * SoftDevice (Bluetooth LE stack)
 * PandwaRF FW
 
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/Nordic_FW_memory_regions.jpg|alt=Nordic FW memory regions]]
+
 So take care to flash also a bootloader and a SoftDevice (S110 v8.0.0), otherwise PandwaRF won't start.
-
-[[https://github.com/ComThings/PandwaRF/blob/release/images/Nordic_FW_memory_regions.jpg|alt=Nordic FW memory regions]]
-
