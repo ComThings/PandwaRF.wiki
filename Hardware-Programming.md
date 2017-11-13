@@ -1,3 +1,12 @@
+If you have a developer version (PandwaRF bare), you migh be interested in how to program and flash your device.
+There are 2 versions of the PandwaRF bare:
+* PandwaRF bare with FW ==> works out of the box as a regular PandwaRF
+* PandwaRF bare without FW ==> requires you develop your own FW
+
+In PandwaRF bare with FW version, if you erase the FW, you will only be able to re-install the Nordic FW.
+The CC1111 FW will be lost, and **you will not be able to reflash CC1111** as we don't provide CC1111 FW binaries.
+
+
 # CC1111 RF Transceiver
 
 The Texas Instruments CC1111 is a Low-Power SoC (System-on-Chip) with 8051 MCU, Memory, Sub-1 GHz RF Transceiver, and USB Controller.
@@ -81,6 +90,16 @@ Bonus: nRF51 Dongle can also be used by [Wireshark](https://www.wireshark.org/) 
 ## Flashing
 
 [nRFgo Studio](https://www.nordicsemi.com/eng/Products/2.4GHz-RF/nRFgo-Studio) allows you to flash a bootloader or a SoftDevice to your nRF51822 flash memory.
+
+Warning: 
+Flashing the PandwaRF provided Nordic binaries to a blank device is not enough.
+The nRF51822 FW is composed of: 
+* Bootloader
+* SoftDevice (Bluetooth LE stack)
+* PandwaRF FW
+
+So take care to flash also a bootloader and a SoftDevice (S110 v8.0.0), otherwise PandwaRF won't start.
+
 
 
 
