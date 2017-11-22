@@ -62,6 +62,7 @@
 * [[Known Issues | Support-Known-Issues]]
 * [[How to report an issue| Support-How-to-report-an-issue]]
 * [[Recovery mode| Support-Recovery-Mode]]
+* [[Product return information| Support-Product-Return-Information]]
 * [Forum](http://pandwarf.boards.net/)
 * [Chat](https://gitter.im/ComThings/Lobby)
 
