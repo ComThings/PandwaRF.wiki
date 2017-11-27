@@ -28,7 +28,8 @@ dependencies {
 ## 3. Usage
 All PandwaRF methods are accessible using a singleton instance of GollumDongle class.
 
-### Scan for PandwaRF devices
+### BLE connection
+#### BLE scan for PandwaRF devices
 ```
 GollumDongle.getInstance(getActivity()).searchDevice(new ScannerListener() {
 	@Override
@@ -48,19 +49,59 @@ GollumDongle.getInstance(getActivity()).searchDevice(new ScannerListener() {
 });
 ```
 
-### Stop scanning for PandwaRF devices
+#### Stop BLE scanning for PandwaRF devices
 ```
 GollumDongle.getInstance(getActivity()).stopSearchDevice();
 ```
 
-### Open PandwaRF connection
+#### Open PandwaRF connection
 ```
 GollumDongle.getInstance(getActivity()).openDevice(device, true, false, bleManagerCallbacks);
 ```
 
-### Close PandwaRF connection
+#### Close PandwaRF connection
 ```
 GollumDongle.getInstance(getActivity()).closeDevice();
+```
+
+#### Pause PandwaRF connection
+in your activity onPause() method
+```
+@Override
+protected void onPause() {
+...
+        // If you want to keep BLE background connection
+	if (isKeepConnectionInBackgroundEnabled()) {
+		Log.d(TAG, "BLE connection pause, going to background");
+		GollumDongle.getInstance(getParent()).pause();
+	}	
+...
+```
+
+#### Resume PandwaRF connection
+in your activity onResume() method
+```
+@Override
+protected void onResume() {
+...
+        // If you want to resume BLE background connection
+	if (isKeepConnectionInBackgroundEnabled()) {
+		Log.d(TAG, "Auto reconnect - onResume() - to last BLE mac address");
+		GollumDongle.getInstance(this).reconnect("");
+	}	
+...
+```
+
+### USB connection
+
+### App closing
+in your activity onDestroy() method
+```
+@Override
+protected void onDestroy() {
+...
+   GollumDongle.getInstance(this).destroy();
+...
 ```
 
 ### Send data
