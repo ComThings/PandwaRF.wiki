@@ -29,6 +29,11 @@ dependencies {
 All PandwaRF methods are accessible using a singleton instance of GollumDongle class.
 
 ### BLE connection
+#### Register for BLE callbacks
+```
+GollumDongle.getInstance(getActivity()).setBleManagerAppCallbacks(bleManagerCallbacks);
+```
+
 #### BLE scan for PandwaRF devices
 ```
 GollumDongle.getInstance(getActivity()).searchDevice(new ScannerListener() {
@@ -73,6 +78,7 @@ protected void onPause() {
         // If you want to keep BLE background connection
 	if (isKeepConnectionInBackgroundEnabled()) {
 		Log.d(TAG, "BLE connection pause, going to background");
+                // Warning: Do not call this if connected in USB
 		GollumDongle.getInstance(getParent()).pause();
 	}	
 ...
@@ -93,6 +99,27 @@ protected void onResume() {
 ```
 
 ### USB connection
+
+#### Register for USB callbacks
+```
+GollumDongle.getInstance(getActivity()).setUsbManagerAppCallbacks(usbManagerCallbacks);
+```
+
+#### React to USB events
+When USB is connected/disconnected, the following methods are called
+  public void onUsbDeviceConnected(String deviceName);
+  public void onUsbDeviceDisconnected(String deviceName);
+
+#### Warning about USB Pause
+If you are connected in USB, do not call the pause() method.
+```
+@Override
+protected void onPause() {
+...
+  // Warning: Do not call this if connected in USB
+  GollumDongle.getInstance(getParent()).pause();
+...
+```
 
 ### App closing
 in your activity onDestroy() method
