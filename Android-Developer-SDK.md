@@ -108,12 +108,12 @@ GollumDongle.getInstance(getActivity()).setUsbManagerAppCallbacks(usbManagerCall
 #### React to USB events
 When USB is connected/disconnected, the following methods are called
 ```
-  public void onUsbDeviceConnected(String deviceName);
-  public void onUsbDeviceDisconnected(String deviceName);
+public void onUsbDeviceConnected(String deviceName);
+public void onUsbDeviceDisconnected(String deviceName);
 ```
 
 #### Warning about USB Pause
-If you are connected in USB, do not call the pause() method.
+**Do not call the pause() method if you are connected in USB.**
 ```
 @Override
 protected void onPause() {
