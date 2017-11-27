@@ -25,7 +25,7 @@ dependencies {
 }
 ```
 
-## 3. Usage
+## 3. Connection
 All PandwaRF methods are accessible using a singleton instance of GollumDongle class.
 
 ### BLE connection
@@ -133,6 +133,7 @@ protected void onDestroy() {
 ...
 ```
 
+## 4. Communication with PandwaRF
 ### Send data
 
 ```
