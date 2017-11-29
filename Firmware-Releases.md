@@ -2,7 +2,7 @@ Note: It may happen that we ship new PandwaRF with more recent FW versions than 
 In the Android app, if you notice you have a "**Current** [Nordic/CC1111] FW Version" higher than "**Last** [Nordic/CC1111] FW Version", don't panic, there is no issue and no need to downgrade manually your PandwaRF. If needed your PandwaRF will be automatically upgraded during next FW OTA campaign.
 
 # Nordic
-## 0.9.20 - 26 Oct 2017 - New PandwaRF shipping version, not deployed over OTA
+## 0.9.20 - 26 Oct 2017 - New PandwaRF shipping version, deployed over OTA
 * do not rise immediate USB enable GPIO to CC1111 when USB is enabled in BUS config (BLE has priority over USB)
 * enable CC1111 USB at boot if USB power source detected
 * remove duplicate CC1111 GPIO wakeup
