@@ -70,6 +70,11 @@ In the Android app, if you notice you have a "**Current** [Nordic/CC1111] FW Ver
 ***
 
 # CC1111
+## 1.0.19 - 29 Nov 2017 - New PandwaRF shipping version, deployed over OTA   
+* Brute Force: remove freq/drate/mod from BF messages
+* Fix power settings based on modulation format
+* Jamming: add stop frequency to jam a frequency range
+
 ## 1.0.18 - 10 Oct 2017 - New PandwaRF shipping version, deployed over OTA   
 * Brute Force: send a BF status update at each attempt if connected in USB
 * Data Rate Measurement: send meas report only if data detected
