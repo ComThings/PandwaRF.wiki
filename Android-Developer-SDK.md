@@ -76,7 +76,7 @@ in your activity onPause() method
 protected void onPause() {
 ...
         // If you want to keep BLE background connection
-	if (isKeepConnectionInBackgroundEnabled()) {
+	if (!isKeepConnectionInBackgroundEnabled()) {
 		Log.d(TAG, "BLE connection pause, going to background");
                 // Warning: Do not call this if connected in USB
 		GollumDongle.getInstance(getParent()).pause();
@@ -91,7 +91,7 @@ in your activity onResume() method
 protected void onResume() {
 ...
         // If you want to resume BLE background connection
-	if (isKeepConnectionInBackgroundEnabled()) {
+	if (!isKeepConnectionInBackgroundEnabled()) {
 		Log.d(TAG, "Auto reconnect - onResume() - to last BLE mac address");
 		GollumDongle.getInstance(this).reconnect("");
 	}	
@@ -118,8 +118,8 @@ public void onUsbDeviceDisconnected(String deviceName);
 @Override
 protected void onPause() {
 ...
-  // Warning: Do not call this if connected in USB
-  GollumDongle.getInstance(getParent()).pause();
+  // Warning: Do not call pause() if connected in USB
+  //GollumDongle.getInstance(getParent()).pause();
 ...
 ```
 
