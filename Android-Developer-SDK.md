@@ -20,7 +20,7 @@ allprojects {
 ```
 dependencies {
     ...
-    compile 'com.comthings.pandwarf:gollum:0.7.22'
+    compile 'com.comthings.pandwarf:gollum:0.8.0'
     ...
 }
 ```
