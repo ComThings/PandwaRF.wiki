@@ -1,0 +1,94 @@
+The PandwaRF device bounty is a program where you can share your device’s Radiofrequency data with us and get rewarded for it.
+
+We increase our RF database and you get rewards.
+### Why participate?
+1.	Depending on the devices you provide and their type, you receive a discount on our website, a [PandwaRF](https://shop.trycelery.com/page/5764136fa9e2cb11007e78cf) or even a [PandwaRF Rogue Pro](https://shop.trycelery.com/page/58f8933d7c749f120080fd0a). Find out more about the reward system below.
+2.	It will benefit you and all the PandwaRF users. We will do our best to integrate as many devices as possible in the PandwaRF app. 
+3.	It is a pretty simple task which doesn’t require a lot of time, 
+4.	you also get rewarded for it.
+5.	Some of the devices won’t be integrated, depending on the type of device, but in this case you still get a reward.
+### What do I need ?
+Here is what you need to do in order to participate in the device bounty:
+*	A Software Defined Radio (RTL-SDR, HackRF, BladeRF, etc…)
+* 	A SDR software (SDR#, HDSDR, …) or even better: URH - https://github.com/jopohl/urh
+* 	A RF device to capture (remote control, keyfob, detector, chime, …)
+### What do we need ?
+If you are doing this contest and made it to this point, you have the skills to capture some RF data.
+
+We need basic information about the device you captured (aka RF data): 
+* 	Brand/model/reference of the device
+* 	URL where we can see it/buy it, with pictures
+* 	Frequency (mandatory): must be in the range: 300-348 MHz, 391-464 MHz and 782-928 MHz
+* 	Modulation: must be ASK/OOK/MSK/2-FSK/GFSK 
+* 	Data rate in bits/s
+* 	Codeword length (in symbol)
+* 	Synchro & tails bits before/after codeword
+* 	Repetition: number of time the codeword is repeated
+* 	Position of the fixed and variable part if any
+* 	Symbol encoding:  1 Symbol can be encoded using several bits. Eg. Symbol 0: 0x8E, symbol 1: 0xEE, etc…
+* 	1 or several files containing I/Q samples (these are big files) or a wav file with high sampling rate (at least 1M Sample/s). Share the files with us (pandwarf_device_bounty@comthings.com). You can use any file sharing service you want (WeTransfer, Dropbox, etc…), 
+* A brief description of what actions correspond to the I/Q samples file (eg. Push button 1 then push button 2, Arm then disarm, etc…). If there are several actions in the same file, indicate the timing of each action.
+* 	If there is a logical encoding of data (symbol encoding, fixed part, variable part, etc…)  and you manage to understand it, provide it, you will get more rewards.
+
+The more information you provide, the more rewards you get.
+
+The information you provide must not have been made publicly available.
+### What should I do ?
+Send us an email at  pandwarf_device_bounty@comthings.com with the filled template.
+### What are the rewards?
+Depending on the number of devices you share and their type, you can receive a discount on our website, a PandwaRF (value 160€) or even a PandwaRF Rogue Pro (value 800€). 
+Each device equals a number of points, as follows: 
+
+
+|    Device type                  |    Rewards (points)    |
+|---------------------------------|------------------------|
+|    Alarm keyfob                 |    10                  |
+|    Car keyfob                   |    8                   |
+|    Garage door opener keyfob    |    8                   |
+|    Wireless chime               |    5                   |
+|    Wireless plug                |    5                   |
+|    Other                        |    5                   |
+
+
+
+|    Information                                                    |    Rewards (points)    |
+|-------------------------------------------------------------------|------------------------|
+|    Brand/model/reference   of the device                          |    Mandatory           |
+|    URL                                                            |    Mandatory           |
+|    Frequency                                                      |    Mandatory           |
+|    Modulation                                                     |    Mandatory           |
+|    Data rate                                                      |    Mandatory           |
+|    Codeword   length                                              |    Mandatory           |
+|    Synchro   & tails bits                                         |    Mandatory           |
+|    Repetition                                                     |    Mandatory           |
+|    Position   of the fixed and variable part                      |    +5                  |
+|    Symbol   encoding                                              |    +5                  |
+|    URL   for I/Q samples files                                    |    Mandatory           |
+|    Description   of what actions correspond to the I/Q samples    |    Mandatory           |
+|    Additional   info                                              |                        |
+
+Each reward is credited on your account, until you decide to spend it.
+
+In case we receive the same device from several people the first one gets the highest reward,  the second one gets 50% of the reward, the third one 25%.
+
+And this is how the points turn into rewards:
+
+
+|    Number of points earned    |    Reward                                                                   |
+|-------------------------------|-----------------------------------------------------------------------------|
+|    100 points                 |    Free PandwaRF                                                            |
+|    500 points                 |    Free PandwaRF Rogue Pro                                                  |
+|    Other score                |    X% discount on PandwaRF or   X/5 discount on Rogue Pro, as you prefer    |
+
+For example: If you have earned 50 points, you get a 50% discount on PandwaRF or a 10% discount on Rogue Pro (your choice). For 150 points, you can either:
+* 	Turn 100 points into a free PandwaRF and the other 50 into a discount on PandwaRF or Rogue Pro, or 
+* 	Turn the 150 points into a 30% discount on Rogue Pro
+
+This way even the smallest contribution gets rewarded!
+### How to claim your reward?
+After successfully verifying the RF data we received from you, we will send you a coupon code that you will be able to use on pandwarf.com. Note that verifying the data can take us a few weeks.
+### Need more information?
+Feel free to contact us at  pandwarf_device_bounty@comthings.com !
+
+
+**Note:** When turning your points into rewards you will receive a non-nominative coupon code that you can use to place your order anonymously. The devices you provide will not be associated with your order. 
