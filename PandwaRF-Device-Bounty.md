@@ -4,7 +4,7 @@ A device can be a keyfob (car, alarm, gate opener, ...), a wireless plug, a wire
 We increase our RF database and you get rewards.
 
 ### Why participate?
-1. Depending on the devices you provide and their type, you receive a discount on our website, a [PandwaRF](https://shop.trycelery.com/page/5764136fa9e2cb11007e78cf) or even a [PandwaRF Rogue Pro](https://shop.trycelery.com/page/58f8933d7c749f120080fd0a). Find out more about the reward system below.
+1. Depending on the devices you provide and their type, you receive a discount on our website, a [PandwaRF](https://pandwarf.com/) (value 160€) or even a [PandwaRF Rogue Pro](https://pandwarf.com/pandwarf-rogue/) (value 800€). Find out more about the reward system below.
 2. It will benefit you and all the PandwaRF users. We will do our best to integrate as many devices as possible in the PandwaRF app. 
 3. It is a pretty simple task which doesn’t require a lot of time, 
 4. You also get rewarded for it.
@@ -44,8 +44,10 @@ The information you provide must not have already been made publicly available, 
 Send us an email at  pandwarf_device_bounty@comthings.com with the filled template.
 
 ### What are the rewards?
-Depending on the number of devices you share and their type, you can receive a discount on our website, a PandwaRF (value 160€) or even a PandwaRF Rogue Pro (value 800€). 
-Each device equals a number of points, as follows: 
+Depending on the number of devices you share and their type, you can receive a discount on our website, a [PandwaRF](https://pandwarf.com/) (value 160€) or even a [PandwaRF Rogue Pro](https://pandwarf.com/pandwarf-rogue/) (value 800€). 
+
+
+Each type of device equals a number of points, as follows: 
 
 
 |    Device type                  |    Rewards (points)    |
@@ -57,27 +59,28 @@ Each device equals a number of points, as follows:
 |    Wireless plug                |    5                   |
 |    Other                        |    5                   |
 
-
+Each additional information provided gives you additional points, as follows:
 
 |    Information                                                    |    Rewards (points)    |
 |-------------------------------------------------------------------|------------------------|
-|    Brand/model/reference   of the device                          |    Mandatory           |
+|    Brand/model/reference of the device                            |    Mandatory           |
 |    URL                                                            |    Mandatory           |
 |    Frequency                                                      |    Mandatory           |
 |    Modulation                                                     |    Mandatory           |
 |    Data rate                                                      |    Mandatory           |
-|    Codeword   length                                              |    Mandatory           |
-|    Synchro   & tails bits                                         |    Mandatory           |
+|    Codeword length                                                |    Mandatory           |
+|    Synchro & tails bits                                           |    +5                  |
 |    Repetition                                                     |    Mandatory           |
-|    Position   of the fixed and variable part                      |    +5                  |
-|    Symbol   encoding                                              |    +5                  |
-|    URL   for I/Q samples files                                    |    Mandatory           |
-|    Description   of what actions correspond to the I/Q samples    |    Mandatory           |
-|    Additional   info                                              |                        |
+|    Position of the fixed and variable part                        |    +5                  |
+|    Symbol encoding                                                |    +5                  |
+|    URL for I/Q samples files                                      |    Mandatory           |
+|    Description of what actions correspond to the I/Q samples      |    Mandatory           |
+|    PandwaRF setup for device configuration                        |    +5                 |
+|    Additional information                                         |                        |
 
 Each reward is credited on your account, until you decide to spend it.
 
-In case we receive the same device from several people the first one gets the highest reward,  the second one gets 50% of the reward, the third one 25%.
+In case we receive the same device from several people the first one gets the highest reward, the second one gets 50% of the reward, the third one 25%.
 
 And this is how the points turn into rewards:
 
@@ -86,11 +89,11 @@ And this is how the points turn into rewards:
 |-------------------------------|-----------------------------------------------------------------------------|
 |    100 points                 |    Free PandwaRF                                                            |
 |    500 points                 |    Free PandwaRF Rogue Pro                                                  |
-|    Other score                |    X% discount on PandwaRF or   X/5 discount on Rogue Pro, as you prefer    |
+|    Other score (X)            |    X% discount on PandwaRF or X/5 discount on Rogue Pro, as you prefer      |
 
-For example: If you have earned 50 points, you get a 50% discount on PandwaRF or a 10% discount on Rogue Pro (your choice). For 150 points, you can either:
+For example: If you have earned 25 points, you get a 25% discount on PandwaRF or a 5% discount on Rogue Pro (your choice). For 150 points, you can either:
 * 	Turn 100 points into a free PandwaRF and the other 50 into a discount on PandwaRF or Rogue Pro, or 
-* 	Turn the 150 points into a 30% discount on Rogue Pro
+* 	Turn the 150 points into a 33% discount on Rogue Pro
 
 This way even the smallest contribution gets rewarded!
 
@@ -98,7 +101,7 @@ This way even the smallest contribution gets rewarded!
 After successfully verifying the RF data we received from you, we will send you a coupon code that you will be able to use on pandwarf.com. Note that verifying the data can take us a few weeks.
 
 ### Need more information?
-Feel free to contact us at  pandwarf_device_bounty@comthings.com !
+Feel free to contact us at pandwarf_device_bounty@comthings.com !
 
 
 **Note:** When turning your points into rewards you will receive a non-nominative coupon code that you can use to place your order anonymously. The devices you provide will not be associated with your order. 
