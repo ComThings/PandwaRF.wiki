@@ -18,26 +18,27 @@ Here is what you need to do in order to participate in the device bounty:
 * Optional: a PandwaRF to test the device. This is optional, but it can gain you more points if you provide us with data that can be used directly with PandwaRF.
 
 ### What do we need ?
-If you are doing this contest and made it to this point, you have the skills to capture some RF data.
+If you are doing this contest and made it to this point, you probably have the skills to capture some RF data.
+So here what we need in details.
 
 We need basic information about the device you captured (aka RF data): 
 * 	Brand/model/reference of the device
 * 	URL where we can see it/buy it, with pictures
 * 	Frequency (mandatory): must be in the range: 300-348 MHz, 391-464 MHz and 782-928 MHz
-* 	Modulation: must be ASK/OOK/MSK/2-FSK/GFSK 
+* 	Modulation: must be OOK/MSK/2-FSK/4-FSK/GFSK 
 * 	Data rate in bits/s
 * 	Codeword length (in symbol)
 * 	Synchro & tails bits before/after codeword
 * 	Repetition: number of time the codeword is repeated
 * 	Position of the fixed and variable part if any
 * 	Symbol encoding:  1 Symbol can be encoded using several bits. Eg. Symbol 0: 0x8E, symbol 1: 0xEE, etc…
-* 	1 or several files containing I/Q samples (these are big files) or a wav file with high sampling rate (at least 1M Sample/s). Share the files with us (pandwarf_device_bounty@comthings.com). You can use any file sharing service you want (WeTransfer, Dropbox, etc…), 
-* A brief description of what actions correspond to the I/Q samples file (eg. Push button 1 then push button 2, Arm then disarm, etc…). If there are several actions in the same file, indicate the timing of each action.
+* 	One or several files containing I/Q samples with high sampling rate (at least 1M Sample/s). These are big files. Alternatively a wav file with high sampling rate can be OK. Share the files with us (pandwarf_device_bounty@comthings.com). You can use any file sharing service you want (WeTransfer, Dropbox, etc…), 
+* A brief description of what actions correspond to the I/Q samples file (eg. Push button 1 then push button 2, Arm then disarm, etc…). If there are several actions in the same file, indicate the timestamp of each action.
 * 	If there is a logical encoding of data (symbol encoding, fixed part, variable part, etc…)  and you manage to understand it, provide it, you will get more rewards.
 
-The more information you provide, the more rewards you get.
+**The more information you provide, the more rewards you get.**
 
-The information you provide must not have been made publicly available.
+The information you provide must not have already been made publicly available, but you can communicate on it.
 
 ### What should I do ?
 Send us an email at  pandwarf_device_bounty@comthings.com with the filled template.
