@@ -75,8 +75,8 @@ Each additional information provided gives you additional points, as follows:
 |    Symbol encoding                                                |    +5                  |
 |    URL for I/Q samples files                                      |    Mandatory           |
 |    Description of what actions correspond to the I/Q samples      |    Mandatory           |
-|    PandwaRF setup for device configuration                        |    +5                 |
-|    Additional information                                         |                        |
+|    PandwaRF setup for device configuration                        |    +5                  |
+|    Additional information                                         |    +                   |
 
 Each reward is credited on your account, until you decide to spend it.
 
