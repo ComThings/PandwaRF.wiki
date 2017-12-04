@@ -11,7 +11,7 @@ We increase our RF database and you get rewards.
 5. Some of the devices won’t be integrated, depending on the type of device, but in this case you still get a reward.
 
 ### What do you need ?
-Here is what you need to do in order to participate in the device bounty:
+Here is what you need in order to participate in the device bounty:
 * A Software Defined Radio (RTL-SDR, HackRF, BladeRF, etc…)
 * A SDR software ([SDR#](https://airspy.com/download/), [HDSDR ](http://www.hdsdr.de/), …) or even better: [Universal Radio Hacker (URH)](https://github.com/jopohl/urh)
 * A RF device to capture (remote control, keyfob, detector, chime, …)
@@ -19,7 +19,7 @@ Here is what you need to do in order to participate in the device bounty:
 
 ### What do we need ?
 If you are doing this contest and made it to this point, you probably have the skills to capture some RF data.
-So here what we need in details.
+So here what we need in detail.
 
 We need basic information about the device you captured (aka RF data): 
 * 	Brand/model/reference of the device
@@ -29,7 +29,7 @@ We need basic information about the device you captured (aka RF data):
 * 	Data rate in bits/s
 * 	Codeword length (in symbol)
 * 	Synchro & tails bits before/after codeword
-* 	Repetition: number of time the codeword is repeated
+* 	Repetition: number of times the codeword is repeated
 * 	Position of the fixed and variable part if any
 * 	Symbol encoding:  1 Symbol can be encoded using several bits. Eg. Symbol 0: 0x8E, symbol 1: 0xEE, etc…
 * 	One or several files containing I/Q samples with high sampling rate (at least 1M Sample/s). These are big files. Alternatively a wav file with high sampling rate can be OK. Share the files with us (pandwarf_device_bounty@comthings.com). You can use any file sharing service you want (WeTransfer, Dropbox, etc…), 
@@ -76,7 +76,7 @@ Each additional information provided gives you additional points, as follows:
 |    URL for I/Q samples files                                      |    Mandatory           |
 |    Description of what actions correspond to the I/Q samples      |    Mandatory           |
 |    PandwaRF setup for device configuration                        |    +5                  |
-|    Additional information                                         |    +                   |
+|    Additional information                                         |    +X (depending on the information)                   |
 
 Each reward is credited on your account, until you decide to spend it.
 
