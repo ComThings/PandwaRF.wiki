@@ -13,6 +13,11 @@ In the Android app, if you notice you have a "**Current** [Nordic/CC1111] FW Ver
 
 ## 0.9.19 - 17 Oct 2017 - New PandwaRF shipping version, not deployed over OTA
 * fix self test value not cleared before set, causing wrong USB enable status
+* fix wrong returned length in SPI read function of alt device name
+
+## 0.9.18 - 29 Sept 2017 - New PandwaRF shipping version, not deployed over OTA
+* remove spurious BLE_GATTS_EVT_WRITE trace
+* handle device name write event and update memory in scheduler context
 
 ## 0.9.17 - 22 Sept 2017 - New PandwaRF shipping version, deployed over OTA
 * do not reset chip upon failure to put an UART byte in scheduler
