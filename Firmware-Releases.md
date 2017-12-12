@@ -4,6 +4,11 @@ In the Android app, if you notice you have a "**Current** [Nordic/CC1111] FW Ver
 # Nordic
 [Nordic BLE FW can be downloaded here](https://github.com/ComThings/PandwaRF/tree/master/SW/releases/Nordic).
 
+## 0.9.21 - 12 Dec 2017 - New PandwaRF shipping version, deployed over OTA
+* Brute Force: add support for long symbols
+* allow RF Power amps get message to go through BLE
+* remove un-needed LED set clearing on BLE disconnect
+
 ## 0.9.20 - 26 Oct 2017 - New PandwaRF shipping version, deployed over OTA
 * do not rise immediate USB enable GPIO to CC1111 when USB is enabled in BUS config (BLE has priority over USB)
 * enable CC1111 USB at boot if USB power source detected
@@ -79,6 +84,11 @@ In the Android app, if you notice you have a "**Current** [Nordic/CC1111] FW Ver
 ***
 
 # CC1111
+## 1.0.20 - 12 Dec 2017 - New PandwaRF shipping version, deployed over OTA   
+* Brute Force: add support for long symbols
+* memory cleaning: remove unused functions: 2KB flash spared
+* RF power: set amplifiers and antenna power with the same messsage
+
 ## 1.0.19 - 29 Nov 2017 - New PandwaRF shipping version, deployed over OTA   
 * Brute Force: remove freq/drate/mod from BF messages
 * Fix power settings based on modulation format
