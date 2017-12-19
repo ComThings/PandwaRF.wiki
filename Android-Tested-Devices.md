@@ -43,5 +43,10 @@ Wiko
 
 # Customer Tested Devices
 
- * Nexus 10 with CM13 (BLE enabled by CM13, BLE not available on stock rom Android 5.1.1 without rooting and using BLE enabler). Thanks Sébastien.
- * HTC One M7, Lineage OS 14.1, Nougat 7.1.1. Thanks @Redouan29
+* Nexus 10 with CM13 (BLE enabled by CM13, BLE not available on stock rom Android 5.1.1 without rooting and using BLE enabler). User: Sébastien.
+* HTC One M7, Lineage OS 14.1, Nougat 7.1.1. User: Redouan29
+* Samsung Galaxy Note 8. User: Sikloz
+* LG G3, Android 5. User: koolio
+* Samsung Galaxy S7 edge. User: gadjodilo
+* Lenovo Phab 2. User: gadjodilo
+* Xiaomi Mi Mix. User: gadjodilo
