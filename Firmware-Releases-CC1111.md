@@ -1,0 +1,95 @@
+***
+
+# CC1111
+## 1.0.20 - 12 Dec 2017 - New PandwaRF shipping version, deployed over OTA   
+* Brute Force: add support for long symbols
+* memory cleaning: remove unused functions: 2KB flash spared
+* RF power: set amplifiers and antenna power with the same messsage
+
+## 1.0.19 - 29 Nov 2017 - New PandwaRF shipping version, deployed over OTA   
+* Brute Force: remove freq/drate/mod from BF messages
+* Fix power settings based on modulation format
+* Jamming: add stop frequency to jam a frequency range
+
+## 1.0.18 - 10 Oct 2017 - New PandwaRF shipping version, deployed over OTA   
+* Brute Force: send a BF status update at each attempt if connected in USB
+* Data Rate Measurement: send meas report only if data detected
+* Data Rate Measurement: pass in DRM start message the number of occurence needed for a duration to be elected as the winner
+* add message to get the amplifier mode (RF amp external to CC1111)
+* remove duplicate USB init when deprecated CMD_USB_ENABLE msg is received
+
+## 1.0.17 - 10 Oct 2017 - New PandwaRF shipping version, deployed over OTA   
+* fix missing USB init if USB unplugged when booting
+
+## 1.0.16 - 29 Sept 2017 - New PandwaRF shipping version, deployed over OTA   
+* brute force: always activate TX power amplifier
+* RF jamming: always activate TX power amplifier
+
+## 1.0.15 - 22 Sept 2017 - New PandwaRF shipping version, deployed over OTA   
+* set AGC before entering RX mode
+
+## 1.0.14 - 15 Sept 2017 - New PandwaRF shipping version, not deployed over OTA   
+* add settings to automatically enable TX/RX power amplifiers
+
+## 1.0.13 - 14 Sept 2017 - New PandwaRF shipping version, not deployed over OTA  
+* Sleep mode: disable TX/RX amplifiers and force RF switches into shutdown mode on sleep
+
+## 1.0.12 - 31 August 2017 - New PandwaRF shipping version, **deployed over OTA**    
+* USB fixes
+
+## 1.0.11 - 29 June 2017 - New PandwaRF shipping version, not deployed over OTA    
+* Brute Force: change start/stop/status variable from 16 to 32 bits
+* Rogue specific code
+* Marauder specific code
+
+## 1.0.10 - 19 June 2017 - New PandwaRF shipping version, not deployed over OTA    
+* update freq/mode/datarate common data structure
+* update TESTx registers to improve low data rate sensitivity
+* fix wrong freq and mode endianness format of RF_SEND_CONFIG and PARSE_EXEC_BUTTON msg
+* Rogue specific code
+* Marauder specific code
+
+## 1.0.9 - 16 May 2017 - New PandwaRF shipping version, not deployed over OTA    
+* Minor changes
+
+## 1.0.8 - 12 May 2017    
+* update I2S bootloader presence flag to match CCTL
+* fix wrong return value in CMD_RFMODE ack frame
+* add helper function for RX config (SYNC/PKT/DW/FEC/CRC)
+* Rogue specific code
+
+## 1.0.7 - 6 Apr 2017    
+* Brute Force: replace Sync/Tail words local copy by direct copy to byte table
+* Brute Force: fix wrong TX data sent when delay between frame > 0
+* minor bit macro replacement for RX/TX/Idle mode entering
+
+## 1.0.6 - 31 Mar 2017 
+* Brute Force: re-arrange Brute Force structure field order
+* fix minor warnings and add comments
+* Brute Force: add security checks on code length size
+* Brute Force: add Brute Force structure init
+* Brute force: code simplification & refactor
+* Brute Force: avoid sending twice BRUTE_FORCE_STATUS_UPDATE message + remove un-needed status global variable
+* Brute Force: copy full sync and tail words instead of storing pointers
+* Brute Force: reduce flash memory usage by replacing memcpy
+
+## 1.0.5 - 29 Mar 2017 
+* remove unused code to reduce flash usage
+* fix wrong computation of number of BF updates per seconds
+* Brute Force: apply Function mask and value to the data to be sent
+* handle Brute Force Function Setup message
+* Brute force: add support for Little-Endian/Big-Endian transmission
+* Brute force: add frame repetition support for SC and SCT patterns
+* minor refactor of modulation constants
+
+## 1.0.4 - 10 Feb 2017 
+* fixes for Brute Force tail word support
+* use optimized RAM version for macro to generate 16/32 bits value from little endian
+* use common data structure for freq/mod/datarate
+* add Brute Force setup and start Variable/Fixed support
+* fix synchro word sent only for first code word
+* Brute force: add ternary and quaternary encoding
+* fix wrong bit rate computed - Do not divide by 2
+
+## 1.0.3 - 22 Nov 2016
+* Initial release
