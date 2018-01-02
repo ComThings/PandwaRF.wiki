@@ -1,7 +1,7 @@
 Note: It may happen that we ship new PandwaRF with more recent FW versions than what is already deployed in the field.
-In the Android app, if you notice you have a "**Current** [Nordic/CC1111] FW Version" higher than "**Last** [Nordic/CC1111] FW Version", don't panic, there is no issue and no need to downgrade manually your PandwaRF. If needed your PandwaRF will be automatically upgraded during next FW OTA campaign.
+In the Android app, if you notice you have a "**Current** Nordic FW Version" higher than "**Last** Nordic FW Version", don't panic, there is no issue and no need to downgrade manually your PandwaRF. If needed your PandwaRF will be automatically upgraded during next FW OTA campaign.
 
-# Nordic
+# Nordic FW releases
 [Nordic BLE FW can be downloaded here](https://github.com/ComThings/PandwaRF/tree/master/SW/releases/Nordic).
 
 ## 0.9.21 - 12 Dec 2017 - New PandwaRF shipping version, deployed over OTA
