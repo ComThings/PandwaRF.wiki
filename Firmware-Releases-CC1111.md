@@ -3,43 +3,43 @@ In the Android app, if you notice you have a "**Current** CC1111 FW Version" hig
 
 # CC1111 FW releases
 
-## 1.0.20 - 12 Dec 2017 - New PandwaRF shipping version, deployed over OTA   
+## 1.0.20 - 1ac99a2 - 12 Dec 2017 - New PandwaRF shipping version, deployed over OTA   
 * Brute Force: add support for long symbols
 * memory cleaning: remove unused functions: 2KB flash spared
 * RF power: set amplifiers and antenna power with the same messsage
 
-## 1.0.19 - 29 Nov 2017 - New PandwaRF shipping version, deployed over OTA   
+## 1.0.19 - a371f27 - 29 Nov 2017 - New PandwaRF shipping version, deployed over OTA   
 * Brute Force: remove freq/drate/mod from BF messages
 * Fix power settings based on modulation format
 * Jamming: add stop frequency to jam a frequency range
 
-## 1.0.18 - 10 Oct 2017 - New PandwaRF shipping version, deployed over OTA   
+## 1.0.18 - a808c75 - 10 Oct 2017 - New PandwaRF shipping version, deployed over OTA   
 * Brute Force: send a BF status update at each attempt if connected in USB
 * Data Rate Measurement: send meas report only if data detected
 * Data Rate Measurement: pass in DRM start message the number of occurence needed for a duration to be elected as the winner
 * add message to get the amplifier mode (RF amp external to CC1111)
 * remove duplicate USB init when deprecated CMD_USB_ENABLE msg is received
 
-## 1.0.17 - 10 Oct 2017 - New PandwaRF shipping version, deployed over OTA   
+## 1.0.17 - 84c954a - 10 Oct 2017 - New PandwaRF shipping version, deployed over OTA   
 * fix missing USB init if USB unplugged when booting
 
 ## 1.0.16 - 29 Sept 2017 - New PandwaRF shipping version, deployed over OTA   
 * brute force: always activate TX power amplifier
 * RF jamming: always activate TX power amplifier
 
-## 1.0.15 - 22 Sept 2017 - New PandwaRF shipping version, deployed over OTA   
+## 1.0.15 - 52781c6 - 22 Sept 2017 - New PandwaRF shipping version, deployed over OTA   
 * set AGC before entering RX mode
 
-## 1.0.14 - 15 Sept 2017 - New PandwaRF shipping version, not deployed over OTA   
+## 1.0.14 - 5f977d2 - 15 Sept 2017 - New PandwaRF shipping version, not deployed over OTA   
 * add settings to automatically enable TX/RX power amplifiers
 
-## 1.0.13 - 14 Sept 2017 - New PandwaRF shipping version, not deployed over OTA  
+## 1.0.13 - 3e77e7a - 14 Sept 2017 - New PandwaRF shipping version, not deployed over OTA  
 * Sleep mode: disable TX/RX amplifiers and force RF switches into shutdown mode on sleep
 
-## 1.0.12 - 31 August 2017 - New PandwaRF shipping version, **deployed over OTA**    
+## 1.0.12 - b4d8ed0 - 31 August 2017 - New PandwaRF shipping version, **deployed over OTA**    
 * USB fixes
 
-## 1.0.11 - 29 June 2017 - New PandwaRF shipping version, not deployed over OTA    
+## 1.0.11 - d961934 - 29 June 2017 - New PandwaRF shipping version, not deployed over OTA    
 * Brute Force: change start/stop/status variable from 16 to 32 bits
 * Rogue specific code
 * Marauder specific code
