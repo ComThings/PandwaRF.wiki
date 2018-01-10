@@ -1,0 +1,1 @@
+Note: Python scripting is only available on Linux using RfCat.
