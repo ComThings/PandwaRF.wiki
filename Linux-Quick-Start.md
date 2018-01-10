@@ -38,16 +38,16 @@ If you see **device descriptor read/64, error -110**
 then just reset the dongle while still connected to USB by pressing the PandwaRF reset button. This is an issue we will fix asap.
 
 When everything works you should see:
-
-    djamil@ComThingsDjam2:~/PandwaRF/SW/rfcat$ dmesg
-    [9590888.844866] usb 2-1.6.4: device not accepting address 42, error -32             
-    [9590889.205286] usb 2-1.6.4: new full-speed USB device number 44 using ehci-pci
-    [9590889.314205] usb 2-1.6.4: not running at top speed; connect to a high speed hub
-    [9590889.317081] usb 2-1.6.4: New USB device found, idVendor=1d50, idProduct=60ff
-    [9590889.317086] usb 2-1.6.4: New USB device strings: Mfr=1, Product=2, SerialNumber=3
-    [9590889.317089] usb 2-1.6.4: Product: GollumRF Hack Dongle
-    [9590889.317091] usb 2-1.6.4: Manufacturer: ComThings
-    [9590889.317094] usb 2-1.6.4: SerialNumber: 0824
+```
+djamil@ComThingsDjam2:~/PandwaRF/SW/rfcat$ dmesg
+[598665.540135] usb 3-4.2: new full-speed USB device number 66 using xhci_hcd
+[598665.641002] usb 3-4.2: not running at top speed; connect to a high speed hub
+[598665.643624] usb 3-4.2: New USB device found, idVendor=1d50, idProduct=60ff
+[598665.643637] usb 3-4.2: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[598665.643640] usb 3-4.2: Product: PandwaRF Dongle
+[598665.643642] usb 3-4.2: Manufacturer: ComThings
+[598665.643644] usb 3-4.2: SerialNumber: 1316</code>
+```
 
 ## Have fun with RfCat
 I recommend to not use use the setup.py to install rfcat, since you may want to have multiple rfcat versions on your PC.
@@ -58,21 +58,22 @@ Instead just run rfcat from the directory PandwaRF/SW/rfcat
     ./rfcat -r
 
 Here is what you should get:
+```
+djamil@ComThingsDjam2:~/PandwaRF/SW/rfcat$ ./rfcat -r
+'RfCat, the greatest thing since Frequency Hopping! Modified version to run with PandwaRF'
 
-    djamil@ComThingsDjam2:~/PandwaRF/SW/rfcat$ ./rfcat -r
-    'RfCat, the greatest thing since Frequency Hopping!'
+Research Mode: enjoy the raw power of rflib
 
-    Research Mode: enjoy the raw power of rflib
-
-    currently your environment has an object called "d" for dongle.  this is how 
-    you interact with the rfcat dongle:
-        >>> d.ping()
-        >>> d.setFreq(433000000)
-        >>> d.setMdmModulation(MOD_ASK_OOK)
-        >>> d.makePktFLEN(250)
-        >>> d.RFxmit("HALLO")
-        >>> d.RFrecv()
-        >>> print d.reprRadioConfig()
+currently your environment has an object called "d" for dongle.  this is how 
+you interact with the rfcat dongle:
+    >>> d.ping()
+    >>> d.setFreq(433000000)
+    >>> d.setMdmModulation(MOD_ASK_OOK)
+    >>> d.makePktFLEN(250)
+    >>> d.RFxmit("HALLO")
+    >>> d.RFrecv()
+    >>> print d.reprRadioConfig()
+```
 
 ### RfCat Spectrum Analyser (SpecAn):
     ./rfcat -s -f 433e6 -c 25000 -n 51
