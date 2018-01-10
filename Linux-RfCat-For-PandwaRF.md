@@ -4,6 +4,7 @@ But we have forked some time ago, and added new features, such as UART support, 
 
 Modified RfCat Python script for PandwaRF can be found here: https://github.com/ComThings/PandwaRF/tree/master/SW/rfcat
 
+# Custom RfCat commands for PandwaRF & PandwaRF Rogue Pro
 
 | Function                        | Usage                                                                                                                                                                                                                                                                             | Parameter                                                                                                                                                                              | Target    |
 |---------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|
@@ -27,5 +28,4 @@ Modified RfCat Python script for PandwaRF can be found here: https://github.com/
 | recvBruteForeStatusUpdate       | extract a Brute force status update message                                                                                                                                                                                                                                       |                                                                                                                                                                                        |           |
 | doBruteForce                    | starts the brute force procedure                                                                                                                                                                                                                                                  | freq, dataRate, modulation, codeLength, startValue, stopValue, repeat, littleEndian, delayMs, encSymbolZero, encSymbolOne, encSymbolTwo, encSymbolThree, syncWord, maskWord, valueWord |           |
 
-# Custom RfCat commands for PandwaRF & PandwaRF Rogue Pro
-
+More detaisl about these new functions can be found in https://github.com/ComThings/PandwaRF/blob/master/SW/rfcat/rflib/cc1111gollum.py
