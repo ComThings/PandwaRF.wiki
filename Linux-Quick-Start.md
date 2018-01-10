@@ -79,6 +79,9 @@ you interact with the rfcat dongle:
     ./rfcat -s -f 433e6 -c 25000 -n 51
     ./rfcat -s -f 868e6 -c 25000 -n 51
 
+### Want more RfCat commands for your PandwaRF
+Check the [[Linux RfCat For PandwaRF | Linux-RfCat-For-PandwaRF]] page.
+
 
 ## Possible errors
 
