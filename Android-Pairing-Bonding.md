@@ -5,7 +5,6 @@ You now have to choose whether you want to use this new security feature or not.
 * If you enable un-authorized access protection, a smartphone can only connect to your PandwaRF after pressing SW2 button on PandwaRF board. 
 * If you disable un-authorized access protection, any smartphone can connect to your PandwaRF, without any button pressed.
 
-
 # Enable un-authorized access protection
 ## Whitelist clear procedure
 1. Press SW3 for 2s, then release
@@ -20,11 +19,9 @@ You now have to choose whether you want to use this new security feature or not.
 1. Click "Bond"
 1. Phone is bonded and does not require bonding anymore. Other phones cannot connect.
 1. Repeat for each phone allowed to connect to PandwaRF             
-   
-             
+                
 # Disable un-authorized access protection
 * Execute Whitelist clear procedure
-
 
 # More details  
 
@@ -32,8 +29,8 @@ You now have to choose whether you want to use this new security feature or not.
 * Whitelist mode is inactive 
 * Every phone can connect to the PandwaRF without pressing SW2. 
 * Once connected, a phone must bond with PandwaRF to be allowed to reconnect later without the need to enter "whitelist bypass mode" again.
-* If phone is connected but doesn't bond with PandwaRF and then disconnect, phone will able to reconnect later using "whitelist bypass mode" *assuming PandwaRF bonding list is still empty*
-* As soon as a phone is connected and bonded, the bonding list is no more empty. New phones can only be connected if SW2 has been pressed before.
+* If phone is connected but doesn't bond with PandwaRF and then disconnect, phone will able to reconnect later using "whitelist bypass mode" *assuming PandwaRF Whitelist is still empty*
+* As soon as a phone is connected and bonded, the Whitelist is no more empty. New phones can only be connected if SW2 has been pressed before.
 
 ## If Whitelist is not empty:
 * Whitelist mode is active  
@@ -41,8 +38,5 @@ You now have to choose whether you want to use this new security feature or not.
 * Phones not in the whitelist will have their connection attempts rejected.
 * Phones not in the whitelist can be connected using "whitelist bypass mode". This will temporarily disable whitelist advertising for one connection.
 * However, after the device disconnects, the whitelist will take effect again.             
-* To permanently disable whitelist advertising, bonding list needs to be cleared by holding SW3 and pressing and releasing SW5 reset
- 
- 
- 
+* To permanently disable whitelist advertising, bonding list needs to be cleared by holding SW3 for more than 2s
  
