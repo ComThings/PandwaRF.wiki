@@ -20,6 +20,7 @@
 * [[FW Update | Android-Fragment-FW-Update]]
 * [[Dev Mode | Android-Dev-Mode]]
 * [[USB Connection | Android-USB-Connection]]
+* [[Pairing/Bonding | Android-Pairing-Bonding]]
 * [[Resources | Android-Resources]]
 
 **Android Application (GodMode)**
