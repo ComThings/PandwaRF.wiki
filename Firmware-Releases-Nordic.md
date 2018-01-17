@@ -4,6 +4,14 @@ In the Android app, if you notice you have a "**Current** Nordic FW Version" hig
 # Nordic FW releases
 [Nordic BLE FW can be downloaded here](https://github.com/ComThings/PandwaRF/tree/master/SW/releases/Nordic).
 
+## 0.10.0 - 17 Jan 2018 - New PandwaRF shipping version, deployed over OTA
+* set whitelist flags in BUS config status bitmap
+* add led blinking fast when clearing bond or enabling whitelist bypass mode
+* allow 2s press on SW3 to delete bonds and restart advertizing without whitelist
+* change LED advertising duration for whitelist/slow
+* enable advertising whitelist
+* add BUS command to set HW revision
+
 ## 0.9.21 - 12 Dec 2017 - New PandwaRF shipping version, deployed over OTA
 * Brute Force: add support for long symbols
 * allow RF Power amps get message to go through BLE
