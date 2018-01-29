@@ -9,7 +9,7 @@ In the Android app, if you notice you have a "**Current** Nordic FW Version" hig
 * add led blinking fast when clearing bond or enabling whitelist bypass mode
 * allow 2s press on SW3 to delete bonds and restart advertizing without whitelist
 * change LED advertising duration for whitelist/slow
-* enable advertising whitelist
+* **enable advertising whitelist**
 * add BUS command to set HW revision
 
 ## 0.9.21 - 12 Dec 2017 - New PandwaRF shipping version, deployed over OTA
