@@ -2,6 +2,9 @@ Note: It may happen that we ship new PandwaRF with more recent FW versions than 
 In the Android app, if you notice you have a "**Current** CC1111 FW Version" higher than "**Last** CC1111 FW Version", don't panic, there is no issue and no need to downgrade manually your PandwaRF. If needed your PandwaRF will be automatically upgraded during next FW OTA campaign.
 
 # CC1111 FW releases
+## 1.0.21 - db62bf4 - 31 Jan 2018 - New PandwaRF shipping version, deployed over OTA   
+* Specan: fix wrong RSSI value read due to CHANNR changed while in RX mode
+* set TEST0 register to SmartRF value when setting frequency
 
 ## 1.0.20 - 1ac99a2 - 12 Dec 2017 - New PandwaRF shipping version, deployed over OTA   
 * Brute Force: add support for long symbols
