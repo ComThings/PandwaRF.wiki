@@ -1,4 +1,6 @@
-We provide a 1-year warranty from the date when the product is shipped.
+You have the right to cancel and return your order within 14 days for a full refund. 
+
+We also provide a 1-year warranty from the date when the product is shipped.
 
 In case your PandwaRF stops working, please contact us first at pandwarf@comthings.com. We will discuss the issue and see if it can be resolved remotely. 
 
