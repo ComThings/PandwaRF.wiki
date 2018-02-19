@@ -1,67 +1,67 @@
 
-# [[Initialization | Developer-JavaScript-Functions-Mapping#initialization-1]]
+# [Initialization ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#initialization-1)
 
 | JavaScript Function                     | Description                           |
 |-----------------------------------------|---------------------------------------|
-| [[ gollumRfSetRfConfigPredefined | Developer-JavaScript-Functions-Mapping#gollumrfsetrfconfigpredefined]] |  Programs the full list of RF parameter in 1 step, using a	predefined RF configuration|
-| [[ gollumRfSetupConfig | Developer-JavaScript-Functions-Mapping#gollumrfsetupconfig]]                     |  Init CC1111 configuration structure             |
-| [[ gollumRfInitDongle | Developer-JavaScript-Functions-Mapping#gollumrfinitdongle]]                       |  CC1111 init functions              |
+| [ gollumRfSetRfConfigPredefined ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrfsetrfconfigpredefined) |  Programs the full list of RF parameter in 1 step, using a predefined RF configuration|
+| [ gollumRfSetupConfig ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrfsetupconfig)                     |  Init CC1111 configuration structure             |
+| [ gollumRfInitDongle ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrfinitdongle)                       |  CC1111 init functions              |
 
-# [[Setup | Developer-JavaScript-Functions-Mapping#setup-1]]
-
-| JavaScript Function                     | Description                           |
-|-----------------------------------------|---------------------------------------|
-| [[ gollumRfSetFrequency | Developer-JavaScript-Functions-Mapping#gollumrfsetfrequency]]                   |  Sets the TX/RX frequency of CC1111|
-| [[ gollumRfSetOutputPower | Developer-JavaScript-Functions-Mapping#gollumrfsetoutputpower]]               |  Sets the CC1111 output power         |
-| [[ gollumRfSetBitRate | Developer-JavaScript-Functions-Mapping#gollumrfsetbitrate]]                       |  Sets the CC1111 Data Rate             |
-| [[ gollumRfSetModulation | Developer-JavaScript-Functions-Mapping#gollumrfsetmodulation]]                 |  Sets the CC1111 Modulation           |
-| [[ gollumRfSetFilterBandwidth | Developer-JavaScript-Functions-Mapping#gollumrfsetfilterbandwidth]]       |  Sets the CC1111 RX filter bandwidth     |
-| [[ gollumRfSetMaxPower | Developer-JavaScript-Functions-Mapping#gollumrfsetmaxpower]]                     |  Sets the CC1111 max transmit power            |
-
-# [[Transmission | Developer-JavaScript-Functions-Mapping#transmission-1]]          
+# [Setup ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#setup-1)
 
 | JavaScript Function                     | Description                           |
 |-----------------------------------------|---------------------------------------|
-| [[ gollumRfTxFlush | Developer-JavaScript-Functions-Mapping#gollumrftxflush]]                             |  Flushes the TX FIFO                 |
-| [[ gollumRfTxSetup | Developer-JavaScript-Functions-Mapping#gollumrftxsetup]]                             |  Config radio before sending Tx message over radio interface                 |
-| [[ gollumRfSend0 | Developer-JavaScript-Functions-Mapping#gollumrfsend0]]                                 |  Sends a data 0 (disabled)                   |
-| [[ gollumRfSend1 | Developer-JavaScript-Functions-Mapping#gollumrfsend1]]                                 |  Sends a data 1 (disabled)                        |
-| [[ gollumRfSendByte | Developer-JavaScript-Functions-Mapping#gollumrfsendbyte]]                           |  Sends a data byte                |
-| [[ gollumRfSendStream | Developer-JavaScript-Functions-Mapping#gollumrfsendstream]]                       |  Sends an array of data to the CC11xx              |
-| [[ gollumRfTxSend | Developer-JavaScript-Functions-Mapping#gollumrftxsend]]                               |  Send Tx message asynchronously over radio interface                  |
-| [[ gollumRfTxSendRepeat | Developer-JavaScript-Functions-Mapping#gollumrftxsendrepeat]]                         |  Send Tx message asynchronously over radio interface with repetition               |
-| [[ gollumRfXmitAsync| Developer-JavaScript-Functions-Mapping#gollumrfxmitasync-deprecated]]                         |  (DEPRECATED) Send Tx message asynchronously over radio interface with repetition    
-| [[ gollumRfStartRfJamming | Developer-JavaScript-Functions-Mapping#gollumrfstartrfjamming]]               |  Sends a single msg to start frequency jamming         |
-| [[ gollumRfStopRfJamming | Developer-JavaScript-Functions-Mapping#gollumrfstoprfjamming]]                 |  Sends a single msg to stop frequency jamming          |
+| [ gollumRfSetFrequency ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrfsetfrequency)                   |  Sets the TX/RX frequency of CC1111|
+| [ gollumRfSetOutputPower ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrfsetoutputpower)               |  Sets the CC1111 output power         |
+| [ gollumRfSetBitRate ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrfsetbitrate)                       |  Sets the CC1111 Data Rate             |
+| [ gollumRfSetModulation ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrfsetmodulation)                 |  Sets the CC1111 Modulation           |
+| [ gollumRfSetFilterBandwidth ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrfsetfilterbandwidth)       |  Sets the CC1111 RX filter bandwidth     |
+| [ gollumRfSetMaxPower ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrfsetmaxpower)                     |  Sets the CC1111 max transmit power            |
 
-# [[Reception | Developer-JavaScript-Functions-Mapping#reception-1]]
+# [Transmission ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#transmission-1)          
 
 | JavaScript Function                     | Description                           |
 |-----------------------------------------|---------------------------------------|
-| [[ gollumRfRxSetup | Developer-JavaScript-Functions-Mapping#gollumrfrxsetup]]                             |  Configures RX                 |
-| [[ gollumRfRxListen | Developer-JavaScript-Functions-Mapping#gollumrfrxlisten]]                           |  Allocates memory, and fills the given buffer with radio data                |
-| [[ gollumRfRxStop | Developer-JavaScript-Functions-Mapping#gollumrfrxstop]]                               |  Stops RX data reception |
+| [ gollumRfTxFlush ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrftxflush)                             |  Flushes the TX FIFO                 |
+| [ gollumRfTxSetup ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrftxsetup)                             |  Config radio before sending Tx message over radio interface                 |
+| [ gollumRfSend0 ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrfsend0)                                 |  Sends a data 0 (disabled)                   |
+| [ gollumRfSend1 ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrfsend1)                                 |  Sends a data 1 (disabled)                        |
+| [ gollumRfSendByte ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrfsendbyte)                           |  Sends a data byte                |
+| [ gollumRfSendStream ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrfsendstream)                       |  Sends an array of data to the CC11xx              |
+| [ gollumRfTxSend ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrftxsend)                               |  Send Tx message asynchronously over radio interface                  |
+| [ gollumRfTxSendRepeat ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrftxsendrepeat)                   |  Send Tx message asynchronously over radio interface with repetition               |
+| [ gollumRfXmitAsync ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrfxmitasync-deprecated)              |  (DEPRECATED) Send Tx message asynchronously over radio interface with repetition    
+| [ gollumRfStartRfJamming ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrfstartrfjamming)               |  Sends a single msg to start frequency jamming         |
+| [ gollumRfStopRfJamming ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrfstoprfjamming)                 |  Sends a single msg to stop frequency jamming          |
 
-# [[CC1111 | Developer-JavaScript-Functions-Mapping#cc1111-1]]
-
-| JavaScript Function                     | Description                           |
-|-----------------------------------------|---------------------------------------|
-| [[ gollumGetCC1111RfRegisters | Developer-JavaScript-Functions-Mapping#gollumgetcc1111rfregisters]]       |  Returns the names and values of CC1111 registers  |
-| [[ gollumRfRegisterRead | Developer-JavaScript-Functions-Mapping#gollumrfregisterread]]                   |  Read the radio registers starting at addr (first setting RF state to IDLE, then returning to RX/TX)            |
-| [[ gollumRfRegisterWrite | Developer-JavaScript-Functions-Mapping#gollumrfregisterwrite]]                 |  Set the radio register 'addr' to 'data' (first setting RF state to IDLE, then returning to RX/TX)           |
-| [[ gollumRfCC1111Sleep | Developer-JavaScript-Functions-Mapping#gollumrfcc1111sleep]]                     |  Sends a sleep command to the CC1111             |
-| [[ gollumRfGetBuildType | Developer-JavaScript-Functions-Mapping#gollumrfgetbuildtype]]                   |  Return the CC1111 build type of the dongle           |
-| [[ gollumRfResetRadioChip | Developer-JavaScript-Functions-Mapping#gollumrfresetradiochip]]               |  SW reset of CC1111|
-
-# [[System | Developer-JavaScript-Functions-Mapping#system-1]]
+# [Reception ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#reception-1)
 
 | JavaScript Function                     | Description                           |
 |-----------------------------------------|---------------------------------------|
-| [[ gollumRfSetLed | Developer-JavaScript-Functions-Mapping#gollumrfsetled]]                               |  Sets the led                   |
-| [[ gollumRfPing | Developer-JavaScript-Functions-Mapping#gollumrfping]]                                   |  Sends a ping in order to get an alive response                     |
-| [[ gollumPrint | Developer-JavaScript-Functions-Mapping#gollumprint]]                                     |  Prints a string to the output console             |
-| [[ gollumRfDelay | Developer-JavaScript-Functions-Mapping#gollumrfdelay]]                                 |  Disabled                    |
-| [[ gollumRfSleep | Developer-JavaScript-Functions-Mapping#gollumrfsleep]]                                 |  Pause during x microseconds                    |              
+| [ gollumRfRxSetup ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrfrxsetup)                             |  Configures RX                 |
+| [ gollumRfRxListen ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrfrxlisten)                           |  Allocates memory, and fills the given buffer with radio data                |
+| [ gollumRfRxStop ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrfrxstop)                               |  Stops RX data reception |
+
+# [CC1111 ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#cc1111-1)
+
+| JavaScript Function                     | Description                           |
+|-----------------------------------------|---------------------------------------|
+| [ gollumGetCC1111RfRegisters ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumgetcc1111rfregisters)       |  Returns the names and values of CC1111 registers  |
+| [ gollumRfRegisterRead ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrfregisterread)                   |  Read the radio registers starting at addr (first setting RF state to IDLE, then returning to RX/TX)            |
+| [ gollumRfRegisterWrite ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrfregisterwrite)                 |  Set the radio register 'addr' to 'data' (first setting RF state to IDLE, then returning to RX/TX)           |
+| [ gollumRfCC1111Sleep ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrfcc1111sleep)                     |  Sends a sleep command to the CC1111             |
+| [ gollumRfGetBuildType ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrfgetbuildtype)                   |  Return the CC1111 build type of the dongle           |
+| [ gollumRfResetRadioChip ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrfresetradiochip)               |  SW reset of CC1111|
+
+# [System ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#system-1)
+
+| JavaScript Function                     | Description                           |
+|-----------------------------------------|---------------------------------------|
+| [ gollumRfSetLed ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrfsetled)                               |  Sets the led                   |
+| [ gollumRfPing ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrfping)                                   |  Sends a ping in order to get an alive response                     |
+| [ gollumPrint ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumprint)                                     |  Prints a string to the output console             |
+| [ gollumRfDelay ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrfdelay)                                 |  Disabled                    |
+| [ gollumRfSleep ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrfsleep)                                 |  Pause during x microseconds                    |              
 
 
 
@@ -285,7 +285,7 @@ Sets the CC1111 max transmit power
 
 | Parameters | Type | Role |
 |------------|------|------|
-| maxpower      | uint8_t  | Max TX power value. Cf. [[ gollumRfSetOutputPower | Developer-JavaScript-Functions-Mapping#gollumrfsetoutputpower]]  |
+| maxpower      | uint8_t  | Max TX power value. Cf. [ gollumRfSetOutputPower ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrfsetoutputpower)  |
 
 | Return value | Type | Role |
 |--------------|------|------|
@@ -309,7 +309,7 @@ Config radio before sending Tx message over radio interface
 | Parameters | Type | Role |
 |------------|------|------|
 | freq      | uint32_t  | frequence |
-| modulation        | uint8_t  | modulation. Cf [[ gollumRfSetModulation | Developer-JavaScript-Functions-Mapping#gollumrfsetmodulation]]     |
+| modulation        | uint8_t  | modulation. Cf [ gollumRfSetModulation ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrfsetmodulation)     |
 | drate        | uint32_t  | Data rate  |
 
 | Return value | Type | Role |
@@ -616,7 +616,7 @@ Configures PandwaRF for data reception
 | Parameters | Type | Role |
 |------------|------|------|
 | freq      | uint32_t  | frequence |
-| modulation        | uint8_t  | modulation. Cf [[ gollumRfSetModulation | Developer-JavaScript-Functions-Mapping#gollumrfsetmodulation]]     |
+| modulation        | uint8_t  | modulation. Cf [ gollumRfSetModulation ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrfsetmodulation)     |
 | drate        | uint32_t  | Data rate  |
 | flen        | uint8_t  | frame length  |
 
@@ -808,7 +808,7 @@ Sets the led
 | Left  | 1      | Green LED  |
 | Left  | 3      | Red LED    |
 
-Cf [[ Hardware LEDs Indication State | Hardware-LEDs-Indication-State]] for more details about LEDs.
+Cf [ Hardware LEDs Indication State | Hardware-LEDs-Indication-State) for more details about LEDs.
 
 
 | Return value | Type | Role |
