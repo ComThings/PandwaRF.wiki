@@ -4,6 +4,20 @@ In the Android app, if you notice you have a "**Current** Nordic FW Version" hig
 # Nordic FW releases
 [Nordic BLE FW can be downloaded here](https://github.com/ComThings/PandwaRF/tree/master/SW/releases/Nordic).
 
+## 0.10.1 - 21 Feb 2018 - New PandwaRF shipping version, deployed over OTA
+* Self test: add USB power status
+* BUS config: add command to force Nordic SW sleep mode
+* BUS config: add command to force Nordic SW reset
+* add support for HW rev E4
+* disconnect BATT_STAT if battery capacity is set to 0 in BUS Config
+* add memory functions for handling battery capacity
+* add SPI memory R/W/Update functions for security registers
+* add battery capacity write in BUS config
+* pass full data (4 bytes) to BUS config write handler
+* add Adesto 32 Mbit AT25SF321 in supported SPI memory for Rev.E batch 4
+* keep LTC2941 fuel gauge always on except in sleep mode
+* disconnect input GPIOs that shall not awaken the chip from sleep mode
+
 ## 0.10.0 - 17 Jan 2018 - New PandwaRF shipping version, deployed over OTA
 * set whitelist flags in BUS config status bitmap
 * add led blinking fast when clearing bond or enabling whitelist bypass mode
