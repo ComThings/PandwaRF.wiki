@@ -45,6 +45,7 @@
 * [Schematics](https://github.com/ComThings/PandwaRF/tree/master/HW/Schematics/Rev.D%201.60%2006_10_2016)
 * [[Programming | Hardware-Programming]]
 * [[Antennas | Hardware-Antennas]]
+* [[PandwaRF Bare Settings | PandwaRF-Bare-Settings]]
 * [[FW releases Nordic | Firmware-Releases-Nordic]]
 * [[FW releases CC1111 | Firmware-Releases-CC1111]]
 
