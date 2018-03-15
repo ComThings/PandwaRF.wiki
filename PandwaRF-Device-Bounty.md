@@ -111,9 +111,11 @@ Feel free to contact us at pandwarf_device_bounty@comthings.com !
 * Start [SDR#](https://airspy.com/download/)
 * Choose in the source list the "RTL-SDR USB" device (or any other device you have connected).
 * For better results, go to the **Configure Source** settings (the metal gear icon) and increase the RF Gain.
-* Click on **Start** (the triangle icon).
-* In the Recording menu, set Sample Format to Baseband 16 Bit PCM
-* Click on the Record button to start tthe capture.
-* Capture the data.
-* Stop the data capture. The result is saved in a .wav file in the install folder of SDRSharp.exe.
-
+* Click on **Start** (the triangle icon) to start receiving RF data.
+* In the Recording menu: 
+  * Set Sample Format to Baseband 16 Bit PCM
+  * Click on the **Record** button to start capturing RF data into a file.
+  * Press the button of the a remote control to capture RF data from.
+  * Stop the data capture. The result is saved in a .wav file _in the install folder of SDR Sharp_.
+* Click on **Stop** to stop receiving RF data.
+* Give yourself a pat on the back.
