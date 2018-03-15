@@ -32,7 +32,7 @@ We need basic information about the device you captured (aka RF data):
 * 	Repetition: number of times the codeword is repeated
 * 	Position of the fixed and variable part if any
 * 	Symbol encoding:  1 Symbol can be encoded using several bits. Eg. Symbol 0: 0x8E, symbol 1: 0xEE, etc…
-* 	One or several files containing I/Q samples with high sampling rate (at least 1M Sample/s). These are big files. Alternatively a wav file with high sampling rate can be OK. Share the files with us (pandwarf_device_bounty@comthings.com). You can use any file sharing service you want (WeTransfer, Dropbox, etc…). For more details on how to capture RF data, cf. [How to capture and record data using SDR#](#how-to-capture-and-record-data-using-sdr)
+* 	One or several files containing I/Q samples with high sampling rate (at least 1M Sample/s). These are big files. Alternatively a (PCM uncompressed) wav file with high sampling rate can be OK. Share the files with us (pandwarf_device_bounty@comthings.com). You can use any file sharing service you want (WeTransfer, Dropbox, etc…). For more details on how to capture RF data, cf. [How to capture and record data using SDR#](#how-to-capture-and-record-data-using-sdr)
 * A brief description of what actions correspond to the I/Q samples file (eg. Push button 1 then push button 2, Arm then disarm, etc…). If there are several actions in the same file, indicate the timestamp of each action.
 * 	If there is a logical encoding of data (symbol encoding, fixed part, variable part, etc…)  and you manage to understand it, provide it, you will get more rewards.
 
@@ -113,7 +113,7 @@ Feel free to contact us at pandwarf_device_bounty@comthings.com !
 * For better results, go to the **Configure Source** settings (the metal gear icon) and increase the RF Gain.
 * Click on **Start** (the triangle icon) to start receiving RF data.
 * In the Recording menu: 
-  * Set Sample Format to Baseband 16 Bit PCM
+  * Set Sample Format to **Baseband 16 Bit PCM**.
   * Click on the **Record** button to start capturing RF data into a file.
   * Press the button of the a remote control to capture RF data from.
   * Stop the data capture. The result is saved in a .wav file _in the install folder of SDR Sharp_.
