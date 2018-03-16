@@ -2,26 +2,44 @@ Since PandwaRF Android Release 1.4.0 we have added a new security mechanism to p
 The new un-authorized access protection feature uses the BLE bonding process.
 
 You now have to choose whether you want to use this new security feature or not.
-* If you enable un-authorized access protection, a smartphone can only connect to your PandwaRF after pressing SW2 button on PandwaRF board. 
-* If you disable un-authorized access protection, any smartphone can connect to your PandwaRF, without any button pressed.
+* If you [enable un-authorized access protection](#enable-un-authorized-access-protection), a smartphone can only connect to your PandwaRF after pressing SW2 button on PandwaRF board. 
+* If you [disable un-authorized access protection](#disable-un-authorized-access-protection), any smartphone can connect to your PandwaRF, without any button pressed.
 
-# Enable un-authorized access protection
+| Button | Short press | Long press (>2s)                                                  |
+|--------|-------------|-------------------------------------------------------------------|
+| SW1    |             | Shutdown PandwaRF                                                 |
+| SW2    |             | **Whitelist bypass mode**                                             |
+| SW3    |             | **Delete all bonding information**                                    |
+| SW4    |             |                                                                   |
+| SW5    | Reset       |                                                                   |
+
+# Procedures
 ## Whitelist clear procedure
 1. Press SW3 for 2s, then release
 1. Blue and red LEDs shall blink quickly for 2s
-1. Warning: any phone will now be able to bond and forbid other phones connection 
+1. Whitelist has now been cleared
+1. Warning: any phone will now be able to bond and thus forbid other phones connection 
 
-## Add a new phone to whitelist
+## Whitelist bypass mode procedure
 1. Press SW2 for 2s, then release
-1. Blue LED shall blink quickly for 2s 
+1. Blue LED will be ON for 1s, then and it shall blink quickly 4 times (for approx. 2s)
+1. PandwaRF is now in Whitelist Bypass Mode
+1. Warning: any first phone will now be able to connect and bond
+1. Once first phone (any phone) has connected and disconnected, PandwaRF will revert back into the mode it was before Whitelist bypass mode procedure
+
+# Enable un-authorized access protection
+## Add a new phone to whitelist
+1. Execute [Whitelist bypass mode procedure](#whitelist-bypass-mode-procedure)
 1. Connect to PandwaRF using Android application
 1. Go to page "BLE Parameters"
 1. Click "Bond"
-1. Phone is bonded and does not require bonding anymore. Other phones cannot connect.
+1. Phone is bonded and does not require bonding anymore. **Other phones cannot connect**.
 1. Repeat for each phone allowed to connect to PandwaRF             
                 
 # Disable un-authorized access protection
-* Execute Whitelist clear procedure
+* Execute [Whitelist clear procedure](#whitelist-clear-procedure)
+
+
 
 # More details  
 
