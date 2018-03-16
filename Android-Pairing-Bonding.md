@@ -46,7 +46,7 @@ You now have to choose whether you want to use this new security feature or not.
 * Whitelist mode is inactive 
 * Every phone can connect to the PandwaRF without pressing SW2. 
 * Once connected, a phone must bond with PandwaRF to be allowed to reconnect later without the need to enter _Whitelist Bypass Mode_ again.
-* If phone is connected but doesn't bond with PandwaRF and then disconnect, phone will able to reconnect later using _Whitelist Bypass Mode_ *assuming PandwaRF Whitelist is still empty*
+* If phone is connected but doesn't bond with PandwaRF and then disconnect, phone will able to reconnect later using _Whitelist Bypass Mode_ and **assuming PandwaRF Whitelist is still empty**.
 * As soon as a phone is connected and bonded, the Whitelist is no more empty. New phones can only be connected if SW2 has been pressed before.
 
 ## If Whitelist is not empty:
