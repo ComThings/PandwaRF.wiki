@@ -26,7 +26,7 @@
 **Android Application (GodMode)**
 * [[BLE Perf measurement | Android-Fragment-Ble-Perf]]
 * [[CC1111 RF registers direct access | Android-Fragment-CC1111-RF-Registers]]
-* [[BLE Errors | Android-Fragment-BLE_Errors]]
+* [[BLE Errors | Android-Fragment-BLE-Errors]]
 * [[Bus Service Extended | Android-Fragment-Bus-Service-Extended]]
 * [[BLE Parameters | Android-Fragment-BLE-Parameters]]
 
