@@ -1,15 +1,15 @@
 # Android Spectrum Analyzer:
 ## Parameters:
-* RSSI: real time RSSI value
-* Max RSSI: highest RSSI value observed for the last X measurements
-* Avg RSSI: Average RSSI, computed from the last X measurements
-* Max Ever RSSI: highest RSSI value observed sinc ebeginning of the capture
+* RSSI: real time RSSI value, in dBm
+* Max RSSI: highest RSSI value observed for the last X measurements, in dBm
+* Avg RSSI: Average RSSI, computed from the last X measurements, in dBm
+* Max Ever RSSI: highest RSSI value observed sinc ebeginning of the capture, in dBm
 * RSSI Auto Scale: if setn RSSI range is automatically computed from min/max RSSI observed. Use this mode in case of very low signals.
-* Start Freq: base frequency
+* Start Freq: base frequency, in MHz
 * Number of channels: number of RSSI samples captured, starting at Start Freq
-* Increment: channel spacing (separation between each measure). 
+* Increment: channel spacing (separation between each measure), in Hz
 End Freq = Start Freq + (Number of channels * Increment)
-* Packet interval: delay between each capture of a full frequency range. Only used in BLE mode.
+* Packet interval: delay between each capture of a full frequency range, in ms. Only used in BLE mode.
 
 
 ## Spectrum Analyzer in BLE mode
@@ -18,7 +18,6 @@ End Freq = Start Freq + (Number of channels * Increment)
 BLE has a limited bandwidth so some constraints are set:
 * the number of channels is fixed to 52 to optimize BLE bandwidth
 * the packet interval is set to default to 100 ms to not saturate the BLE link. You can change this value if you think you have a much better BLE connection with your phone.
-
 
 
 ## Spectrum Analyzer in USB mode
