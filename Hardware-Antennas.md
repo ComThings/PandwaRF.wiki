@@ -17,4 +17,4 @@ Sometime, antennas are labelled with the first digit of their frequency band: 3 
 
 
 
-Note: Non-contractual picture. The antennas might vary in number, shape and size based on the supplier we use at the moment.
+Note: Non-contractual pictures. The antennas might vary in number, shape and size based on the supplier we use at the moment.
