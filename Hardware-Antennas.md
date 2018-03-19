@@ -1,6 +1,6 @@
 In its antenna pack version, PandwaRF is shipped with 3 miniature SMA antennas (315/433/868-915 MHz).
 
-[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_antennas_only.png|alt=PandwaRF Antenna Pack]]
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_antennas_only.jpg|alt=PandwaRF Antenna Pack]]
 
 Sometime, antennas are labelled with the first digit of their frequency band: 3 for 315 MHz, 4 for 433 MHz, 8/9 for 868/915 MHz.
 
