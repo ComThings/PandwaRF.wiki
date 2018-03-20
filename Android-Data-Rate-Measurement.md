@@ -9,9 +9,7 @@ In the RX/TX tab:
 
 Note: PandwaRF uses a fixed internal sampling rate of 100 KBits/s. You cannot change this.
 
-[![PandwaRF_Android_Data_Rate_Meas_Start.png](https://s6.postimg.org/be1xcumr5/Pandwa_RF_Android_Data_Rate_Meas_Start.png)](https://postimg.org/image/6s5t4i17x/)
-[[https://github.com/ComThings/PandwaRF/blob/master/resources/qqqqqqqqqqqqqqqqqqqqqqqq.png|alt=xxxxxxxxxxxxxxxxxxxxxxxxxxxxx]]
-
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Android_Data_Rate_Meas_Start.png|alt=PandwaRF_Android_Data_Rate_Meas_Start]]
 
 # Result of the data rate measurement
 
