@@ -3,7 +3,7 @@ First scan for all nearby PandwaRF devices using the "SCAN" tab of the applicati
 
 If there is a PandwaRF nearby, you will see something like this:
 
-[[https://github.com/ComThings/PandwaRF/blob/master/resources/Pandwa_RF_Android_Scan.png|alt=Pandwa_RF_Android_Scan]]
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Android_Scan.png|alt=PandwaRF_Android_Scan]]
 
 In this snapshot, we can see 2 PandwaRF advertising and available for connection.
 
