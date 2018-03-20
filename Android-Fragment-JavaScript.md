@@ -2,7 +2,7 @@ PandwaRF embeds the [[SpiderMonkey | https://developer.mozilla.org/fr/docs/Spide
 It is running on the Android host, in our PandwaRF Android application. 
 You can access it using a dedicated page.
 
-[![PandwaRF_Android_JavaScript.png](https://s6.postimg.org/olih3g9td/Pandwa_RF_Android_Java_Script.png)](https://postimg.org/image/y623qbz59/)
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Android_JavaScript.png|alt=PandwaRF_Android_JavaScript]]
 
 I emphasize again that SpiderMonkey engine runs on the host, you need to understand this to correctly use this feature.
 Running on the host means:
