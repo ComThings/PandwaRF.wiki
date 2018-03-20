@@ -7,9 +7,11 @@
 * RSSI Auto Scale: if setn RSSI range is automatically computed from min/max RSSI observed. Use this mode in case of very low signals.
 * Start Freq: base frequency, in MHz
 * Number of channels: number of RSSI samples captured, starting at Start Freq
-* Increment: channel spacing (separation between each measure), in Hz
-End Freq = Start Freq + (Number of channels * Increment)
+* Increment: channel spacing (separation between each measure), in Hz.
 * Packet interval: delay between each capture of a full frequency range, in ms. Only used in BLE mode.
+
+Note: End Freq = Start Freq + (Number of channels * Increment)
+
 
 
 ## Spectrum Analyzer in BLE mode
