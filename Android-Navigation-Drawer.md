@@ -1,6 +1,5 @@
+# Developer mode off
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/Pandwa_RF_Android_Menu_God_Mode_Off.png|alt=Pandwa_RF_Android_Menu_God_Mode_Off]]
 
-
-![Pandwa_RF_Android_Menu_God_Mode_Off](https://s6.postimg.org/ogepts2i9/Pandwa_RF_Android_Menu_God_Mode_Off.png)
-
-
-![Pandwa_RF_Android_Menu_God_Mode_On](https://s6.postimg.org/t2fvz8ucx/Pandwa_RF_Android_Menu_God_Mode_On.png)
+# Developer mode on
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/Pandwa_RF_Android_Menu_God_Mode_On.png|alt=Pandwa_RF_Android_Menu_God_Mode_On]]
