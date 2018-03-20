@@ -10,7 +10,7 @@ Quick...
 
 Closing my eyes...
 
-[![PandwaRF_Android_CC1111_RF_registers.png](https://s6.postimg.org/as8d302b5/Pandwa_RF_Android_CC1111_RF_registers.png)](https://postimg.org/image/b4zr96kkt/)
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Android_CC1111_RF_registers.png|alt=PandwaRF_Android_CC1111_RF_registers]]
 
 
 Still here ? Ok you started it. I warned you.
