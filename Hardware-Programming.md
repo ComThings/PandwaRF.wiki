@@ -6,6 +6,11 @@ There are 2 versions of the PandwaRF bare:
 In PandwaRF bare with FW version, if you erase the FW, you will only be able to re-install the Nordic FW.
 The CC1111 FW will be lost, and **you will not be able to reflash CC1111** as we don't provide CC1111 FW binaries.
 
+# Debug connectors
+
+
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_RevE_CONN3_4.jpg|alt=PandwaRF_RevE_CONN3_4]]
+
 
 # CC1111 RF Transceiver
 
