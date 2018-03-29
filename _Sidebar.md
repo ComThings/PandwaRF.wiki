@@ -69,6 +69,8 @@
 * [[Product return information| Support-Product-Return-Information]]
 * [Forum](http://pandwarf.boards.net/)
 * [Chat](https://gitter.im/ComThings/Lobby)
+* [[Privacy Policy| Privacy-Policy]]
+* [[Terms & Conditions| Terms-&-Conditions]]
 
 **Gimme moar!**
 * [PandwaRF website](http://pandwarf.com/)
