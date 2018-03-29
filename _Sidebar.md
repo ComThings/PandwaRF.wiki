@@ -70,7 +70,7 @@
 * [Forum](http://pandwarf.boards.net/)
 * [Chat](https://gitter.im/ComThings/Lobby)
 * [[Privacy Policy| Privacy-Policy]]
-* [[Terms & Conditions| Terms-&-Conditions]]
+* [[Terms & Conditions| Terms-And-Conditions]]
 
 **Gimme moar!**
 * [PandwaRF website](http://pandwarf.com/)
