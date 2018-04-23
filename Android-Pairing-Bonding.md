@@ -16,7 +16,7 @@ You now have to choose whether you want to use this new security feature or not.
 # Procedures
 ## Whitelist clear procedure
 1. Press SW3 for 2s, then release
-1. Blue and red LEDs shall blink quickly for 2s
+1. Blue and red LEDs will be ON for 1s, then blink quickly in sync for 2s
 1. Whitelist has now been cleared
 1. Warning: PandwaRF un-authorized access protection is now disabled. Any phone will now be able to bond and thus forbid other phones connection 
 
