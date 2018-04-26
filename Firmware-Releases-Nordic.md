@@ -4,6 +4,17 @@ In the Android app, if you notice you have a "**Current** Nordic FW Version" hig
 # Nordic FW releases
 [Nordic BLE FW can be downloaded here](https://github.com/ComThings/PandwaRF/tree/master/SW/releases/Nordic).
 
+## 0.10.2 - 26 Apr 2018 - New PandwaRF shipping version, deployed over OTA
+* disable UART when USB is unplugged
+* fix battery level bug at 100% on USB unplug by increasing delay to check USB_PRES
+* disable UART on BLE_GAP_EVT_DISCONNECTED event
+* reset CC1111 during BSP init
+* fix BT_CC_RESET_CC1111 initialization when debugger is allowed
+* fix enable and disable functions for I2C
+* fix green LED initialization as output
+* fix slow advertising interval to 1 second
+* add leds test at startup
+
 ## 0.10.1 - 21 Feb 2018 - New PandwaRF shipping version, deployed over OTA
 * Self test: add USB power status
 * BUS config: add command to force Nordic SW sleep mode
