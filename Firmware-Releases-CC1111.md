@@ -2,6 +2,11 @@ Note: It may happen that we ship new PandwaRF with more recent FW versions than 
 In the Android app, if you notice you have a "**Current** CC1111 FW Version" higher than "**Last** CC1111 FW Version", don't panic, there is no issue and no need to downgrade manually your PandwaRF. If needed your PandwaRF will be automatically upgraded during next FW OTA campaign.
 
 # CC1111 FW releases
+## 1.0.23 - 08a2404 - 26 Apr 2018 - New PandwaRF shipping version, deployed over OTA   
+* Fix high power consumption due to ANT_PWR_EN pull-up
+* Set BT_CC_WAKE_UP_CC1111 input in tristate mode to keep low level at startup
+* Do not transmit garbage data if TX buffer is not populated
+
 ## 1.0.22 - 60a7c93 - 7 Feb 2018 - New PandwaRF shipping version, deployed over OTA   
 * SpecAn: run calibration on center frequency at startup
 * Change SpecAn LED blinking interval to 2/6 instead of 2/10
