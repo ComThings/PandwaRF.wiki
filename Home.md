@@ -5,7 +5,7 @@
 
 Bluetooth Smart (BLE) to Sub-1 GHz module. PandwaRF can be used to bridge any BLE capable smartphone to the world of Sub-1 GHz devices.
 
-[![PandwaRF Big   Full case (for white background).png](https://s6.postimg.org/pf04t6m5t/Pandwa_RF_Big_Full_case_for_white_background.png)](https://postimg.org/image/5ke3726y5/)
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_case_closed_external.jpg| alt=PandwaRF_case_closed_external.jpg]]
 
 [PandwaRF](http://pandwarf.com/) ([formerly GollumRF](http://gollumrf.com/news/no-more-gollumrf/)) is a RF analysis tool with a sub-1 GHz wireless transceiver controlled by a smartphone or a PC.
 Its purpose is to capture, display & transmit RF data very easily.
@@ -15,11 +15,11 @@ It is based on the well-known RfCat & Yard Stick One tools with the Texas Instru
 **Cheaper, simpler, smaller than a SDR.**
  
 
-<a href='http://pandwarf.com/' target='_blank'><img src='https://s6.postimg.org/oz1w3ghbl/Gollum_RF_becomes_Pandwa_RF.jpg' border='0' alt='GollumRF becomes PandwaRF'/>
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/Gollum_RF_becomes_Pandwa_RF.jpg| alt=Gollum_RF_becomes_Pandwa_RF.jpg]]
 
 
 <a href='https://play.google.com/store/apps/details?id=com.comthings.pandwarf' target='_blank'>
-<img src='https://s6.postimg.org/98gt9ty29/google_play_badge.png' border='0' alt='PandwaRF google-play-badge'/>
+<img src='https://github.com/ComThings/PandwaRF/blob/master/resources/google-play-badge.png' border='0' alt='PandwaRF google-play-badge'/>
 
 
 
