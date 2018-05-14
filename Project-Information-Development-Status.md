@@ -8,15 +8,9 @@ We are actively developing new features and fixing some issues.
 * Spectrum analyzer
 * Brute Force Attack
 * Fixed code support
+* Android USB connection
+* Android API & SDK
 
 # Feature currently under development
-* Android API & SDK
 * De Bruijn attack (OpenSesame)
-* Android USB connection
 * Rolling code support
-
-
-
-
-
-
