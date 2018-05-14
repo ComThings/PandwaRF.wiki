@@ -1,5 +1,6 @@
 # Button position
-[![PandwaRF Big Legend_buttons.jpg](https://s6.postimg.org/cexko8ecx/Pandwa_RF_Big_Legend_buttons.jpg)](https://postimg.org/image/5bpp8m8x9/)
+
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Big_Legend_buttons.jpg| alt=PandwaRF_Big_Legend_buttons.jpg]]
 
 | Button | Short press | Long press (>2s)                                                  |
 |--------|-------------|-------------------------------------------------------------------|
