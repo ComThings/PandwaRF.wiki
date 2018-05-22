@@ -108,6 +108,7 @@ Feel free to contact us at pandwarf_device_bounty@comthings.com !
 
 
 ### How to capture and record data using [SDR#](https://airspy.com/download/)
+* Buy a RTL-SDR USB device like [this one (low cost)](https://www.amazon.fr/Andoer-Portable-Digital-RTL2832U-R%C3%A9cepteur/dp/B013Q94CT6) or [this one (better quality)](https://www.amazon.fr/NooElec-NESDR-SMArt-Aluminium-antennes/dp/B01GDN1T4S).
 * Start [SDR#](https://airspy.com/download/)
 * Choose in the source list the "RTL-SDR USB" device (or any other device you have connected).
 * For better results, go to the **Configure Source** settings (the metal gear icon) and increase the RF Gain.
