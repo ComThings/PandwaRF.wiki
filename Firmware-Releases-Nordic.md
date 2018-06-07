@@ -4,6 +4,26 @@ In the Android app, if you notice you have a "**Current** Nordic FW Version" hig
 # Nordic FW releases
 [Nordic BLE FW can be downloaded here](https://github.com/ComThings/PandwaRF/tree/master/SW/releases/Nordic).
 
+**Note:** 
+Nordic release 0.10.0 is the last release with public binaries available for manual download. Starting from 0.10.1, all Nordic FW update will be made only using the Android Application. Note that FW update using Android App was already the regular way of updating your PandwaRF, but because of Nordic FW update issue, we added the [manual Nordic BLE FW update method](https://github.com/ComThings/PandwaRF/wiki/Support-Recovery-Mode). This issue is now fixed. 
+
+If you still can't update Nordic BLE FW, please pay attention to bonding warning messages displayed when updating.
+Please fill a defect or send us a log if anything fails.
+
+## 0.10.3 - 07 June 2018 - New PandwaRF shipping version, deployed over OTA
+* enable UART when USB is plugged
+* fix CMD_PARSE_EXEC_BUTTON command for replay
+* change names of sleep command and awake information
+* disable UART after command from CC1111 when it will sleep
+* Only put a UART event handler in the scheduler queue if there is not already one present
+* remove system off when advertising timeout occurs (fast to slow)
+* add advertising fast for 30s before slow advertising
+* save battery accumulated charge in flash memory to keep the value after a reset
+* fix LED bug on the first long press of SW2 and SW3 buttons
+* fix false short press detection during a long press on a button
+* modify buttons behavior, no whitelist off neither clear bonding data in connection mode
+* fix UART transmission to CC1111 on short button press to avoid high current consumption
+
 ## 0.10.2 - 26 Apr 2018 - New PandwaRF shipping version, deployed over OTA
 * disable UART when USB is unplugged
 * fix battery level bug at 100% on USB unplug by increasing delay to check USB_PRES
