@@ -2,6 +2,14 @@ Note: It may happen that we ship new PandwaRF with more recent FW versions than 
 In the Android app, if you notice you have a "**Current** CC1111 FW Version" higher than "**Last** CC1111 FW Version", don't panic, there is no issue and no need to downgrade manually your PandwaRF. If needed your PandwaRF will be automatically upgraded during next FW OTA campaign.
 
 # CC1111 FW releases
+## 1.0.24 - 8141218 - 07 June 2018 - New PandwaRF shipping version, deployed over OTA   
+* Send acknowledge for PARSE_EXEC_BUTTON command before RF transmit
+* Do not enter sleep mode if UART RX buffer is not empty
+* Do not enter sleep mode if RF RX or TX ongoing
+* Do not transmit garbage data if TX buffer index out of bound
+* Fix CMD_PARSE_EXEC_BUTTON command for replay
+* Disable UART after command from CC1111 when it will sleep
+
 ## 1.0.23 - 08a2404 - 26 Apr 2018 - New PandwaRF shipping version, deployed over OTA   
 * Fix high power consumption due to ANT_PWR_EN pull-up
 * Set BT_CC_WAKE_UP_CC1111 input in tristate mode to keep low level at startup
