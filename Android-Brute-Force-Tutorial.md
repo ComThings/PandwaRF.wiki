@@ -12,7 +12,7 @@ Useful vocabulary :
 Please note that all the above is also explained in URH user guide and [Youtube tutorials](https://www.youtube.com/watch?v=kuubkTDAxwA).
 
 - First of all, you need a Software Defined Radio (RTL-SDR, HackRF, BladeRF, etc…), plugged on your computer. 
-- Launch your favorite data analyzer software (in the current tutorial, I will use [Universal Radio Hacker (URH)](https://github.com/jopohl/urh)). 
+- Launch your favorite data analyzer software. In the current tutorial, I will use [Universal Radio Hacker (URH)](https://github.com/jopohl/urh).
 
 - The first important parameter to know is the frequence of your signal.
     * If you don't know at all the frequency:
@@ -39,6 +39,9 @@ Now you have to interpret what you have just recorded.
 
 ## C) Interpret signal
 
+In the *Interpretation* tab, captured signal looks like:
+![One frame after pressing *Disarm* Button](https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial_OnePressUnlock.png) 
+
 - The first step is to choose your *modulation* (ASK, FSK or PSK). Generally signals are ASK encoded. Then, you have to find the **Bit Length**. To easily find it, you can change the *Signal View* to *Demodulated*. This will change the display of your signal. According to the following picture, measure your **Bit Length**. Be careful ! You have to be accurate, or your interpretation of datas will be wrong. You have to take the shortest (time meaning) peak.
 
 ![Measure of peak](https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial_dataMeasure.png)
@@ -58,7 +61,6 @@ Note down every important information about your signal:
   * Number of code words : 32.
   * Decomposition of your signal : 
     * 4 Code Words then one pause of 51.91 ms then 28 similar code words each spaced by 9.88ms as shown below.
-![One frame after pressing *Disarm* Button](https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial_OnePressUnlock.png) 
     * We can see that one code word is composed of 104 bits (13 x 8 bits):
       - 12 symbols, each symbols being one of {0x88, 0xEE, 0xE8, 0x8E}
       - 1 tail symbol, always 0x80
