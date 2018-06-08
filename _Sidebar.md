@@ -16,6 +16,7 @@
 * [[Spectrum Analyzer | Android-Fragment-Spectrum-Analyzer]]
 * [[RF Power Amplifiers | Android-Fragment-RF-Power-Amplifiers]]
 * [[RF Brute Force | Android-Fragment-RF-Brute-Force]]
+* [[RF Brute Force Tutorial | Android-Brute-Force-Tutorial]]
 * [[JavaScript | Android-Fragment-JavaScript]]
 * [[FW Update | Android-Fragment-FW-Update]]
 * [[Dev Mode | Android-Dev-Mode]]
