@@ -24,7 +24,7 @@ Please note that all the above is also explained in URH user guide and [Youtube 
       * Enter the frequency in the right field and *Start* Spectrum Analyzer.
 
 - You should see a frequency peak ![as shown 
-there](https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial_SpectrumAnalyzer.png) 
+there](https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial_BF_SpectrumAnalyzer.jpg) 
 
 - Click on the center of the signal detected. When this is done, you can quit the Spectrum Analyzer.
 
@@ -40,15 +40,15 @@ Now you have to interpret what you have just recorded.
 ## C) Interpret signal
 
 In the *Interpretation* tab, captured signal looks like:
-![One frame after pressing *Disarm* Button](https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial_OnePressUnlock.png) 
+![One frame after pressing *Disarm* Button](https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial_BF_OnePressUnlock.jpg) 
 
 - The first step is to choose your *modulation* (ASK, FSK or PSK). Generally signals are ASK encoded. Then, you have to find the **Bit Length**. To easily find it, you can change the *Signal View* to *Demodulated*. This will change the display of your signal. According to the following picture, measure your **Bit Length**. Be careful ! You have to be accurate, or your interpretation of datas will be wrong. You have to take the shortest (time meaning) peak.
 
-![Measure of peak](https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial_dataMeasure.png)
+![Measure of peak](https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial_BF_DataMeasure.jpg)
 
 - You can now go into the *Analysis* tab. Choose how you want to see your data (hex is useful quite often). 
 
-![View as hex](https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial_AnalysisArmDisarm.png)
+![View as hex](https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial_BF_AnalysisArmDisarm.jpg)
 
 As shown, it can be interesting to *Mark difference in protocol* (checkbox on left) between two set of captured data and find the **function** part (you can select your *Message reference* by right clicking on one bit of the frame). 
 
