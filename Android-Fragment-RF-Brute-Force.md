@@ -1,6 +1,8 @@
 PandwaRF has an integrated brute force feature. It can send many RF codes consecutively, and supports multiple types of encoding.
 Brute force mechanism runs entirely on the PandwaRF board, not on the smartphone, making it faster than a normal data transmission from smartphone (RX/TX page) or a JavaScript.
 
+Note: Have a look also at the [Android Brute Force Tutorial](https://github.com/ComThings/PandwaRF/wiki/Android-Brute-Force-Tutorial)
+
 [[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Android_RF_Brute_Force_1.png|alt=PandwaRF_Android_RF_Brute_Force_1]]
 
 
@@ -35,7 +37,5 @@ So what will really be transmitted over the air will be:
 
 Note: when brute forcing, PandwaRF will send MSB first.
 
-
-
-
+Not clear enough?: Have a look also at the [Android Brute Force Tutorial](https://github.com/ComThings/PandwaRF/wiki/Android-Brute-Force-Tutorial)
 
