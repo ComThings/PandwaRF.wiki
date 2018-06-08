@@ -94,7 +94,7 @@ Launch the app, connect your app to your PandwaRF, go into the *Brute Force* tab
 * CodeWord Settings 
 	* Length : Number of **Symbols**, so it is 12
 	* Start: The start value of Brute Force you want to begin, so 0.
-	* Stop: The stop value of Brute Force you want to stop, so (4^12)-1 = 16777215. Because we have 12 symbols, each can have 4 values { 0x88, 0xEE, 0xE8, 0x8E }.
+	* Stop: The stop value of Brute Force you want to stop, so (4<sup>12</sup>)-1 = 16777215. Because we have 12 symbols, each can have 4 values { 0x88, 0xEE, 0xE8, 0x8E }.
         * Frame Repetition: Number of Frame you want to send for each BruteForce attempt (you can adapt this parameter if you want to go faster, but sometimes the receiver needs at least 5 frames for example to recognize the signal).
         * Endianess : The byte-order you want to use, generally *Big-Endian*.
 
