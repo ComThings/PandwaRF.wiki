@@ -56,18 +56,18 @@ In this picture, you can note that differences between **Disarm** and **Arm** bu
 Note down every important information about your signal: 
 
   * Frequency : 433.901 MHz
-  * Data Rate : 3225 (SampleRate/BitLength).
-  * Modulation : ASK.
-  * Number of code words : 32.
+  * Data Rate : 3225 (SampleRate/BitLength)
+  * Modulation : ASK
+  * Number of code words : 32
   * Decomposition of your signal : 
     * 4 Code Words then one pause of 51.91 ms then 28 similar code words each spaced by 9.88ms as shown below.
     * We can see that one code word is composed of 104 bits (13 x 8 bits):
       - 12 symbols, each symbols being one of {0x88, 0xEE, 0xE8, 0x8E}
       - 1 tail symbol, always 0x80
-    * Is there a synchronisation word (sometimes it is really important) ? Not here.
-    * Is there a tail word ? I often recommend to add a tail word with 00 to ensure time between each codeword. Then you are assured that 2 following codewords are different and not a single one. Here, we notice that each code word is ended by a pulse (represented as a 0x80). So we will add a tail word like 0x800000.
+    * Is there a **synchronisation word** (sometimes it is really important) ? Not here.
+    * Is there a **tail word** ? I often recommend to add a tail word with 00 to ensure time between each codeword. Then you are assured that 2 following codewords are different and not a single one. Here, we notice that each code word is ended by a pulse (represented as a 0x80). So we will add a tail word like 0x800000.
     * How you want to write your signal : here, the most relevant choice is to encode with Base-4 symbols such as {0x88, 0xEE, 0xE8, 0x8E} because the hex encoding is the easier to read. Now we will call one **symbol** one byte from this list (which is of course exhaustive).
-    * What are symbols that depend on this unique (according to its serial number) device ? For this, I recommend you to try with at least 2 different devices and to record the signal of each button to be sure of what byte will be fixed and what will not. In this example, after a few records, I noted that the 4 lasts symbols [17-24] (eg. last 4 bytes) depend on the button pressed. This is the **function** part. 
+    * What are **symbols** that depend on this unique (according to its serial number) device ? For this, I recommend you to try with at least 2 different devices and to record the signal of each button to be sure of what byte will be fixed and what will not. In this example, after a few records, I noted that the 4 lasts symbols [17-24] (eg. last 4 bytes) depend on the button pressed. This is the **function** part. 
     * Write **function** part link between each button. For example:
       * Arm --> E8 88 8E 88
       * Disarm --> E8 88 88 E8
@@ -95,23 +95,22 @@ Launch the app, connect your app to your PandwaRF, go into the *Brute Force* tab
 	* Length : Number of **Symbols**, so it is 12
 	* Start: The start value of Brute Force you want to begin, so 0.
 	* Stop: The stop value of Brute Force you want to stop, so (4^12)-1 = 16777215. Because we have 12 symbols, each can have 4 values { 0x88, 0xEE, 0xE8, 0x8E }.
-* Frame Repetition: Number of Frame you want to send for each BruteForce attempt (you can adapt this parameter if you want to go faster, but sometimes the receiver needs at least 5 frames for example to recognize the signal).
-* Endianess : The byte-order you want to use, generally *Big-Endian*.
+        * Frame Repetition: Number of Frame you want to send for each BruteForce attempt (you can adapt this parameter if you want to go faster, but sometimes the receiver needs at least 5 frames for example to recognize the signal).
+        * Endianess : The byte-order you want to use, generally *Big-Endian*.
 
 * Function Mask & Value:
 The general logic is: Transmitted data = (data_to_send AND Function_Mask) OR (Function_Value)
 Note that these are bitwise AND/bitwise OR.
 	* Mask : This is like a Mask IP Adress. Every symbol noted FF is brute-forced, and every symbol noted 00 is fixed. So in our case : FFFFFFFFFFFFFFFF00000000
 	* Value : This is the "contrary" of mask. Every symbol noted 00 is not fixed, and every symbol that you want to be fixed needs to be set here. For *Arm* function for eg : 0000000000000000E8888E88. Note that these last bytes (E8 88 8E 88) correspond to what you have written in **Step 1 - C)** in the last bullet point.
+
 * Symbols Encoding
 	* Symbols : This is how you encode your signal which is {0x88, 0xEE, 0xE8, 0x8E} so :
 [0: 88] [1: EE] [2: E8] [3: 8E]
 Corresponding encoding base is automatically displayed based on the number of symbols (from 2 to 4 symbols).
-
-* Symbols Encoding
 	* Sync Word (in hex): If you have a synchronisation word, blank in this example.
 	* Tail Word (in hex) : If you have a tail word, I put 800000 to ensure time between every codeword.
-	* Delay Between attemps: This is the delay between each frame you send. I put 50ms for example. Minimum value is 100ms for a regular PandwaRF, 0ms for a PandwaRF Rogue Pro.
+* Delay Between attemps: This is the delay between each frame you send. I put 50ms for example. Minimum value is 100ms for a regular PandwaRF, 0ms for a PandwaRF Rogue Pro.
 
 
 ## B) Try it yourself !
