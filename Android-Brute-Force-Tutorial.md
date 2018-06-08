@@ -1,0 +1,118 @@
+# Android Brute Force Tutorial
+
+Here is a detailed tutorial to implement a new bruteforce on the Android application. The following example is based on the model: [Kerui RC531](https://www.amazon.fr/gp/product/B01KWSL5BW).
+
+Useful vocabulary :
+* Frame : This is the whole message sent by pressing one button
+* CodeWord : One frame is composed of multiple identical (generally) code words. 
+
+# Step 1 : Gather and analyze the data
+## A) Center onto signal frequency
+
+Please note that all the above is also explained in URH user guide and [Youtube tutorials](https://www.youtube.com/watch?v=kuubkTDAxwA).
+
+- First of all, you need a Software Defined Radio (RTL-SDR, HackRF, BladeRF, etc…), plugged on your computer. 
+- Launch your favorite data analyzer software (in the current tutorial, I will use [Universal Radio Hacker (URH)](https://github.com/jopohl/urh)). 
+
+- The first important parameter to know is the frequence of your signal.
+    * If you don't know at all the frequency:
+      * use a SDR software with a wider range to find the frequence your device uses. You can use any SDR software ([SDR# - SDR Sharp](https://airspy.com/download/), [HDSDR ](http://www.hdsdr.de/), …). 
+      * Once you know (approximately) your frequency, go to next step
+    * Once you approximately know the frequency:
+      * Use the "Spectrum Analyzer" feature from URH (*File* / *Spectrum Analyzer*).
+      * Put the device on **RTL-SDR**, or any other SDR you have plugged in.  
+      * Enter the frequency in the right field and *Start* Spectrum Analyzer.
+
+- You should see a frequency peak ![as shown 
+there](https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial_SpectrumAnalyzer.png) 
+
+- Click on the center of the signal detected. When this is done, you can quit the Spectrum Analyzer.
+
+## B) Record signal
+
+Device settings should now be configured, so you can record your signal. 
+- Go in Record Signal tool (*File* / *Record Signal*).
+- Capture signal: in this example we pressed once the **Disarm** button, then once the **Arm ** button of the remote control.
+- When you are satisfied of your signal (noise can be lowered, we will see how in the next point), just save it and quit the "*Record Signal*" window. 
+
+Now you have to interpret what you have just recorded.
+
+## C) Interpret signal
+
+- The first step is to choose your *modulation* (ASK, FSK or PSK). Generally signals are ASK encoded. Then, you have to find the **Bit Length**. To easily find it, you can change the *Signal View* to *Demodulated*. This will change the display of your signal. According to the following picture, measure your **Bit Length**. Be careful ! You have to be accurate, or your interpretation of datas will be wrong. You have to take the shortest (time meaning) peak.
+
+![Measure of peak](https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial_dataMeasure.png)
+
+- You can now go into the *Analysis* tab. Choose how you want to see your data (hex is useful quite often). 
+
+![View as hex](https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial_AnalysisArmDisarm.png)
+
+As shown, it can be interesting to *Mark difference in protocol* (checkbox on left) between two set of captured data and find the **function** part (you can select your *Message reference* by right clicking on one bit of the frame). 
+
+In this picture, you can note that differences between **Disarm** and **Arm** buttons _seem to be_ on symbols [22-23].
+Note down every important information about your signal: 
+
+  * Frequency : 433.901 MHz
+  * Data Rate : 3225 (SampleRate/BitLength).
+  * Modulation : ASK.
+  * Number of code words : 32.
+  * Decomposition of your signal : 
+    * 4 Code Words then one pause of 51.91 ms then 28 similar code words each spaced by 9.88ms as shown below.
+![One frame after pressing *Disarm* Button](https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial_OnePressUnlock.png) 
+    * We can see that one code word is composed of 104 bits (13 x 8 bits):
+      - 12 symbols, each symbols being one of {0x88, 0xEE, 0xE8, 0x8E}
+      - 1 tail symbol, always 0x80
+    * Is there a synchronisation word (sometimes it is really important) ? Not here.
+    * Is there a tail word ? I often recommend to add a tail word with 00 to ensure time between each codeword. Then you are assured that 2 following codewords are different and not a single one. Here, we notice that each code word is ended by a pulse (represented as a 0x80). So we will add a tail word like 0x800000.
+    * How you want to write your signal : here, the most relevant choice is to encode with Base-4 symbols such as {0x88, 0xEE, 0xE8, 0x8E} because the hex encoding is the easier to read. Now we will call one **symbol** one byte from this list (which is of course exhaustive).
+    * What are symbols that depend on this unique (according to its serial number) device ? For this, I recommend you to try with at least 2 different devices and to record the signal of each button to be sure of what byte will be fixed and what will not. In this example, after a few records, I noted that the 4 lasts symbols [17-24] (eg. last 4 bytes) depend on the button pressed. This is the **function** part. 
+    * Write **function** part link between each button. For example:
+      * Arm --> E8 88 8E 88
+      * Disarm --> E8 88 88 E8
+      * etc...
+
+So to summarize, we can now see that one code word is composed of 104 bits (13 x 8 bits):
+      - 12 symbols, each symbols being one of {0x88, 0xEE, 0xE8, 0x8E}:
+        * 8 symbols [1-16] for the Device Id
+        * 4 symbols [17-24] for the button function
+      - 1 tail symbol, always 0x80
+
+Now you should know how exactly the transmission is. Let's go to Step 2.
+
+# Step 2 : Brute Force using the PandwaRF Android application
+
+## A) Fill each field of the Brute Force page
+
+This is the easiest part. 
+Launch the app, connect your app to your PandwaRF, go into the *Brute Force* tab and fill datas as following :
+* Frequency (Hz): 433 901 000
+* Data Rate (bits/s): 3225
+* Modulation: ASK/OOK
+* Function: Select the function you want to implement (Arm, Disarm, Home, SOS)
+* CodeWord Settings 
+	* Length : Number of **Symbols**, so it is 12
+	* Start: The start value of Brute Force you want to begin, so 0.
+	* Stop: The stop value of Brute Force you want to stop, so (4^12)-1 = 16777215. Because we have 12 symbols, each can have 4 values { 0x88, 0xEE, 0xE8, 0x8E }.
+* Frame Repetition: Number of Frame you want to send for each BruteForce attempt (you can adapt this parameter if you want to go faster, but sometimes the receiver needs at least 5 frames for example to recognize the signal).
+* Endianess : The byte-order you want to use, generally *Big-Endian*.
+
+* Function Mask & Value:
+The general logic is: Transmitted data = (data_to_send AND Function_Mask) OR (Function_Value)
+Note that these are bitwise AND/bitwise OR.
+	* Mask : This is like a Mask IP Adress. Every symbol noted FF is brute-forced, and every symbol noted 00 is fixed. So in our case : FFFFFFFFFFFFFFFF00000000
+	* Value : This is the "contrary" of mask. Every symbol noted 00 is not fixed, and every symbol that you want to be fixed needs to be set here. For *Arm* function for eg : 0000000000000000E8888E88. Note that these last bytes (E8 88 8E 88) correspond to what you have written in **Step 1 - C)** in the last bullet point.
+* Symbols Encoding
+	* Symbols : This is how you encode your signal which is {0x88, 0xEE, 0xE8, 0x8E} so :
+[0: 88] [1: EE] [2: E8] [3: 8E]
+Corresponding encoding base is automatically displayed based on the number of symbols (from 2 to 4 symbols).
+
+* Symbols Encoding
+	* Sync Word (in hex): If you have a synchronisation word, blank in this example.
+	* Tail Word (in hex) : If you have a tail word, I put 800000 to ensure time between every codeword.
+	* Delay Between attemps: This is the delay between each frame you send. I put 50ms for example. Minimum value is 100ms for a regular PandwaRF, 0ms for a PandwaRF Rogue Pro.
+
+
+## B) Try it yourself !
+* This is now really important to test your signal and adjust parameters such as *Delay between attempts* or *Frame Repetition*
+* Remember that we have a [PandwaRF Device Bounty](https://github.com/ComThings/PandwaRF/wiki/PandwaRF-Device-Bounty), so send us your data, and you can earn some PandwaRF/PandwaRF Rogue Pro.
+* Happy RF hacking!
