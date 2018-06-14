@@ -120,3 +120,6 @@ Feel free to contact us at pandwarf_device_bounty@comthings.com !
   * Stop the data capture. The result is saved in a .wav file _in the install folder of SDR Sharp_.
 * Click on **Stop** to stop receiving RF data.
 * Give yourself a pat on the back.
+
+### Android Brute Force Tutorial 
+Want more? Have a look at our [Android Brute Force Tutorial](https://github.com/ComThings/PandwaRF/wiki/Android-Brute-Force-Tutorial)
