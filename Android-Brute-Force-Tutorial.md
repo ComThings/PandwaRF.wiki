@@ -95,7 +95,13 @@ Launch the app, connect your app to your PandwaRF, go into the *Brute Force* tab
 * Frequency (Hz): 433 901 000
 * Data Rate (bits/s): 3225
 * Modulation: ASK/OOK
-* Function: Select the function you want to implement (Arm, Disarm, Home, SOS)
+
+<p align="center">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_Freq_CW_settings.png" height="512" title="Tutorial_BF_Freq_CW_settings">
+</p> 
+
+
+* Type/Brand/Model/Function: Leave the default values as they will be overwritten anyway.
 * CodeWord Settings 
 	* Length : Number of **Symbols**, so it is 12
 	* Start: The start value of Brute Force you want to begin, so 0.
@@ -104,7 +110,7 @@ Launch the app, connect your app to your PandwaRF, go into the *Brute Force* tab
   * Endianess : The byte-order you want to use, generally *Big-Endian*.
 
 <p align="center">
-<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_Freq_CW_settings.png" height="512" title="Tutorial_BF_Freq_CW_settings">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_CW_settings.jpg" height="300" title="Tutorial_BF_CW_settings">
 </p>
 
 * Function Mask & Value:
@@ -113,8 +119,9 @@ Note that these are bitwise AND/bitwise OR.
 	* Mask : This is like a Mask IP Address. Every symbol noted FF is brute-forced, and every symbol noted 00 is fixed. So in our case : FFFFFFFFFFFFFFFF00000000
 	* Value : This is the "contrary" of mask. Every symbol noted 00 is not fixed, and every symbol that you want to be fixed needs to be set here. For the *Arm* function for example : 0000000000000000E8888E88. Note that these last bytes (E8 88 8E 88) correspond to what you have written in **Step 1 - C)** in the last bullet point.
 
+
 <p align="center">
-<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_FM_Symbols_settings.png" height="512" title="Tutorial_BF_FM_Symbols_settings">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_FM_settings.jpg" height="300" title="Tutorial_BF_FM_settings">
 </p>
 
 * Symbols Encoding
@@ -126,8 +133,9 @@ The corresponding encoding base is automatically displayed based on the number o
 * Delay Between attemps: This is the delay between each frame you send. I put 50ms for example. Minimum value is 100ms for a regular PandwaRF, 0ms for a PandwaRF Rogue Pro.
 
 <p align="center">
-<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_FM_Symbols_settings.png" height="512" title="Tutorial_BF_FM_Symbols_settings">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_Symbols_settings.jpg" height="300" title="Tutorial_BF_Symbols_settings">
 </p>
+
 
 ## B) Try it yourself !
 * Press "Start Brute Force Attack" button. The Attack status shall display the Brute Force progress.  
