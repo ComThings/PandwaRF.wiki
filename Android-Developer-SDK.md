@@ -22,7 +22,10 @@ allprojects {
 ```
 dependencies {
     ...
-    compile 'com.comthings.pandwarf:gollum:0.8.0'
+    // Gollum Lib components
+    implementation 'de.greenrobot:eventbus:2.4.1'
+    implementation 'com.comthings.pandwarf:nrftoolbox:1.0.11'
+    implementation 'com.comthings.pandwarf:gollum:0.9.9'
     ...
 }
 ```
