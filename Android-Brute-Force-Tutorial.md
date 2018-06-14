@@ -1,6 +1,11 @@
 # Android Brute Force Tutorial
 
-Here is a detailed tutorial to implement a new bruteforce on the Android application. The following example is based on the model: [Kerui RC531](https://www.amazon.fr/gp/product/B01KWSL5BW).
+Here is a detailed tutorial to implement a new bruteforce on the Android application. The following example is based on the model: 
+
+<p align="center">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_Kerui_RC531.jpg" height="256" title="Kerui RC531">
+</p>
+It can be purchased here: [Kerui RC531 on Amazon](https://www.amazon.fr/gp/product/B01KWSL5BW).
 
 Useful vocabulary :
 * Frame : This is the whole message sent by pressing one button
@@ -24,7 +29,7 @@ Please note that all the above is also explained in URH user guide and [Youtube 
       * Enter the frequency in the right field and *Start* Spectrum Analyzer.
 
 - You should see a frequency peak ![as shown 
-there](https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial_BF_SpectrumAnalyzer.jpg) 
+there](https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_SpectrumAnalyzer.jpg) 
 
 - Click on the center of the signal detected. When this is done, you can quit the Spectrum Analyzer.
 
@@ -40,15 +45,15 @@ Now you have to interpret what you have just recorded.
 ## C) Interpret signal
 
 In the *Interpretation* tab, the captured signal looks like:
-![One frame after pressing *Disarm* Button](https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial_BF_OnePressUnlock.jpg) 
+![One frame after pressing *Disarm* Button](https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_OnePressUnlock.jpg)      
 
 - The first step is to choose your *modulation* (ASK, FSK or PSK). Generally signals are ASK encoded. Then, you have to find the **Bit Length**. To easily find it, you can change the *Signal View* to *Demodulated*. This will change the display of your signal. According to the following picture, measure your **Bit Length**. Be careful ! You have to be accurate, or your interpretation of the data will be wrong. You have to take the shortest (time meaning) peak.
 
-![Measure of peak](https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial_BF_DataMeasure.jpg)
+![Measure of peak](https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_DataMeasure.jpg)
 
 - You can now go into the *Analysis* tab. Choose how you want to see your data (hex is useful quite often). 
 
-![View as hex](https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial_BF_AnalysisArmDisarm.jpg)
+![View as hex](https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_AnalysisArmDisarm.jpg)
 
 As shown, it can be interesting to *Mark difference in protocol* (checkbox on left) between two set of captured data and find the **function** part (you can select your *Message reference* by right clicking on one bit of the frame). 
 
@@ -95,14 +100,22 @@ Launch the app, connect your app to your PandwaRF, go into the *Brute Force* tab
 	* Length : Number of **Symbols**, so it is 12
 	* Start: The start value of Brute Force you want to begin, so 0.
 	* Stop: The stop value of Brute Force you want to stop, so (4<sup>12</sup>)-1 = 16777215. Because we have 12 symbols, each can have 4 values { 0x88, 0xEE, 0xE8, 0x8E }.
-        * Frame Repetition: Number of Frames you want to send for each BruteForce attempt (you can adapt this parameter if you want to go faster, but sometimes the receiver needs at least 5 frames for example to recognize the signal).
-        * Endianess : The byte-order you want to use, generally *Big-Endian*.
+  * Frame Repetition: Number of Frames you want to send for each BruteForce attempt (you can adapt this parameter if you want to go faster, but sometimes the receiver needs at least 5 frames for example to recognize the signal).
+  * Endianess : The byte-order you want to use, generally *Big-Endian*.
+
+<p align="center">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_Freq_CW_settings.png" height="512" title="Tutorial_BF_Freq_CW_settings">
+</p>
 
 * Function Mask & Value:
 The general logic is: Transmitted data = (data_to_send AND Function_Mask) OR (Function_Value)
 Note that these are bitwise AND/bitwise OR.
 	* Mask : This is like a Mask IP Address. Every symbol noted FF is brute-forced, and every symbol noted 00 is fixed. So in our case : FFFFFFFFFFFFFFFF00000000
 	* Value : This is the "contrary" of mask. Every symbol noted 00 is not fixed, and every symbol that you want to be fixed needs to be set here. For the *Arm* function for example : 0000000000000000E8888E88. Note that these last bytes (E8 88 8E 88) correspond to what you have written in **Step 1 - C)** in the last bullet point.
+
+<p align="center">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_FM_Symbols_settings.png" height="512" title="Tutorial_BF_FM_Symbols_settings">
+</p>
 
 * Symbols Encoding
 	* Symbols : This is how you encode your signal which is {0x88, 0xEE, 0xE8, 0x8E} so :
@@ -112,8 +125,17 @@ The corresponding encoding base is automatically displayed based on the number o
 	* Tail Word (in hex) : If you have a tail word, I put 800000 to ensure time between every codeword.
 * Delay Between attemps: This is the delay between each frame you send. I put 50ms for example. Minimum value is 100ms for a regular PandwaRF, 0ms for a PandwaRF Rogue Pro.
 
+<p align="center">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_FM_Symbols_settings.png" height="512" title="Tutorial_BF_FM_Symbols_settings">
+</p>
 
 ## B) Try it yourself !
+* Press "Start Brute Force Attack" button. The Attack status shall display the Brute Force progress.  
+
+<p align="center">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_Attack_running.png" height="512" title="Tutorial_BF_Attack_running">
+</p>
+
 * This is now really important to test your signal and adjust parameters such as *Delay between attempts* or *Frame Repetition*
 * Remember that we have a [PandwaRF Device Bounty](https://github.com/ComThings/PandwaRF/wiki/PandwaRF-Device-Bounty), so send us your data, and you can earn some PandwaRF/PandwaRF Rogue Pro.
 * Happy RF hacking!
