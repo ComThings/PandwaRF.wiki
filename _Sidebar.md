@@ -23,7 +23,7 @@
 * [[USB Connection | Android-USB-Connection]]
 * [[Pairing/Bonding | Android-Pairing-Bonding]]
 
-**Android Application (GodMode)**
+**Android Application (Dev Mode)**
 * [[BLE Perf measurement | Android-Fragment-Ble-Perf]]
 * [[CC1111 RF registers direct access | Android-Fragment-CC1111-RF-Registers]]
 * [[BLE Errors | Android-Fragment-BLE-Errors]]
