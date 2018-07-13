@@ -19,13 +19,16 @@ allprojects {
 ```
 
 ## 2. In your **application Module** build.gradle, provide the gradle dependency:
+[![Maven Version](https://img.shields.io/maven-metadata/v/http/mymavenrepo.com/repo/l8uzsKQuWwYGByPmlbZ4/com/comthings/pandwarf/nrftoolbox/maven-metadata.xml.svg) nrftoolbox](https://mymavenrepo.com/repo/l8uzsKQuWwYGByPmlbZ4/com/comthings/pandwarf/nrftoolbox/) 
+
+[![Maven Version](https://img.shields.io/maven-metadata/v/http/mymavenrepo.com/repo/l8uzsKQuWwYGByPmlbZ4/com/comthings/pandwarf/gollum/maven-metadata.xml.svg) gollum](https://mymavenrepo.com/repo/l8uzsKQuWwYGByPmlbZ4/com/comthings/pandwarf/gollum/)
 ```
 dependencies {
     ...
     // Gollum Lib components
     implementation 'de.greenrobot:eventbus:2.4.1'
-    implementation 'com.comthings.pandwarf:nrftoolbox:1.0.11'
-    implementation 'com.comthings.pandwarf:gollum:0.9.9'
+    implementation 'com.comthings.pandwarf:nrftoolbox:{x.y.z}'
+    implementation 'com.comthings.pandwarf:gollum:{x.y.z}'
     ...
 }
 ```
