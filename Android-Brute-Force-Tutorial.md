@@ -67,7 +67,7 @@ Note down every important information about your signal:
   * Decomposition of your signal : 
     * 4 Code Words then one pause of 51.91 ms then 28 similar code words each spaced by 9.88ms as shown below.
     * We can see that one code word is composed of 104 bits (13 x 8 bits):
-      - 12 symbols, each symbol being one of {0x88, 0xEE, 0xE8, 0x8E}
+      - 12 symbols, each symbol being one of {0x88, 0xEE, 0xE8, 0x8E}. If symbols are encoded in 3 bits, please check the NB on the bottom of this section.
       - 1 tail symbol, always 0x80
     * Is there a **synchronisation word** (sometimes it is really important) ? Not here.
     * Is there a **tail word** ? I often recommend to add a tail word with 00 to ensure time between each codeword. Then you are assured that 2 following codewords are different and not a single one. Here, we notice that each code word is ended by a pulse (represented as a 0x80). So we will add a tail word like 0x800000.
@@ -85,6 +85,17 @@ So to summarize, we can now see that one code word is composed of 104 bits (13 x
       - 1 tail symbol, always 0x80
 
 Now you should know how exactly the transmission is. Let's go to Step 2.
+
+NB : Sometimes your signal doesn't look that easy to decrypt. If the encoding isn't on 2 or 4 bits (which is generally easy to detect with Hex view), it can be on 3 bits!
+For example, for some devices, logical symbols can be 100 and 101. Like the raw data could be 1011011001001011001001011001011001011
+
+So, to encode it in the app, we need to find the smallest common denominator between 8 (one byte) and 3 which is 24 : That leads to an encoding on 1 byte for every bit : 
+100 --> 0xFF 0x00 0x00 --> logical 0 ;
+101 --> 0xFF 0x00 0xFF --> logical 1.
+Do not forget to multiply the data rate by 8 too ! Then you transmit the corresponding signal.
+So, in our current example, as we have 36+1 bits read, that represents 12 logical bits. A logical 0 is 0x00 (which is 100 in our real signal) and a logical 1 is 0xFF (which is 101 in our real signal).
+
+To sum up, we have 36 bits, which represent a Code Word length of 12 symbols, each coded on 3 bytes. The data rate is also multiplied by 8.
 
 # Step 2 : Brute Force using the PandwaRF Android application
 
