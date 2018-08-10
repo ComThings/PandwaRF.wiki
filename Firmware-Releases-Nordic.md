@@ -10,7 +10,7 @@ Nordic release 0.10.0 is the last release with public binaries available for man
 If you still can't update Nordic BLE FW, please pay attention to bonding warning messages displayed when updating.
 Please fill a defect or send us a log if anything fails.
 
-## 0.10.3 - 07 June 2018 - New PandwaRF shipping version, deployed over OTA
+## 0.10.3 - Commit Id: 46a8b34 - 07 June 2018 - New PandwaRF shipping version, deployed over OTA
 * enable UART when USB is plugged
 * fix CMD_PARSE_EXEC_BUTTON command for replay
 * change names of sleep command and awake information
@@ -24,7 +24,7 @@ Please fill a defect or send us a log if anything fails.
 * modify buttons behavior, no whitelist off neither clear bonding data in connection mode
 * fix UART transmission to CC1111 on short button press to avoid high current consumption
 
-## 0.10.2 - 26 Apr 2018 - New PandwaRF shipping version, deployed over OTA
+## 0.10.2 - Commit Id: 08a2404 - 26 Apr 2018 - New PandwaRF shipping version, deployed over OTA
 * disable UART when USB is unplugged
 * fix battery level bug at 100% on USB unplug by increasing delay to check USB_PRES
 * disable UART on BLE_GAP_EVT_DISCONNECTED event
@@ -35,7 +35,7 @@ Please fill a defect or send us a log if anything fails.
 * fix slow advertising interval to 1 second
 * add leds test at startup
 
-## 0.10.1 - 21 Feb 2018 - New PandwaRF shipping version, deployed over OTA
+## 0.10.1 - Commit Id: c554c4e - 21 Feb 2018 - New PandwaRF shipping version, deployed over OTA
 * Self test: add USB power status
 * BUS config: add command to force Nordic SW sleep mode
 * BUS config: add command to force Nordic SW reset
@@ -49,7 +49,7 @@ Please fill a defect or send us a log if anything fails.
 * keep LTC2941 fuel gauge always on except in sleep mode
 * disconnect input GPIOs that shall not awaken the chip from sleep mode
 
-## 0.10.0 - 17 Jan 2018 - New PandwaRF shipping version, deployed over OTA
+## 0.10.0 - Commit Id: cccd1c5/d4f1034 - 17 Jan 2018 - New PandwaRF shipping version, deployed over OTA
 * set whitelist flags in BUS config status bitmap
 * add led blinking fast when clearing bond or enabling whitelist bypass mode
 * allow 2s press on SW3 to delete bonds and restart advertizing without whitelist
