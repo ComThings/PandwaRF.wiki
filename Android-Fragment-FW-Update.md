@@ -2,7 +2,8 @@ This tab can be used to check the different SW and FW informations. When you con
 
 [[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Android_FW_update.png|alt=PandwaRF PandwaRF Android FW update]]
 
-### Warning
+## Warnings
+### Nordic FW update issue
 **Nordic FW update may fail if device is bonded.**
 Please clear bonding information and retry Nordic FW update (remember to decline bonding request on next connection).
 
