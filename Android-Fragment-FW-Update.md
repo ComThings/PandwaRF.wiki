@@ -9,7 +9,8 @@ Notes:
 ## Warnings
 ### Nordic FW update issue
 **Nordic FW update may fail if device is bonded.**
-Please clear bonding information and retry Nordic FW update (remember to decline bonding request on next connection).
+* Clear bonding information and retry Nordic FW update (remember to decline bonding request on next connection).
+* Execute [Whitelist clear procedure](https://github.com/ComThings/PandwaRF/wiki/Android-Pairing-Bonding#whitelist-clear-procedure) by pressing SW3 for 2s to delete all bonding information
 
 ### CC1111 FW update issue
 If you encounter issues while updating the CC1111 FW (progress stuck, timeout, etc...), maybe the way PandwaRF uses your phone BLE stack has to be tweaked. You can change that from PandwaRF app Settings menu.
