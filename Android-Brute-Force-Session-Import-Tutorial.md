@@ -7,44 +7,51 @@ Here is an example of brute force config that you will now be able to add as a `
 JSON file should be formatted like this : 
 ```javascript
 {
-  "frequency": 433890000,                     // between 300,000,000 and 928,000,000
-  "dataRate": 5000,                           // between and 
-  "modulationName": "ASK/OOK",                // one between "ASK/OOK", "2-FSK", "4-FSK", "GFSK", "MSK" 
+  "brandName": "ACME",                        // Brand 
+  "modelName": "Model_1",                     // Model
+  "encoderName": "Encoder_x",                 // Encoder name (informative)
+  "typeAlarmName": "Home Alarm",              // Category
   
-  "mapEncoderNameToFunctionValue": {          // ... 
-    "Arm":    "000000E800000000",             // ...
-    "Disarm": "0000008E00000000",
-    "Config": "000000EE00000000"
-  },
+  // RF parameters
+  "frequency": 433905000,                     // between 300,000,000 and 928,000,000 (in Hz)
+  "modulationName": "ASK/OOK"                 // one between "ASK/OOK", "2-FSK", "4-FSK", "GFSK", "MSK" 
+  "dataRate": 2850,                           // data rate: shall be between 1000 and 10000 bits/s (in bits/s)  
+  "deviation": 0,                             // only applicable in 2-FSK/GFSK/MSK (in Hz)) 
   
-  "symbols": [                                // symbols as hex code 
-    142,
-    238,
-    232,
-    0
-  ],
-  
-  "codeLength": 8,                            // ...
-
+  // BF parameters
   "startValue": 0,                            // start value of the brute force config
   "stopValue": -1,                            // -1 is auto-computation, you can still fill your own value
-  "littleEndian": false,                      // ...
-  "repeat": 1,                                // ...
-    
-  "mode": "1",                                // ...
-  "delay_btw_attemps_ms": 100,
-  "encoderType": "STANDARD",                  // ...
+  "currentValue": 0,                          // where to start the BF
+  "delay_btw_attemps_ms": 50,                 // delay between each BF attempt (in ms))
+  "codeLength": 12,                           // number of symbols per codeword
+  "littleEndian": false,                      // Little/Big Endian
+  "repeat": 5,                                // Number of codeword repetition before sending next BF attempt
   
-  "functionMask": "FFFFFF00FFFFFFFF",         // ...
+  "functionMask": "FFFFFFFFFFFFFFFFFFFF0000", // data to be ANDed with generated codeword before transmission  
   
-  "syncWord": "08",                           // ...
-  "syncWordSize": 1,                          // ...
-  "tailWord": "00",                           // ...
-  "tailWordSize": 1,                          // ...
+  "mapEncoderNameToFunctionValue": {          // data to be ORed with generated codeword before transmission
+    "Home": "00000000000000000000888E",       // For each function to brute force, a different Function Value
+    "Lock": "000000000000000000008E88",       // is given. These are the fixed part of the transmitted codeword
+    "SOS": "00000000000000000000E888",
+    "Unlock": "0000000000000000000088E8"
+  },
   
-  "brandName": "prodcut brand",               // ...
-  "modelName": "sample name"                  // ...
+  "mode": "2",                        	      // 1: CLASSIC Available on PandwaRF & Rogue
+                                              // 2: SYNC_CODE_TAIL, Only Available on Rogue
+                                              // 3: SYNC_CODE_TAIL_LONG_SYMBOL, Only Available on Rogue
+
+  "symbolLength": 1,                          // Number of bytes used to code 1 symbol
+  "symbols": [                                // symbols as hex code. Here, base is 4 
+    "88",                                     // Bytes to be used when sending symbol 0
+    "EE",                                     // Bytes to be used when sending symbol 2
+    "E8",                                     // Bytes to be used when sending symbol 2
+    "8E"                                      // Bytes to be used when sending symbol 3
+  ],
   
+  "syncWord": "",                             // Bytes to add before the codeword
+  "syncWordSize": 0,
+  "tailWord": "8000",                         // Bytes to add after the codeword
+  "tailWordSize": 2,  
 }
 ```
 > :information_source: Please refer to [BruteForce Tutorial](https://github.com/ComThings/PandwaRF/wiki/Android-Brute-Force-Tutorial) for further infos on how to complete fields.
