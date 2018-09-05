@@ -1,0 +1,140 @@
+# Add your own Brute Force config (PandwaRF Rogue only)
+
+## Using JSON
+
+Here is an example of brute force config that you will now be able to add as a `.json` files in `Document/Gollum/BruteForce/Configs`
+
+JSON file should be formatted like this : 
+```javascript
+{
+  "frequency": 433890000,                     // between 300,000,000 and 928,000,000
+  "dataRate": 5000,                           // between and 
+  "modulationName": "ASK/OOK",                // one between "ASK/OOK", "2-FSK", "4-FSK", "GFSK", "MSK" 
+  
+  "mapEncoderNameToFunctionValue": {          // ... 
+    "Arm":    "000000E800000000",             // ...
+    "Disarm": "0000008E00000000",
+    "Config": "000000EE00000000"
+  },
+  
+  "symbols": [                                // symbols as hex code 
+    142,
+    238,
+    232,
+    0
+  ],
+  
+  "codeLength": 8,                            // ...
+
+  "startValue": 0,                            // start value of the brute force config
+  "stopValue": -1,                            // -1 is auto-computation, you can still fill your own value
+  "littleEndian": false,                      // ...
+  "repeat": 1,                                // ...
+    
+  "mode": "1",                                // ...
+  "delay_btw_attemps_ms": 100,
+  "encoderType": "STANDARD",                  // ...
+  
+  "functionMask": "FFFFFF00FFFFFFFF",         // ...
+  
+  "syncWord": "08",                           // ...
+  "syncWordSize": 1,                          // ...
+  "tailWord": "00",                           // ...
+  "tailWordSize": 1,                          // ...
+  
+  "brandName": "prodcut brand",               // ...
+  "modelName": "sample name"                  // ...
+  
+}
+```
+> :information_source: Please refer to [BruteForce Tutorial](https://github.com/ComThings/PandwaRF/wiki/Android-Brute-Force-Tutorial) for further infos on how to complete fields.
+
+## Using URH - Universal Radio Hacker (.xml)
+
+### Homework
+First, have a look at [Universal Radio Hacker](https://github.com/jopohl/urh).
+Read their tutorials, and watch their videos. Do you homework.
+
+It is really important to respect the following points to have a correct form of .xml.
+
+Note: the way you "View data as" (Bits, Hex or ASCII) in URH doesn't have any influence.
+
+### Setup message names
+First of all, you have to select, in order to name, each message as shown in the picture below. Do this for all of your messages. The name(s) you give will be the name(s) of the button(s) displayed in the application.
+
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_config_URH_AddMessageName.png| alt=Tutorial_BF_config_URH_AddMessageName.png]]
+
+And type the name there : 
+
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_config_URH_TypeMessageName.png| alt=Tutorial_BF_config_URH_TypeMessageName.png]]
+
+### Setup protocol labels
+You have to add "protocol label" to define what do you want : 
+  * If you want Synchronization bits, you  have to call label "Sync Word"
+  * If you want Tail Word bits, you have to call label "Tail Word"
+  * The button bits **have** to be called "Button Value"
+
+For example, your URH file can look like that : 
+
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_config_URH_MessagesComputed.png| alt=Tutorial_BF_config_URH_MessagesComputed.png]]
+  
+### Save the protocol
+On top right of the screen, click on "Save current protocol" and save the xml protocol (protocol.proto.xml).
+
+XML file should look like this : 
+```XML
+<?xml version="1.0" ?>
+<protocol>
+   <decodings>
+      <decoding>'Non Return To Zero (NRZ)', </decoding>
+      <decoding>'Non Return To Zero Inverted (NRZ-I)', 'Invert', </decoding>
+      <decoding>'Manchester I', 'Edge Trigger', </decoding>
+      <decoding>'Manchester II', 'Edge Trigger', 'Invert', </decoding>
+      <decoding>'Differential Manchester', 'Edge Trigger', 'Differential Encoding', </decoding>
+   </decodings>
+   <participants/>
+   <messages>
+      <message bits="1000100010001000100010001000100011101110111011101110111011101110111010001000100010001000100011101" decoding_index="0" message_type_id="198b257b-7acd-432d-86b1-84547ca2d6f0" modulator_index="0" pause="90911" timestamp="1532524953.1343777"/>
+      <message bits="1000100010001000100010001000100011101110111011101110111011101110111010001000100010001000111010001" decoding_index="0" message_type_id="da125e27-3845-41f1-b081-c6674e8da904" modulator_index="0" pause="73225" timestamp="1532524953.1343777"/>
+      <message bits="1000100010001000100010001000100011101110111011101110111011101110111010001000100011101000100010001" decoding_index="0" message_type_id="7b2dde0e-02b4-4255-a052-ffd10c79261a" modulator_index="0" pause="84870" timestamp="1532524953.1343777"/>
+      <message bits="1000100010001000100010001000100011101110111011101110111011101110111010001000100010001110100010001" decoding_index="0" message_type_id="5619455c-5528-479c-a728-45f092924fb0" modulator_index="0" pause="33246" timestamp="1532524953.1343777"/>
+   </messages>
+   <message_types>
+      <message_type assigned_by_logic_analyzer="0" assigned_by_ruleset="0" id="969cbe12-073e-4713-ba92-bbb1155c8d35" name="default">
+         <ruleset mode="0"/>
+      </message_type>
+      <message_type assigned_by_logic_analyzer="0" assigned_by_ruleset="0" id="198b257b-7acd-432d-86b1-84547ca2d6f0" name="Lock">
+         <label apply_decoding="True" auto_created="False" color_index="2" display_bit_order_index="0" display_endianness="big" display_format_index="0" end="16" fuzz_me="2" fuzz_values="" name="Sync Word" show="2" start="0"/>
+         <label apply_decoding="True" auto_created="False" color_index="0" display_bit_order_index="0" display_endianness="big" display_format_index="1" end="100" fuzz_me="2" fuzz_values="" name="source address" show="2" start="16"/>
+         <label apply_decoding="True" auto_created="False" color_index="1" display_bit_order_index="0" display_endianness="big" display_format_index="3" end="96" fuzz_me="2" fuzz_values="" name="Button Value" show="2" start="80"/>
+         <ruleset mode="0"/>
+      </message_type>
+      <message_type assigned_by_logic_analyzer="0" assigned_by_ruleset="0" id="da125e27-3845-41f1-b081-c6674e8da904" name="Unlock">
+         <label apply_decoding="True" auto_created="False" color_index="2" display_bit_order_index="0" display_endianness="big" display_format_index="0" end="16" fuzz_me="2" fuzz_values="" name="Sync Word" show="2" start="0"/>
+         <label apply_decoding="True" auto_created="False" color_index="0" display_bit_order_index="0" display_endianness="big" display_format_index="1" end="100" fuzz_me="2" fuzz_values="" name="source address" show="2" start="16"/>
+         <label apply_decoding="True" auto_created="False" color_index="1" display_bit_order_index="0" display_endianness="big" display_format_index="3" end="96" fuzz_me="2" fuzz_values="" name="Button Value" show="2" start="80"/>
+         <ruleset mode="0"/>
+      </message_type>
+      <message_type assigned_by_logic_analyzer="0" assigned_by_ruleset="0" id="7b2dde0e-02b4-4255-a052-ffd10c79261a" name="Home">
+         <label apply_decoding="True" auto_created="False" color_index="2" display_bit_order_index="0" display_endianness="big" display_format_index="0" end="16" fuzz_me="2" fuzz_values="" name="Sync Word" show="2" start="0"/>
+         <label apply_decoding="True" auto_created="False" color_index="0" display_bit_order_index="0" display_endianness="big" display_format_index="1" end="100" fuzz_me="2" fuzz_values="" name="source address" show="2" start="16"/>
+         <label apply_decoding="True" auto_created="False" color_index="1" display_bit_order_index="0" display_endianness="big" display_format_index="3" end="96" fuzz_me="2" fuzz_values="" name="Button Value" show="2" start="80"/>
+         <ruleset mode="0"/>
+      </message_type>
+      <message_type assigned_by_logic_analyzer="0" assigned_by_ruleset="0" id="5619455c-5528-479c-a728-45f092924fb0" name="SOS">
+         <label apply_decoding="True" auto_created="False" color_index="2" display_bit_order_index="0" display_endianness="big" display_format_index="0" end="16" fuzz_me="2" fuzz_values="" name="Sync Word" show="2" start="0"/>
+         <label apply_decoding="True" auto_created="False" color_index="0" display_bit_order_index="0" display_endianness="big" display_format_index="1" end="100" fuzz_me="2" fuzz_values="" name="source address" show="2" start="16"/>
+         <label apply_decoding="True" auto_created="False" color_index="1" display_bit_order_index="0" display_endianness="big" display_format_index="3" end="96" fuzz_me="2" fuzz_values="" name="Button Value" show="2" start="80"/>
+         <ruleset mode="0"/>
+      </message_type>
+   </message_types>
+</protocol>
+
+```
+
+You can just see the important fields in the picture (of the previous code) below. In red you have the name of your buttons, and in green, you can see (in bits) the different parts of all of your messages (Sync word starts at bit 0 and ends at bit 16 for example).
+
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_config_URH_ImportantFields.png| alt=Tutorial_BF_config_URH_ImportantFields.png]]
+  
+###Copy the xml protocol to your smartphone
+You can now just put the file (protocol.proto.xml) into your smartphone `Document/Gollum/BruteForce/Configs`
