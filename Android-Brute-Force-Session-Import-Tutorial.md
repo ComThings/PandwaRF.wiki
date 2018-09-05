@@ -136,5 +136,5 @@ You can just see the important fields in the picture (of the previous code) belo
 
 [[https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_config_URH_ImportantFields.png| alt=Tutorial_BF_config_URH_ImportantFields.png]]
   
-###Copy the xml protocol to your smartphone
+### Copy the xml protocol to your smartphone
 You can now just put the file (protocol.proto.xml) into your smartphone `Document/Gollum/BruteForce/Configs`
