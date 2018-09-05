@@ -10,6 +10,18 @@ Nordic release 0.10.0 is the last release with public binaries available for man
 If you still can't update Nordic BLE FW, please pay attention to bonding warning messages displayed when updating.
 Please fill a defect or send us a log if anything fails.
 
+## 0.10.4 - bf5e2e3 - 03 Sept 2018 - New PandwaRF shipping version, deployed over OTA
+* do not awake or asleep CC1111 on USB enable or disable command from Nordic
+* dequeue all Rfcat data on disconnect
+* reset packet counter when packet reassembly failed
+* set CC1111 FW version to UnknownVersion during FW update or if update fails
+* free RfCat msg buffer if error in packet segmentation numbering
+* CC1111 FW update: free RfCat msg if CCTL timeout
+* blink green LED when a CC1111 FW update page is received
+* save RX/TX amp status in SPI memory for the link to button
+* fix cmd size endianness on 16 bits
+* FW preparation for Rogue/Marauder and Meddler: FreqFinder/Reactive Jamming/Autonomous BF/DeBruijn
+
 ## 0.10.3 - 46a8b34 - 07 June 2018 - New PandwaRF shipping version, deployed over OTA
 * enable UART when USB is plugged
 * fix CMD_PARSE_EXEC_BUTTON command for replay
