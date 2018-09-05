@@ -2,6 +2,23 @@ Note: It may happen that we ship new PandwaRF with more recent FW versions than 
 In the Android app, if you notice you have a "**Current** CC1111 FW Version" higher than "**Last** CC1111 FW Version", don't panic, there is no issue and no need to downgrade manually your PandwaRF. If needed your PandwaRF will be automatically upgraded during next FW OTA campaign.
 
 # CC1111 FW releases
+## 1.0.25 - 874dfea - 03 Sept 2018 - New PandwaRF shipping version, deployed over OTA   
+* return RfCat error message if unsupported app/cmd
+* use txdata_uart() for awake and sleep informations from CC1111
+* do not awake or asleep CC1111 on USB enable or disable command from Nordic
+* fix watchdog timer for CMD_RESET command
+* fix RX sniff on USB after a specan
+* fix specan on USB after a RX sniff
+* remove useless strncmp() function to reduce the binary size
+* fix watchdog timer for EP0_CMD_RESET command
+* modify the sleep function to be only in PM3 mode
+* remove USB code when no USB Stack is needed
+* No USB mode: wait in transmit() until TX is finished
+* DRM: do not send NIC_DATARATE_DETECTED msg if data rate is invalid
+* use 4 bytes for start and stop values in CMD_RF_BRUTE_FORCE_START command
+* save RX/TX amp status in SPI memory for the link to button
+* FW preparation for Meddler: FreqFinder/Reactive Jamming
+
 ## 1.0.24 - 8141218/94e710c - 07 June 2018 - New PandwaRF shipping version, deployed over OTA   
 * Send acknowledge for PARSE_EXEC_BUTTON command before RF transmit
 * Do not enter sleep mode if UART RX buffer is not empty
