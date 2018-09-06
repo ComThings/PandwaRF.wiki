@@ -2,9 +2,9 @@
 
 ## Using JSON
 
-Here is an example of brute force config that you will now be able to add as a `.json` files in `Document/Gollum/BruteForce/Configs`
+Here is an example of brute force config that you will now be able to add as a `.json` file in `Document/Gollum/BruteForce/Configs`
 
-JSON file should be formatted like this : 
+The JSON file should be formatted like this : 
 ```javascript
 {
   "brandName": "ACME",                        // Brand 
@@ -15,7 +15,7 @@ JSON file should be formatted like this :
   // RF parameters
   "frequency": 433905000,                     // between 300,000,000 and 928,000,000 (in Hz)
   "modulationName": "ASK/OOK"                 // one between "ASK/OOK", "2-FSK", "4-FSK", "GFSK", "MSK" 
-  "dataRate": 2850,                           // data rate: shall be between 1000 and 10000 bits/s (in bits/s)  
+  "dataRate": 2850,                           // data rate: should be between 1000 and 10000 bits/s (in bits/s)  
   "deviation": 0,                             // only applicable in 2-FSK/GFSK/MSK (in Hz)) 
   
   // BF parameters
@@ -25,7 +25,7 @@ JSON file should be formatted like this :
   "delay_btw_attemps_ms": 50,                 // delay between each BF attempt (in ms))
   "codeLength": 12,                           // number of symbols per codeword
   "littleEndian": false,                      // Little/Big Endian
-  "repeat": 5,                                // Number of codeword repetition before sending next BF attempt
+  "repeat": 5,                                // Number of codeword repetition before sending the next BF attempt
   
   "functionMask": "FFFFFFFFFFFFFFFFFFFF0000", // data to be ANDed with generated codeword before transmission  
   
@@ -60,13 +60,13 @@ JSON file should be formatted like this :
 
 ### Homework
 First, have a look at [Universal Radio Hacker](https://github.com/jopohl/urh).
-Read their tutorials, and watch their videos. Do you homework.
+Read their tutorials, and watch their videos. Do your homework.
 
 It is really important to respect the following points to have a correct form of .xml.
 
 Note: the way you "View data as" (Bits, Hex or ASCII) in URH doesn't have any influence.
 
-### Setup message names
+### Set up message names
 First of all, you have to select, in order to name, each message as shown in the picture below. Do this for all of your messages. The name(s) you give will be the name(s) of the button(s) displayed in the application.
 
 [[https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_config_URH_AddMessageName.png| alt=Tutorial_BF_config_URH_AddMessageName.png]]
@@ -75,20 +75,20 @@ And type the name there :
 
 [[https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_config_URH_TypeMessageName.png| alt=Tutorial_BF_config_URH_TypeMessageName.png]]
 
-### Setup protocol labels
-You have to add "protocol label" to define what do you want : 
-  * If you want Synchronization bits, you  have to call label "Sync Word"
-  * If you want Tail Word bits, you have to call label "Tail Word"
+### Set up protocol labels
+You have to add "protocol label" to define what you want: 
+  * If you want Synchronization bits, you  have to call the label "Sync Word"
+  * If you want Tail Word bits, you have to call the label "Tail Word"
   * The button bits **have** to be called "Button Value"
 
-For example, your URH file can look like that : 
+For example, your URH file can look like that: 
 
 [[https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_config_URH_MessagesComputed.png| alt=Tutorial_BF_config_URH_MessagesComputed.png]]
   
 ### Save the protocol
 On top right of the screen, click on "Save current protocol" and save the xml protocol (protocol.proto.xml).
 
-XML file should look like this : 
+The XML file should look like this: 
 ```XML
 <?xml version="1.0" ?>
 <protocol>
