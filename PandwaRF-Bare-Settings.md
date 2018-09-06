@@ -8,3 +8,6 @@ Starting from Nordic v0.10.1, if you do not connect a battery to your PandwaRF (
 
 Note: Do not plug USB power (5V) onto the battery +/- locate on the bottom of the PCB.
 If you power the PandwaRF Bare with your own battery, it must be a 3.7V LiPo battery.
+
+# TL;DR
+If you have a PandwaRF Bare, you need to **set battery capacity to 0 in BUS config** (located in "Bus Service Ext." page).
