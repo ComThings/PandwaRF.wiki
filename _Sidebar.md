@@ -66,6 +66,7 @@
 * [[Tested Devices | Android-Tested-Devices]]
 * [[Known Issues | Support-Known-Issues]]
 * [[How to report an issue| Support-How-to-report-an-issue]]
+* [[PandwaRF test procedure| PandwaRF-Test-Procedure]]
 * [[Recovery mode| Support-Recovery-Mode]]
 * [[PandwaRF Device Bounty| PandwaRF-Device-Bounty]]
 * [[Product return information| Support-Product-Return-Information]]
