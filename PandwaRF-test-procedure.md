@@ -1,7 +1,7 @@
 You just received your PandwaRF and want to check if everything is functioning as expected? This page will guide you through all the steps to check if your PandwaRF is functional or not.
 
 # Pre-requesite
-* [Install the PandwaRF application](https://play.google.com/store/apps/details?id=com.comthings.pandwarf&hl=fr)and launch it
+* [Install the PandwaRF application](https://play.google.com/store/apps/details?id=com.comthings.pandwarf&hl=fr) and launch it
 * In the Settings menu, enable Dev Mode. This will give you access to Self-test status, performance measurement, LED checks, etc.
 [[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Test_Enable_Dev_Mode.png|alt=PandwaRF Test Enable Dev Mode]]
 
@@ -13,6 +13,8 @@ You just received your PandwaRF and want to check if everything is functioning a
 
 If you have multiple PandwaRF, they will all appear in the list
 
+==> If success, continue to next check
+
 # Connecting
 * Click on the device (leave the "Connect & refresh cache" checked and "AutoConnect" unchecked)
 * The app shall display "Connecting...", then immediately after "Ready"
@@ -21,8 +23,10 @@ If you have multiple PandwaRF, they will all appear in the list
 If the Status remains on "Connected", press "Disconnect" and retry connection
 * Once device is Ready, the Bus Service page is displayed. This page will summarize some useful information
 
-[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Test_Bus_Service.png|alt=PandwaRF Test Bus Service]]
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Test_BUS_Service.png|alt=PandwaRF Test Bus Service]]
 You shall see the PandwaRF MAC address and the Nordic and CC1111 FW versions
+
+==> If success, continue to next check
 
 # Self Test
 * Go to Dev Mode section, page Self Test
@@ -38,6 +42,8 @@ Everything shall be PASS. Whitelist mode or Whitelist bypass mode might be Disab
 * Press "Read all". All the RF register shall be displayed, with their current value.
 * If you have a timeout, then something is wrong
 [[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Test_CC1111_Registers.png|alt=PandwaRF Test CC1111 Registers]]
+
+==> If success, continue to next check
 
 # BLE loopback mode
 * Go to the BLE Perf page
@@ -57,11 +63,15 @@ The important point in this check is to verify the BLE link is OK in both direct
 
 **Don't forget to disabled loopback mode when you have finished with BLE throughput measurement**
 
+==> If success, continue to next check
+
 # LEDs
 * Go to Bus Service Extended page
 * Check all the LEDs are working
 
 [[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Test_Bus_Service_extended.png|alt=PandwaRF Test Bus Service extended]]
+
+==> If success, continue to next check
 
 # Spectrum Analyzer
 * Grab one of your own device (remote control, keyfobs, etc...), and find its frequency band (315/433/868/915) MHz
@@ -72,3 +82,10 @@ The important point in this check is to verify the BLE link is OK in both direct
 
 [[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Test_Specan.png|alt=PandwaRF Test Spectrum Analyzer]]
   
+==> If success, continue to next check
+
+# Ok, enough now, maybe we can agree that your PandwaRF is working.
+If you feel there is still another check we can do, or you PandwaRF is still not functional, please email us!
+
+Thanks
+
