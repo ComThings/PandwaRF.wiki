@@ -33,6 +33,8 @@ You shall see the PandwaRF MAC address and the Nordic and CC1111 FW versions
 
 [[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Test_Power_On_Self_Test.png|alt=PandwaRF Test Power On Self Test]]
 
+==> If success, continue to next check
+
 * Is there any test marked as FAILED (in red)?
 Everything shall be PASS. Whitelist mode or Whitelist bypass mode might be Disabled, this is OK 
 
