@@ -2,10 +2,13 @@ You just received your PandwaRF and want to check if everything is functioning a
 
 # Pre-requesite
 * [Install the PandwaRF application](https://play.google.com/store/apps/details?id=com.comthings.pandwarf&hl=fr) and launch it
-* In the Settings menu, enable Dev Mode. This will give you access to Self-test status, performance measurement, LED checks, etc.
+* Go to the Settings menu. You should see something like: 
+
 [[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Test_Enable_Dev_Mode.png|alt=PandwaRF Test Enable Dev Mode]]
 
-# Scanning
+* Enable Dev Mode. This will give you access to Self-test status, performance measurement, LED checks, etc.
+
+# Test 1: Scanning
 * The app will automatically start scanning for PandwaRF devices nearby
 * You shall see you device appearing in the scan list, with the MAC address, the model version (PandwaRF/Rogue Pro), and the RSSI level
 
@@ -15,7 +18,7 @@ If you have multiple PandwaRF, they will all appear in the list
 
 ==> If success, continue to next check
 
-# Connecting
+# Test 2: Connecting
 * Click on the device (leave the "Connect & refresh cache" checked and "AutoConnect" unchecked)
 * The app shall display "Connecting...", then immediately after "Ready"
 [[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Test_Connecting.png|alt=PandwaRF Test Connecting]]
@@ -28,7 +31,7 @@ You shall see the PandwaRF MAC address and the Nordic and CC1111 FW versions
 
 ==> If success, continue to next check
 
-# Self Test
+# Test 3: Self Test
 * Go to Dev Mode section, page Self Test
 
 [[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Test_Power_On_Self_Test.png|alt=PandwaRF Test Power On Self Test]]
@@ -38,7 +41,7 @@ You shall see the PandwaRF MAC address and the Nordic and CC1111 FW versions
 * Is there any test marked as FAILED (in red)?
 Everything shall be PASS. Whitelist mode or Whitelist bypass mode might be Disabled, this is OK 
 
-# CC1111 registers read
+# Test 4: CC1111 registers read
 * Go to the CC1111 RF page
 * This page will allow you to test if you can read bulk data from CC1111, which is the RF chip of PandwaRF.
 * Press "Read all". All the RF register shall be displayed, with their current value.
@@ -47,7 +50,7 @@ Everything shall be PASS. Whitelist mode or Whitelist bypass mode might be Disab
 
 ==> If success, continue to next check
 
-# BLE loopback mode
+# Test 5: BLE loopback mode
 * Go to the BLE Perf page
 * This page will help you measure the BLE throughput of your phone connection to the PandwaRF.
 * The PandwaRF is automatically set in loopback mode for the duration of the test.
@@ -67,7 +70,7 @@ The important point in this check is to verify the BLE link is OK in both direct
 
 ==> If success, continue to next check
 
-# LEDs
+# Test 6: LEDs
 * Go to Bus Service Extended page
 * Check all the LEDs are working
 
@@ -75,7 +78,7 @@ The important point in this check is to verify the BLE link is OK in both direct
 
 ==> If success, continue to next check
 
-# Spectrum Analyzer
+# Test 7: Spectrum Analyzer
 * Grab one of your own device (remote control, keyfobs, etc...), and find its frequency band (315/433/868/915) MHz
 * Enter this frequency into the Start Freq field and press Start
 * Press the button of your remote control to trigger a transmission.
