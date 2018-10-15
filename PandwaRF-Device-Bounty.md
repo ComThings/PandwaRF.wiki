@@ -56,9 +56,9 @@ Each type of device equals a number of points, as follows:
 |    Alarm keyfob                 |    10                  |
 |    Car keyfob                   |    8                   |
 |    Garage door opener keyfob    |    8                   |
-|    Wireless chime               |    5                   |
-|    Wireless plug                |    5                   |
-|    Other                        |    5                   |
+|    Wireless chime               |    3                   |
+|    Wireless plug                |    3                   |
+|    Other                        |    3                   |
 
 Each additional information provided gives you additional points, as follows:
 
@@ -70,13 +70,13 @@ Each additional information provided gives you additional points, as follows:
 |    Modulation                                                     |    Mandatory           |
 |    Data rate                                                      |    Mandatory           |
 |    Codeword length                                                |    Mandatory           |
-|    Synchro & tails bits                                           |    +5                  |
+|    Synchro & tails bits                                           |    Mandatory           |
 |    Repetition                                                     |    Mandatory           |
-|    Position of the fixed and variable part                        |    +5                  |
-|    Symbol encoding                                                |    +5                  |
+|    Position of the fixed and variable part                        |    Mandatory           |
+|    Symbol encoding                                                |    Mandatory           |
 |    URL for I/Q samples files                                      |    Mandatory           |
 |    Description of what actions correspond to the I/Q samples      |    Mandatory           |
-|    PandwaRF setup for device configuration                        |    +5                  |
+|    PandwaRF setup for device configuration                        |    +10                  |
 |    Additional information                                         |    +X (depending on the information)                   |
 
 Each reward is credited on your account, until you decide to spend it.
