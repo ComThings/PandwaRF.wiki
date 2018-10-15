@@ -41,7 +41,8 @@ We need basic information about the device you captured (aka RF data):
 The information you provide must not have already been made publicly available, but you can communicate on it.
 
 ### What should I do ?
-Send us an email at  pandwarf_device_bounty@comthings.com with the filled template.
+* Send us an email at pandwarf_device_bounty@comthings.com with the brand and model names of the device you intend to reverse.
+* Once we agree on the device: send us an email at pandwarf_device_bounty@comthings.com with the filled template.
 
 ### What are the rewards?
 Depending on the number of devices you share and their type, you can receive a discount on our website, a [PandwaRF](https://pandwarf.com/) (value 160€) or even a [PandwaRF Rogue Pro](https://pandwarf.com/pandwarf-rogue/) (value 800€). 
