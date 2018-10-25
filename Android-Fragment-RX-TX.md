@@ -10,11 +10,15 @@ This tab is used to:
 * **Modulation**: 2-FSK, GFSK, MSK, ASK, and OOK modulation formats are supported
 * **Data rate**: do not go higher than 10000 Bits/s if you are doing data capture. Remember: it is always better to know the target device data rate. See [[Data Rate Measurement | Android-Data-Rate-Measurement]] for more information.
 * **Repeat**: 0 (no repetition)
-* **Desired Payload**: Indicate how many bytes you want to capture. The capture duration will be : Desired Payload x Data rate seconds. 
+* **Desired Payload**: Indicate how many bytes you want to capture. This is only valid for RX. The capture duration will be : Desired Payload x Data rate seconds. 
   * If value is too low, captured sequence may not be complete. 
   * If value is too high, PandwaRF app will not stop the capture by itself and you will have to stop it manually.
+
+The Desired Payload is only used to indicate to PandwaRF how many bytes to capture. When PandwaRF transmits data, it sends all data currently present in the Data section.
 * **Captured Payload**: indicates the number of bytes already captured
-* **Frame Length**: you can specifiy the size of the packet that the CC1111 transceiver needs to capture before sending it to Android
+* **Frame Length**: 
+  * In RX mode: you can specifiy the size of the packet that the CC1111 transceiver needs to capture before sending it to Android Application.
+  * In TX mode: This indicates how data present in the Data section will be split into smaller chunks and sent to CC1111 for RF transmission. Be aware that there will be some blank data between 2 split chunks.
 
 # What to do with your captured data
 * **Link to button**: pressing a button will copy a previously captured data into the PandwaRF internal memory associated to a button (1 to 4 slots). You can then use this data by pressing the [[physical button on the PandwaRF board | Hardware-Architecture#button-position]] (not convenient since you have to open the enclosure, or navigate to [[Bus Service Extended page | Android-Fragment-Bus-Service-Extended]] (not very easy too since you have to enable GodMode). _Todo: make this button usage easier._
