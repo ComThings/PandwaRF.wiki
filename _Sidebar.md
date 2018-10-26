@@ -18,6 +18,7 @@
 * [[RF Brute Force | Android-Fragment-RF-Brute-Force]]
 * [[RF Brute Force Tutorial | Android-Brute-Force-Tutorial]]
 * [[RF Brute Force Session Import Tutorial | Android-Brute-Force-Session-Import-Tutorial]]
+* [[RF Brute Force De Bruijn | Android-Fragment-RF-Brute-Force-De-Bruijn]]
 * [[JavaScript | Android-Fragment-JavaScript]]
 * [[FW Update | Android-Fragment-FW-Update]]
 * [[Dev Mode | Android-Dev-Mode]]
