@@ -40,11 +40,14 @@ You can choose you own values of symbol mapping, eg. how a logical bit will be c
 * Synchro word (in hex): Data that needs to be sent **before** each code word.
 * Tail Word (in hex): Data that needs to be sent **after** each code word. 
 
-## Delay Between attemps: This is the delay between each frame you send. Minimum value is 100ms for a regular PandwaRF, 0ms for a PandwaRF Rogue Pro. This delays are approximate.
+## Delay Between attemps
+This is the delay between each frame you send. Minimum value is 100ms for a regular PandwaRF, 0ms for a PandwaRF Rogue Pro. This delays are approximate.
 
-## Start & stop values: specify the range of possible code to try. Can be used if you want to restart a previous brute force to where you stopped previously.
+## Start & stop values
+Specify the range of possible code to try. Can be used if you want to restart a previous brute force to where you stopped previously.
 
-Exemple: To brute force a device based on a PT2262 encoder/decoder, select a code length of 12 bits. The logical data generated will range from 0 (0b000000000000) to 4095 (0b111111111111). Then the PT2262 encoder option will convert each logical 0b0 into a 0x88 and each logical 0b1 into 0xee.
+# Example
+To brute force a device based on a PT2262 encoder/decoder, select a code length of 12 bits. The logical data generated will range from 0 (0b000000000000) to 4095 (0b111111111111). Then the PT2262 encoder option will convert each logical 0b0 into a 0x88 and each logical 0b1 into 0xee.
 So what will really be transmitted over the air will be: 
 
 **MSB**--------------------------------------------------------------**LSB**
