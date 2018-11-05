@@ -10,6 +10,28 @@ Nordic release 0.10.0 is the last release with public binaries available for man
 If you still can't update Nordic BLE FW, please pay attention to bonding warning messages displayed when updating.
 Please fill a defect or send us a log if anything fails.
 
+## 0.11.1 - 0da37a1 - 31 Oct 2018 - New PandwaRF shipping version, deployed over OTA
+* fix array overflow when converting AES cipher hash byte array to hex string
+* do not clear Fuel gauge accumulated charge register when Alert raised by LTC2941
+
+## 0.11.0 - d928631 - 17 Oct 2018
+* fix UART message not sent completely to CC1111      
+* add pass-through for messages NIC_RECV_RLE and NIC_ENCODING_MODE   
+* DeBruijn: remove RF parameters from DeBruin start message
+* DeBruijn: add deviation parameter to DeBruijn start message
+* add deviation parameter to ble_gollum_rfcat_trx_setup()
+* DeBruijn: add delay between each UART TX data frame to CC1111  
+* DeBruijn: enter CC1111 Infinite mode before DeBruijn Brute Force
+* DeBruijn: Turn on/off TX amplifiers before/after the transmission   
+* DeBruijn: Exit UART No-Ack mode on init
+* DeBruijn: Add a delay to not saturate nRF UART when CC1111 is busy sending RF data and give time to CC1111 to output data to RF
+* DeBruijn: save datarate before DeBruijn Brute Force
+* DeBruijn: send num bits transmitted in DB BF status message
+* DeBruijn: add UART No Ack mode where data received shall be discarded to not saturate the UART FIFO
+* DeBruijn: delay DB process once setup Ack has been received
+* DeBruijn: Send the status over BLE to Smartphone to inform it about progress
+* DeBruijn: fix array out of bound in initialization
+
 ## 0.10.4 - bf5e2e3 - 03 Sept 2018 - New PandwaRF shipping version, deployed over OTA
 * do not awake or asleep CC1111 on USB enable or disable command from Nordic
 * dequeue all Rfcat data on disconnect
