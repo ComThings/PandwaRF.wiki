@@ -2,6 +2,24 @@ Note: It may happen that we ship new PandwaRF with more recent FW versions than 
 In the Android app, if you notice you have a "**Current** CC1111 FW Version" higher than "**Last** CC1111 FW Version", don't panic, there is no issue and no need to downgrade manually your PandwaRF. If needed your PandwaRF will be automatically upgraded during next FW OTA campaign.
 
 # CC1111 FW releases
+## 1.1.1 - 957d15d - 31 Oct 2018 - New PandwaRF shipping version, deployed over OTA   
+* factorize stop jamming and stop BF message handling to save flash
+* add FEATURE_TX_INFINITE_MODE for Rogue
+* fix TX data overwritten by new data in regular PandwaRF (without TX FIFO)
+
+## 1.1.0 - 5c93b06 - 15 Oct 2018
+* RX RLE encoding: add config msg and mode to send RX frame with RLE encoding   
+* RX: add RLE encoding of RX frame from RF to UART
+* add on-the-fly RLE encoding function
+* BF: fix wrong masking of function Value Word caused by expr without effect     
+* add deviation parameter to setRfParams() and CMD_RF_SEND_CONFIG message
+* add setDeviation function
+* do not enter RF Idle mode in MAC_STATE_IDLE
+* Infinite mode: set RF amplifiers
+* Infinite mode: Inform about TX FIFO status
+* Infinite mode: add NIC_XMIT_INFINITE_MODE msg
+* Infinite mode: add TX FIFO functions
+
 ## 1.0.25 - 874dfea - 03 Sept 2018 - New PandwaRF shipping version, deployed over OTA   
 * return RfCat error message if unsupported app/cmd
 * use txdata_uart() for awake and sleep informations from CC1111
