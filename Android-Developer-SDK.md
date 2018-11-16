@@ -4,8 +4,9 @@ You can include this library module to your Android project and develop your own
 
 [Complete PandwaRF API documentation can be found here.](https://comthings.github.io/PandwaRF/)
 
-# Installation
-## 1. In your **project** build.gradle, add the Repo Read URL for PandwaRF Gollum Android Lib:
+# Getting started
+## Gradle setup
+In your **project** build.gradle, add the Repo Read URL for PandwaRF Gollum Android Lib:
 ```
 allprojects {
     repositories {
@@ -18,7 +19,7 @@ allprojects {
 }
 ```
 
-## 2. In your **application Module** build.gradle, provide the gradle dependency:
+In your **application Module** build.gradle, provide the gradle dependency:
 [![Maven Version](https://img.shields.io/maven-metadata/v/http/mymavenrepo.com/repo/l8uzsKQuWwYGByPmlbZ4/com/comthings/pandwarf/nrftoolbox/maven-metadata.xml.svg) nrftoolbox](https://mymavenrepo.com/repo/l8uzsKQuWwYGByPmlbZ4/com/comthings/pandwarf/nrftoolbox/) 
 
 [![Maven Version](https://img.shields.io/maven-metadata/v/http/mymavenrepo.com/repo/l8uzsKQuWwYGByPmlbZ4/com/comthings/pandwarf/gollum/maven-metadata.xml.svg) gollum](https://mymavenrepo.com/repo/l8uzsKQuWwYGByPmlbZ4/com/comthings/pandwarf/gollum/)
@@ -33,7 +34,8 @@ dependencies {
 }
 ```
 
-## 3. Connection
+# Using the library
+## Connection
 All PandwaRF methods are accessible using a singleton instance of GollumDongle class.
 
 ### BLE connection
@@ -141,7 +143,7 @@ protected void onDestroy() {
 ...
 ```
 
-## 4. Communication with PandwaRF
+## Communication with PandwaRF
 ### Send data
 
 ```
@@ -265,11 +267,11 @@ GollumDongle.getInstance(activity).rfBruteForceAttackStop(0, new GollumCallbackG
 
 
 
-## 4. Check the API documentation
+## Check the API documentation
 
 [PandwaRF API documentation can be found here.](https://comthings.github.io/PandwaRF/)
 
-## 5. Check our Sample Android Applications
+## Check our Sample Android Applications
 
 [Sample Android Application](https://github.com/ComThings/PandwaRF/tree/master/SW/Android/SampleApps)
 
