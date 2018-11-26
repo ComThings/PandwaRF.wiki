@@ -618,7 +618,9 @@ Configures PandwaRF for data reception
 | freq      | uint32_t  | frequence |
 | modulation        | uint8_t  | modulation. Cf [ gollumRfSetModulation ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrfsetmodulation)     |
 | drate        | uint32_t  | Data rate  |
-| flen        | uint8_t  | frame length  |
+| flen        | uint8_t  | frame length. Size (in bytes) of the packet that the CC1111 transceiver needs to capture before sending it to Android  |
+| channelBw | uint32_t  | Receiver Channel Filter Bandwidth (Hz). If 0: calculates the optimal ChanBW setting for the current freq/baud |
+| deviation | uint32_t  | Channel deviation, in Hz. Only used for 2-FSK/GFSK/MSK. |
 
 | Return value | Type | Role |
 |--------------|------|------|
