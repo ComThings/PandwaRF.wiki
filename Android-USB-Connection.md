@@ -20,7 +20,7 @@ List of features not available in USB mode:
 
 To connect to PandwaRF using USB, your phone needs to have the [USB Host feature](https://en.wikipedia.org/wiki/USB_On-The-Go).
 
-Do not try to assemble 2 normal USB cables as in #77. The result is highly uncertain.
+Do not try to assemble 2 normal USB cables as in https://github.com/ComThings/PandwaRF/issues/77. The result is highly uncertain.
 
 [[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_USB_OTG_Male_Male_cable.jpg| alt=PandwaRF_USB_OTG_Male_Male_cable.jpg]]
 
