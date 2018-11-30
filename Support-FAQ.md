@@ -20,7 +20,9 @@ This kind of disconnect can occur when:
 * when the BLE RSSI level is too low (your phone is too far from PandwaRF). Get closer. 
 
 # How do I power off PandwaRF ?       
-Right now, you don't. PandwaRF enters sleep mode when not connected.              
+Normally, you don't need as PandwaRF enters sleep mode when not connected.
+But if you really want you can force a full power off from the BUS Service page. PandwaRF will awaken if a button is pushed or if USB is plugged in.
+More details in [PandwaRF shutdown](https://github.com/ComThings/PandwaRF/wiki/Hardware-Power-Management#pandwarf-shutdown) page.
 
 # How do I power on PandwaRF ?   
 Cf [[Hardware Power Management | Hardware-Power-Management]]        
