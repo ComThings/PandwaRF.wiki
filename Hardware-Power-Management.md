@@ -17,9 +17,13 @@ When not plugged onto USB and not connected in BLE, PandwaRF enters low power mo
 In this mode the Blue LED blinks every 10s.
 
 # PandwaRF shutdown
-In case you need to shut down PandwaRF completely, the only method now is to open the enclosure and press any of the 4 buttons (not the reset button) for 2s.
+In case you need to shut down PandwaRF completely, you can:
+* force a full power off from the BUS Service page. 
+* open the enclosure and press any of the 4 buttons (not the reset button) for 2s.
 
-[![PandwaRF Big   Legend_buttons.jpg](https://s6.postimg.org/cexko8ecx/Pandwa_RF_Big_Legend_buttons.jpg)](https://postimg.org/image/5bpp8m8x9/)
+PandwaRF will awaken if a button is pushed or if USB is plugged in.
+
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/Pandwa_RF_Big_Legend.jpg | alt=Pandwa_RF_Big_Legend.jpg]]
 
 PandwaRF will shut down completely and will stop advertising.
 
