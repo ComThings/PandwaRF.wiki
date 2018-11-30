@@ -32,5 +32,7 @@ When you start the PandwaRF app, if you see the message: "This device does not h
 It can be due to a low battery voltage, not providing enough juice for a correct BLE/CC1111 functionning. Check that PandwaRF battery is charged.
 
 # I can't connect my PandwaRF to my phone using USB
-This is normal for now. Please don't do this right now. We broke the USB functionnality some time ago while implementing the BLE connection and we need to restore it. It will be suject to a new app release.
+Please check that your phone has the [USB Host feature](https://en.wikipedia.org/wiki/USB_On-The-Go).
+For more details have a look at [Android USB Connection](https://github.com/ComThings/PandwaRF/wiki/Android-USB-Connection) page.
+
 
