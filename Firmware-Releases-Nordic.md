@@ -8,10 +8,11 @@ In the Android app, if you notice you have a "**Current** Nordic FW Version" hig
 Nordic release 0.10.0 is the last release with public binaries available for manual download. Starting from 0.10.1, all Nordic FW update will be made only using the Android Application. Note that FW update using Android App was already the regular way of updating your PandwaRF, but because of Nordic FW update issue, we added the [manual Nordic BLE FW update method](https://github.com/ComThings/PandwaRF/wiki/Support-Recovery-Mode). This issue is now fixed. 
 
 If you still can't update Nordic BLE FW, please pay attention to bonding warning messages displayed when updating.
+Please also have a look at [Nordic FW update issue](https://github.com/ComThings/PandwaRF/wiki/Android-Fragment-FW-Update#nordic-fw-update-issue), it may solve a FW update issue.
 Please fill a defect or send us a log if anything fails.
 
 ## 0.11.1 - 0da37a1 - 31 Oct 2018 - New PandwaRF shipping version, deployed over OTA
-* fix array overflow when converting AES cipher hash byte array to hex string
+* fix array overflow when converting byte array to hex string
 * do not clear Fuel gauge accumulated charge register when Alert raised by LTC2941
 
 ## 0.11.0 - d928631 - 17 Oct 2018
