@@ -1,5 +1,4 @@
-[![PandwaRF_Android_BLE_Perf.png](https://s6.postimg.org/ux1x8gw4x/Pandwa_RF_Android_BLE_Perf.png)](https://postimg.org/image/m212xy7cd/)
-
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Android_BLE_Perf.png|alt=PandwaRF_Android_BLE_Perf]]
 
 Knowing your **BLE max throughput** is a very useful information to correctly configure your RF reception or transmission from/to PandwaRF.
 
