@@ -6,4 +6,4 @@
 [[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Big_Legend.jpg|alt=PandwaRF_Big_Legend]]
 
 # Button position
-[[https://github.com/ComThings/PandwaRF/blob/master/resources/Pandwa_RF_Big_Legend_buttons.jpg|alt=PandwaRF_Big_Legend_buttons]]
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Big_Legend_buttons.jpg|alt=PandwaRF_Big_Legend_buttons]]
