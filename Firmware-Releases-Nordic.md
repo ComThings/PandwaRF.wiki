@@ -11,6 +11,14 @@ If you still can't update Nordic BLE FW, please pay attention to bonding warning
 Please also have a look at [Nordic FW update issue](https://github.com/ComThings/PandwaRF/wiki/Android-Fragment-FW-Update#nordic-fw-update-issue), it may solve a FW update issue.
 Please fill a defect or send us a log if anything fails.
 
+## 0.11.2 - 3e9a86c - 19 Dec 2018 - New PandwaRF shipping version, deployed over OTA
+* fix High Power consumption when power off with SW3 due to CC1111 already asleep
+* fix High Power consumption: shutdown CC1111, then Nordic once CMD_PM_CC1111_WILL_SLEEP has arrived
+* fix hardfault on USB unplug: increase size of queues holding timer operations
+* Add support for timed Auto Power Off
+* fix double declarations issues of variable m_battery_timer_id
+* DeBruijn: fix infinite mode not exited after De Bruijn, preventing other RF data to be transmitted
+
 ## 0.11.1 - 0da37a1 - 31 Oct 2018 - New PandwaRF shipping version, deployed over OTA
 * fix array overflow when converting byte array to hex string
 * do not clear Fuel gauge accumulated charge register when Alert raised by LTC2941
