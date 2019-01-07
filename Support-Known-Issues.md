@@ -37,8 +37,7 @@ If you still experience low data rate, then it is probably because your phone po
 There is very poor BLE throughput with the Kirin 655 chipset (Huawei Honor 6X).
 Probably many phones using the Kirin family chipset have same BLE performance issue, so we encourage you to use another brand.
 
-# [Nordic FW update issue](https://github.com/ComThings/PandwaRF/wiki/Android-Fragment-FW-Update#nordic-fw-update-issue
-)
+# [Nordic FW update issue](https://github.com/ComThings/PandwaRF/wiki/Android-Fragment-FW-Update#nordic-fw-update-issue)
 
 # [CC1111 FW update issue](https://github.com/ComThings/PandwaRF/wiki/Android-Fragment-FW-Update#cc1111-fw-update-issue)
 
