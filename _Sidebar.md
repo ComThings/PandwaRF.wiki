@@ -2,6 +2,7 @@
 * [[PandwaRF Home | Home]]
 * [[General Overview | Project-Information-General-Overview]]
 * [[Technical Overview | Project-Information-Technical-Overview]]
+* [[Possible Applications | Project-Information-Possible-Applications]]
 * [[Development Status | Project-Information-Development-Status]]
 * [[Requirements | Project-Information-Requirements]]
 
