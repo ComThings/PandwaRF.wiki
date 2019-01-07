@@ -20,6 +20,11 @@ List of features not available in USB mode:
 
 To connect to PandwaRF using USB, your phone needs to have the [USB Host feature](https://en.wikipedia.org/wiki/USB_On-The-Go).
 
+# Micro USB OTG Male-Male cable
+If you decide to connect PandwaRF to Android using a USB cable, you need a **Micro USB OTG Male-Male cable** (provided). Both ends of the cable are not equal:
+* The red end should be connected to the Smartphone
+* The black end is connected to PandwaRF
+
 Do not try to assemble 2 normal USB cables as in [#77](https://github.com/ComThings/PandwaRF/issues/77). The result is highly uncertain.
 
 [[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_USB_OTG_Male_Male_cable.jpg| alt=PandwaRF_USB_OTG_Male_Male_cable.jpg]]
@@ -28,6 +33,8 @@ Note also that the PandwaRF Android app can connect either to :
 * PandwaRF. This is the prefered device as it gives access to all features: RX/TX/BF/SpecAn/DRM
 * [Yard Stick One](http://greatscottgadgets.com/yardstickone/). Limited features: RX/TX
 * RfCat dongle ([Black version](http://int3.cc/products/rfcat) or [Texas Instruments development kit version](http://www.ti.com/tool/cc1111emk868-915)). Limited features: RX/TX
+
+# USB status
 
 Last USB status is with:
 * Android App v1.4.21 
