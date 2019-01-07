@@ -10,6 +10,7 @@
 * [[Quick Start | Android-Quick-Start]]
 * [[Navigation | Android-Navigation-Drawer]]
 * [[Navigation on Tablet | Android-Navigation-Drawer-Tablet]]
+* [[Android Permissions | Android-Permissions]]
 * [[Scan | Android-Fragment-Scan]]
 * [[Bus Service | Android-Fragment-Bus-Service]]
 * [[Rx/Tx | Android-Fragment-RX-TX]]
