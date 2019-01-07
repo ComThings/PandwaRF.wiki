@@ -2,6 +2,8 @@ In its antenna pack version, PandwaRF is shipped with 3 miniature SMA antennas (
 
 [[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_antennas_only.jpg|alt=PandwaRF Antenna Pack]]
 
+Using the proper antenna is critical to have good RF performance.
+
 Antennas are labelled with the first digit of their frequency band: 
 * **3** for 315 MHz, 
 * **4** for 433 MHz, 
