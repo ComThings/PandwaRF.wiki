@@ -1,8 +1,17 @@
-LEDs indication states
-======================
+# LEDs indication states
 
-PandwaRF Big Rev.D (1.04)
--------------------------
+Below are LED states for PandwaRF Big Rev.D (1.04) and later revisions.
+
+## Simplified LEDs indication states
+
+| Eye   | Color      | Used for        | 
+|-----------------|--------|------------|
+| Right |  <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/LED/led_orange_on.png" alt="led_orange_on.png" width="20"> Orange |        USB Charging status  |
+| Right |  <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/LED/led_blue_on.png" alt="led_blue_on.png" width="20"> Blue       | BLE state       | 
+| Left  | <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/LED/led_green_on.png" alt="led_green_on.png" width="20"> Green    |  RX/TX      |
+| Left  |  <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/LED/led_red_on.png" alt="led_red_on.png" width="20"> Red          | Error           |
+
+## Detailled LEDs indication states
 
 |       |        |                                                                                                  | ISP130301 | ISP130301       | CC1111 | CC1111     |
 |-------|--------|--------------------------------------------------------------------------------------------------|-----------|-----------------|--------|------------|
