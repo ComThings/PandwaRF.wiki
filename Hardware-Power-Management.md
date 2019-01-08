@@ -14,7 +14,7 @@ When charged, the orange LED remains on.
 
 # PandwaRF low power mode
 When not plugged onto USB and not connected in BLE, PandwaRF enters low power mode and only advertises to allow BLE connection. 
-In this mode the Blue LED blinks every 10s.
+In this mode the Blue LED blinks every 5s : <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/LED/led_blue_0.2Hz.gif" alt="led_blue_0.2Hz.gif" width="20">
 
 # PandwaRF shutdown
 In case you need to shut down PandwaRF completely, you can:
