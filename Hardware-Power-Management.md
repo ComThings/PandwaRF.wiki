@@ -23,7 +23,7 @@ In case you need to shut down PandwaRF completely, you can:
 
 PandwaRF will awaken if a button is pushed or if USB is plugged in.
 
-[[https://github.com/ComThings/PandwaRF/blob/master/resources/Pandwa_RF_Big_Legend.jpg | alt=Pandwa_RF_Big_Legend.jpg]]
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Big_Legend.jpg | alt=Pandwa_RF_Big_Legend.jpg]]
 
 PandwaRF will shut down completely and will stop advertising.
 
