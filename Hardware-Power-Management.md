@@ -34,6 +34,6 @@ Pressing any of the 5 buttons will wake up the PandwaRF.
 # Battery charging
 PandwaRF has an integrated Battery Gas Gauge, allowing to precisely measure the remaining battery capacity.
 For the measurement to be precise, PandwaRF needs to be fully charged at least once. It will then initialize its coulomb counter to 100%. Once unplugged from power source, it will start monitoring its own consumption.
-* When charging, PandwaRF Orange LED blinks once per second.
-* When charged, PandwaRF Orange LED remains ON.
+* When charging, PandwaRF Orange LED blinks once per second: <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/LED/led_orange_blink_1Hz.gif" alt="led_orange_blink_1Hz.gif" width="20"> 
+* When charged, PandwaRF Orange LED remains ON: <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/LED/led_orange_on.png" alt="led_orange_on.png" width="20"> 
 
