@@ -2,7 +2,7 @@
 
 Below are LED states for PandwaRF Big Rev.D (1.04) and later revisions.
 
-## Simplified LEDs indication states
+## Simplified LEDs indication states (TL;DR)
 
 | Eye   | Color      | Used for        | 
 |-----------------|--------|------------|
