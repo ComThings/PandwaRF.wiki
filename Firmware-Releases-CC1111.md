@@ -2,6 +2,22 @@ Note: It may happen that we ship new PandwaRF with more recent FW versions than 
 In the Android app, if you notice you have a "**Current** CC1111 FW Version" higher than "**Last** CC1111 FW Version", don't panic, there is no issue and no need to downgrade manually your PandwaRF. If needed your PandwaRF will be automatically upgraded during next FW OTA campaign.
 
 # CC1111 FW releases
+## 1.1.4 - TBD - TBD - 
+* remove redondant RF registers init to save flash
+* RX sensitivity: All DVGA gain settings can be used
+* RX sensitivity: disable Absolute carrier sense threshold to avoid capturing saturated data (0xFF)
+* fix Close-in Reception by changing Receiver Dynamic Range on CS interrupt
+* remove unused code
+* disable UART interrupt to protect the clearing of UART buffer from being filled in UART RX interrupt
+* fix some warnings with SDCC 3.7.0
+* fix build for SDCC 3.7.0 migration
+* fix invert parameter value of function setModulation
+* prevent possible missing interrupt by using Write-0 design of interrupt flag bits
+* Brute Force: send BF state in RfCat BF status message
+* UART: wait until previous DMA has finished before sending UART data
+* Brute Force: Always send a BF status update for each attempt
+* Brute Force: Make sure attempt_per_status_update is different from zero before BF
+
 ## 1.1.3 - 54e2a46b0 - 19 Dec 2018 - New PandwaRF shipping version, deployed over OTA   
 * Brute Force Stop: Remove all data pending to be transmitted
 * fix wrong registers used for FEC and Data Whitening
