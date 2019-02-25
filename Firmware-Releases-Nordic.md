@@ -11,14 +11,13 @@ If you still can't update Nordic BLE FW, please pay attention to bonding warning
 Please also have a look at [Nordic FW update issue](https://github.com/ComThings/PandwaRF/wiki/Android-Fragment-FW-Update#nordic-fw-update-issue), it may solve a FW update issue.
 Please fill a defect or send us a log if anything fails.
 
-## 0.11.3 - TBD- TBD - 
+## 0.11.3 - 484b10f - New PandwaRF shipping version, deployed over OTA
 * Add support for BLE buffer enqueuing when no TX application buffer is available  
 * Only recover by reset when not booting to avoid booting dead loop
 * SPI Memory: Sector copy improvement
 * BLE TX: Do not send data over BLE while disconnected
 * RX: Do not crash when BLE enqueue buffer is full
 * RX: fix wrong size check of BLE enqueue application buffer
-* ...
 
 ## 0.11.2 - 3e9a86c - 19 Dec 2018 - New PandwaRF shipping version, deployed over OTA
 * fix High Power consumption when power off with SW3 due to CC1111 already asleep
