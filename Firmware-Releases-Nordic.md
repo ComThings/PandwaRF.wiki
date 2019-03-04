@@ -16,7 +16,7 @@ Please fill a defect or send us a log if anything fails.
 * DeBruijn: fix sequence not transmitted due to infinite mode entered immediatly after last NIC_XMIT message
 * DeBruijn: fix datarate not set when computing delay between UART data frames
 
-## 0.11.3 - 484b10f - 23 Feb 2019 - New shipping version, deployed over OTA
+## 0.11.3 - 484b10f - 25 Feb 2019 - New shipping version, deployed over OTA
 * Add support for BLE buffer enqueuing when no TX application buffer is available  
 * Only recover by reset when not booting to avoid booting dead loop
 * SPI Memory: Sector copy improvement
