@@ -11,7 +11,12 @@ If you still can't update Nordic BLE FW, please pay attention to bonding warning
 Please also have a look at [Nordic FW update issue](https://github.com/ComThings/PandwaRF/wiki/Android-Fragment-FW-Update#nordic-fw-update-issue), it may solve a FW update issue.
 Please fill a defect or send us a log if anything fails.
 
-## 0.11.3 - 484b10f - New shipping version, deployed over OTA
+## 0.11.4 - 0a6cad8 - 04 Mar 2019 - New shipping version, deployed over OTA
+* fix APP_RF RfCat messages wrongly intercepted by ble_gollum_rf_process()
+* DeBruijn: fix sequence not transmitted due to infinite mode entered immediatly after last NIC_XMIT message
+* DeBruijn: fix datarate not set when computing delay between UART data frames
+
+## 0.11.3 - 484b10f - 23 Feb 2019 - New shipping version, deployed over OTA
 * Add support for BLE buffer enqueuing when no TX application buffer is available  
 * Only recover by reset when not booting to avoid booting dead loop
 * SPI Memory: Sector copy improvement
