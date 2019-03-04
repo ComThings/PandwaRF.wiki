@@ -2,7 +2,15 @@ Note: It may happen that we ship new PandwaRF with more recent FW versions than 
 In the Android app, if you notice you have a "**Current** CC1111 FW Version" higher than "**Last** CC1111 FW Version", don't panic, there is no issue and no need to downgrade manually your PandwaRF. If needed your PandwaRF will be automatically upgraded during next FW OTA campaign.
 
 # CC1111 FW releases
-## 1.1.4 - 863218edf - New shipping version, deployed over OTA 
+## 1.1.5 - b7336e2b0 - 04 Mar 2019 - New shipping version, deployed over OTA 
+* set RF switches to bypass mode instead of shutdown at startup
+* fix RF amplifiers not shutdown after jamming stopped
+* Jamming: make Red LED blink more often (Duty 1/2 instead of 1/10)
+* fix RF amplifiers not shutdown when set to auto mode in Idle
+* shutdown TX RF amplifiers after Brute Force
+* exit TX infinite mode before starting a Brute Force
+
+## 1.1.4 - 863218edf - 23 Feb 2019 - New shipping version, deployed over OTA 
 * remove redondant RF registers init to save flash
 * RX sensitivity: All DVGA gain settings can be used
 * RX sensitivity: disable Absolute carrier sense threshold to avoid capturing saturated data (0xFF)
