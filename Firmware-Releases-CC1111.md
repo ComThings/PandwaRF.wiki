@@ -10,7 +10,7 @@ In the Android app, if you notice you have a "**Current** CC1111 FW Version" hig
 * shutdown TX RF amplifiers after Brute Force
 * exit TX infinite mode before starting a Brute Force
 
-## 1.1.4 - 863218edf - 23 Feb 2019 - New shipping version, deployed over OTA 
+## 1.1.4 - 863218edf - 25 Feb 2019 - New shipping version, deployed over OTA 
 * remove redondant RF registers init to save flash
 * RX sensitivity: All DVGA gain settings can be used
 * RX sensitivity: disable Absolute carrier sense threshold to avoid capturing saturated data (0xFF)
