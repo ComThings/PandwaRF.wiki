@@ -21,13 +21,6 @@ The Desired Payload is only used to indicate to PandwaRF how many bytes to captu
   * In RX mode: you can specifiy the size of the packet that the CC1111 transceiver needs to capture before sending it to Android Application.
   * In TX mode: This indicates how data present in the Data section will be split into smaller chunks and sent to CC1111 for RF transmission. Be aware that there will be some blank data between 2 split chunks.
 
-# What to do with your captured data
-* **Link to button**: pressing a button will copy a previously captured data into the PandwaRF internal memory associated to a button (1 to 4 slots). You can then use this data by pressing the [[physical button on the PandwaRF board | Hardware-Architecture#button-position]] (not convenient since you have to open the enclosure, or navigate to [[Bus Service Extended page | Android-Fragment-Bus-Service-Extended]] (not very easy too since you have to enable GodMode). _Todo: make this button usage easier._
-* **Post to API**: you can send the captured data to your own server for processing. Cf. [[RX Data Post Rest API | Android-RX-Data-Post-Rest-API]]
-* **Save**: save captured RX data to Android data storage
-* **Load**: load RX data from Android data storage
-* **Delete all**: erases previously saved RX data from internal storage. Be careful if you want to keep some data...
-
 # Capture and transmit data
 * **Sniff**: send capture data order to the PandwaRF dongle, using setup parameters
 * **Xmit**: transmit whatever data is shown below this button, using setup parameters
@@ -81,6 +74,13 @@ Note:
 You need to be out of range of the keyfob receiver (aka car), as you don't want the code to be sent by the keyfob to be captured and used/invalidated by the car. Otherwise it will no more be valid when replayed by the PandwaRF.
 
 
+
+# What to do with your captured data
+* **Link to button**: pressing a button will copy a previously captured data into the PandwaRF internal memory associated to a button (1 to 4 slots). You can then use this data by pressing the [[physical button on the PandwaRF board | Hardware-Architecture#button-position]] (not convenient since you have to open the enclosure, or navigate to [[Bus Service Extended page | Android-Fragment-Bus-Service-Extended]] (not very easy too since you have to enable GodMode). _Todo: make this button usage easier._
+* **Post to API**: you can send the captured data to your own server for processing. Cf. [[RX Data Post Rest API | Android-RX-Data-Post-Rest-API]]
+* **Save**: save captured RX data to Android data storage
+* **Load**: load RX data from Android data storage
+* **Delete all**: erases previously saved RX data from internal storage. Be careful if you want to keep some data...
 
 
 
