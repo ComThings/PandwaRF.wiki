@@ -52,7 +52,7 @@ Quoting the CC1111 specification: "For best performance, the channel filter band
 
 If you think it is around 433.x, but don't know really, I suggest try 433.92 with a RX filter bandwidth set to 150KHz.
 
-Note: You can measure the exact frequency by using the PandwaRF Spectrum analyzer. But it is as precise as a RTL-SDR, but it should do the trick.
+Note: You can measure the exact frequency by using the PandwaRF Spectrum analyzer. You can measure the exact frequency by using the PandwaRF Spectrum analyzer. It is less precise than a SDR, but it should do the trick.
 
 ## Modulation
 You also need to know what is the modulation. Keyfobs are mostly OOK, but we have also seen PSK or 2-FSK.
