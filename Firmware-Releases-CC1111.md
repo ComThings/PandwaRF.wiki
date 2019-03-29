@@ -2,6 +2,17 @@ Note: It may happen that we ship new PandwaRF with more recent FW versions than 
 In the Android app, if you notice you have a "**Current** CC1111 FW Version" higher than "**Last** CC1111 FW Version", don't panic, there is no issue and no need to downgrade manually your PandwaRF. If needed your PandwaRF will be automatically upgraded during next FW OTA campaign.
 
 # CC1111 FW releases
+## 1.1.6 - df64194fc - 29 Mar 2019 - New shipping version, deployed over OTA 
+* UART: remove all possible baud rates except 230400bps
+* Return USB serial number in CMD_STATUS message
+* Start the UART TX DMA session by applying a manual DMA trigger instead of sending very first byte
+* Do not enable EA Enable All interrupts dynamically
+* Do not enable/disable DMA Interrupt dynamically
+* prevent possible missing DMA interrupts by using Write-0 design of interrupt flag bits
+* Add missing prototype for setRfAmplifiers()
+* Fix FW_VERSION string too short
+* Remove obsolete code for COMTHINGS_GOLLUM_DONGLE_V1, COMTHINGS_GOLLUM_DONGLE_V2, REV_B
+
 ## 1.1.5 - b7336e2b0 - 04 Mar 2019 - New shipping version, deployed over OTA 
 * set RF switches to bypass mode instead of shutdown at startup
 * fix RF amplifiers not shutdown after jamming stopped
