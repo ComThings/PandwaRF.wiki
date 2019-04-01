@@ -41,6 +41,9 @@ Probably many phones using the Kirin family chipset have same BLE performance is
 
 # [CC1111 FW update issue](https://github.com/ComThings/PandwaRF/wiki/Android-Fragment-FW-Update#cc1111-fw-update-issue)
 
-
-
+# GATT_ERROR(133)
+GATT error 133 is quite generic and can happen when bonding information is not valid.
+In this case, try :
+* clearing the bonding information in the app (BLE Param page)
+* clear the bonding on the PandwaRF (https://github.com/ComThings/PandwaRF/wiki/Android-Pairing-Bonding#whitelist-clear-procedure)
 
