@@ -11,6 +11,23 @@ If you still can't update Nordic BLE FW, please pay attention to bonding warning
 Please also have a look at [Nordic FW update issue](https://github.com/ComThings/PandwaRF/wiki/Android-Fragment-FW-Update#nordic-fw-update-issue), it may solve a FW update issue.
 Please fill a defect or send us a log if anything fails.
 
+## 0.11.5 - e5a54d42f - 10 May 2019 - New shipping version, deployed over OTA
+* fix: centralize and export all extern variables into corresponding module headers
+* fix CC1111 FW version string overflow
+* centralize non-static timers into ble_gollum_bsp module and header
+* fix un-initialized frame length variable when processing response frame
+* DIS: fix possible memcpy overflow if FW revision string is longer than allocated buffer
+* Auto power off: disable auto power off timer if value is outside range [3..1440] mn
+* Bus Config: add auto power off timer value in Bus config read
+* change LED interval to 1s when advertising slow
+* do not clear POST verdict when BUS config cmd RUN_SELF_TEST (0x02) is sent
+* DIS: not send CMD_GET_FW_VERSION after CMD_GET_SERIAL_NUMBER response
+* Rev.F: use LTC2941 accumulated charge at power-on
+* avoid false battery 0% indication: do not set battery level to reserved value in SPI memory
+* LTC2941: check if I2C is enabled before reading/writing LTC2941 registers
+* Battery: shut down LTC2941 analog section before writing accumulated charge registers when battery is full
+* Auto power off: only read timer value from SPI memory once at startup
+
 ## 0.11.4 - 0a6cad8 - 04 Mar 2019 - New shipping version, deployed over OTA
 * fix APP_RF RfCat messages wrongly intercepted by ble_gollum_rf_process()
 * DeBruijn: fix sequence not transmitted due to infinite mode entered immediatly after last NIC_XMIT message
