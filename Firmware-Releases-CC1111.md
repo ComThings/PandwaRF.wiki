@@ -11,12 +11,8 @@ In the Android app, if you notice you have a "**Current** CC1111 FW Version" hig
 * FreqFinder: Scan frequency to a more narrow channel which near to the channel detected during the previous scan
 * FreqFinder: Change Power Amplifier Action register to ON RX instead of OFF
 * FreqFinder: Shutdown RF RX power amp after frequency is found
-* Keil: Add FEATURE_FREQFINDER to Rogue targets
 * Jamming: larger Jamming BW
 * Jamming: blink faster when jamming
-* USB: Add USB_DESC_DEBUG for descriptor type with a fixed length so that host can know the exact desc type when launch lsusb
-* USB: Fix USBCS0 EP0 Control and Status register so that read only the csReg not the previous value of the USBCS0
-* USB: Wait for a received data to be ready in FIFO before read it
 
 ### Rogue + PandwaRF
 * USB: Add USB_DESC_DEBUG for descriptor type with a fixed length so that host can know the exact desc type when launch lsusb
