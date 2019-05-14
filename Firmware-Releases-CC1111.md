@@ -2,6 +2,27 @@ Note: It may happen that we ship new PandwaRF with more recent FW versions than 
 In the Android app, if you notice you have a "**Current** CC1111 FW Version" higher than "**Last** CC1111 FW Version", don't panic, there is no issue and no need to downgrade manually your PandwaRF. If needed your PandwaRF will be automatically upgraded during next FW OTA campaign.
 
 # CC1111 FW releases
+## 1.1.7 - 9317de108 - 14 May 2019 - New shipping version, deployed over OTA
+### Rogue
+* FreqFinder: add bands 315/433/434/867/868/869/915 MHz
+* FreqFinder: simplify: remove parameter and constants for bitmap of the bands to be scanned
+* FreqFinder: compute found frequency directly and send result in CMD_FREQFINDER_RESULT message
+* FreqFinder: Check if any frequency detected before starting to narrow the channels
+* FreqFinder: Scan frequency to a more narrow channel which near to the channel detected during the previous scan
+* FreqFinder: Change Power Amplifier Action register to ON RX instead of OFF
+* FreqFinder: Shutdown RF RX power amp after frequency is found
+* Keil: Add FEATURE_FREQFINDER to Rogue targets
+* Jamming: larger Jamming BW
+* Jamming: blink faster when jamming
+* USB: Add USB_DESC_DEBUG for descriptor type with a fixed length so that host can know the exact desc type when launch lsusb
+* USB: Fix USBCS0 EP0 Control and Status register so that read only the csReg not the previous value of the USBCS0
+* USB: Wait for a received data to be ready in FIFO before read it
+
+### Rogue + PandwaRF
+* USB: Add USB_DESC_DEBUG for descriptor type with a fixed length so that host can know the exact desc type when launch lsusb
+* USB: Fix USBCS0 EP0 Control and Status register so that read only the csReg not the previous value of the USBCS0
+* USB: Wait for a received data to be ready in FIFO before read it
+
 ## 1.1.6 - df64194fc - 29 Mar 2019 - New shipping version, deployed over OTA 
 * UART: remove all possible baud rates except 230400bps
 * Return USB serial number in CMD_STATUS message
