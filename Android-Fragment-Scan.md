@@ -14,6 +14,12 @@ You have 2 options for connection:
 **[Edit 17/06/2019]** Starting Android App 1.5.4, these 2 options have been moved to App settings.
 
 Once you have decided which PandwaRF to connect to, click on it.
+The icon in the title bar should change according to the connection status:
+* <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/icons/ic_device_disconnected.png" alt="ic_device_disconnected.png" width="20"> : Disconnected. No BLE or USB connection.
+* <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/icons/ic_device_connected.png" alt="ic_device_connected.png" width="20"> : BLE Connected. Connection has been established, and BLE services and characteristics are being enumerated. PandwaRF is not useable yet. This state can last up to 3s.
+* <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/icons/ic_device_ready.png" alt="ic_device_ready.png" width="20"> : BLE Ready. PandwaRF device is ready in Bluetooth Low Energy mode. All features are available.
+* <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/icons/ic_device_connected_usb.png" alt="ic_device_connected_usb.png" width="20"> : USB Ready. PandwaRF device is ready in USB mode. All BLE features are not available. Almost all RF features are available.
+
 
 You will be automatically redirected to the [[Bus Service tab | Android-Fragment-Bus-Service]].
 
