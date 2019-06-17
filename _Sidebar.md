@@ -11,6 +11,7 @@
 * [[Navigation | Android-Navigation-Drawer]]
 * [[Navigation on Tablet | Android-Navigation-Drawer-Tablet]]
 * [[Android Permissions | Android-Permissions]]
+* [[Activity states | Android-Activity-States]]
 * [[Scan | Android-Fragment-Scan]]
 * [[Bus Service | Android-Fragment-Bus-Service]]
 * [[Rx/Tx | Android-Fragment-RX-TX]]
