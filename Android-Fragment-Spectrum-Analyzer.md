@@ -31,14 +31,14 @@ The Packet interval is also reduced to 0 ms.
 ## Troubleshooting
 ### SpecAn graph is empty
 When I select the "SpecAn" tab and press "Start" button, nothing is happening?
-If SpecAn graph is empty, it means no RF activity is detected on the selected band.
+If SpecAn graph is empty, not even a flat line, there is a problem with PandwaRF Spectrum Analyzer.
 * the word "PandwaRF" must be flashing white and red in the title bar of the app to indicate a RF activity. If no, kill the app and try again.
 * the PandwaRF left eye shall blink green to indicate RF measurement. If no, disconnect from the app and reconnect.
 * If it still doesn't work, reset the PandwaRF
 
 ### SpecAn graph is flat
-The SpecAn shows a flat line with constant RSSI level, around -80dBm. 
-The flat line indicates that PandwaRF doesn't detect any RF activity. Check that the chosen frequency band is correct, eg. has some RF activity on it.
+If the SpecAn shows a flat line with constant RSSI level, around -80dBm, it means no RF activity is detected on the selected band.
+* check that the chosen frequency band is correct, eg. has some RF activity on it.
 
 
 
