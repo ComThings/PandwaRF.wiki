@@ -1,14 +1,14 @@
-PandwaRF embeds the [[SpiderMonkey | https://developer.mozilla.org/fr/docs/SpiderMonkey]] JavaScript engine from Mozilla.
+PandwaRF embeds the [[Duktape | https://duktape.org/]] JavaScript engine.
 It is running on the Android host, in our PandwaRF Android application. 
 You can access it using a dedicated page.
 
 [[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Android_JavaScript.png|alt=PandwaRF_Android_JavaScript]]
 
-I emphasize again that SpiderMonkey engine runs on the host, you need to understand this to correctly use this feature.
+I emphasize again that JS engine runs on the host, you need to understand this to correctly use this feature.
 Running on the host means:
 * the script is hosted on the host (pleonasm)
-* SpiderMonkey process the JavaScript file normally, so you have access to all JavaScript keywords, functions, etc...
-* Each time SpiderMonkey find of [[these custom Gollum function |Developer-JavaScript-Functions-Mapping]], it calls the underlying gollumXXX() RF function (C language) still located on the host
+* JS Engine process the JavaScript file normally, so you have access to all JavaScript keywords, functions, etc...
+* Each time JS engine finds of [[these custom Gollum function |Developer-JavaScript-Functions-Mapping]], it calls the underlying gollumXXX() RF function (C language) still located on the host
 * this gollumXXX() RF function is internally translated into a set of custom RF commands, send in BLE (or USB) to the PandwaRF dongle.
 * PandwaRF receives this command, executes it, and may return a result or not.
 * Note that the Gollum JavaScript functions are blocking functions, that will not return until completed
