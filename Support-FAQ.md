@@ -47,4 +47,9 @@ It can be due to a low battery voltage, not providing enough juice for a correct
 Please check that your phone has the [USB Host feature](https://en.wikipedia.org/wiki/USB_On-The-Go).
 For more details have a look at [Android USB Connection](https://github.com/ComThings/PandwaRF/wiki/Android-USB-Connection) page.
 
+# "PandwaRF" is flashing white and red
+The word "PandwaRF" is flashing white and red in the title bar of the app to indicate a RF activity (RX or TX).
+This should go with red or green LEDs blinking on the PandwaRF.
+Refer to the [RF activity status](https://github.com/ComThings/PandwaRF/wiki/Android-Activity-States#rf-activity-status) for more details.
+
 
