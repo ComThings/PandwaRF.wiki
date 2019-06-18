@@ -27,3 +27,18 @@ BLE has a limited bandwidth so some constraints are set:
 
 Since USB has a much higher thoughput rate than BLE, the number of channels can be adjusted from 10 to 200.
 The Packet interval is also reduced to 0 ms.
+
+## Troubleshooting
+### SpecAn graph is empty
+When I select the "SpecAn" tab and press "Start" button, nothing is happening?
+If SpecAn graph is empty, it means no RF activity is detected on the selected band.
+* the word "PandwaRF" must be flashing white and red in the title bar of the app to indicate a RF activity. If no, kill the app and try again.
+* the PandwaRF left eye shall blink green to indicate RF measurement. If no, disconnect from the app and reconnect.
+* If it still doesn't work, reset the PandwaRF
+
+### SpecAn graph is flat
+The SpecAn shows a flat line with constant RSSI level, around -80dBm. 
+The flat line indicates that PandwaRF doesn't detect any RF activity. Check that the chosen frequency band is correct, eg. has some RF activity on it.
+
+
+
