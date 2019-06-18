@@ -1,9 +1,19 @@
 Here are some frequently asked questions. If you have a specific question, ask it through the [PandwaRF Forum](http://pandwarf.boards.net/) and we will update both forum and this wiki section.
 
-
+# How do I know what frequency to scan?
+To sniff data you need to know the frequency. It is generally written on the device. If you don't know, try using one of the preset frequency bands in the Spectrum Analyzer (SpecAn) page.  
 
 # I try to sniff many RF devices and PandwaRF never sees anything. Is it normal ?         
-To sniff you need to know the frequency. It is generally written on the device. Try the specan page too to have an idea of the frequency. Also, the modulation needs to be known by PandwaRF. Have a look at the [[Rx/Tx wiki section| Android-Fragment-RX-TX]] for more details.
+Possible causes are:
+* chosen frequency is incorrect (No RF activity on this frequency). Try the SpecAn page too to have an idea of the frequency.
+* chosen modulation is incorrect (No RF activity using this modulation). Also, the modulation needs to be known by PandwaRF. 
+* selected channel bandwidth is too small. Try increasing it to 200 KHz
+* No or wrong antenna connected to PandwaRF for the selected band
+* RF power amplifier are set to "TX", which disconnects the RX path.
+* RF activity is too weak (target is out of range)
+* a solar flare is ongoing, causing disruption across the electromagnetic spectrum. Travel to the other side of the Earth and retry.
+
+Have a look at the [[Rx/Tx wiki section| Android-Fragment-RX-TX]] for more details.
          
 # Captured data looks like garbage and seems not related to real data sent by my device
 Check that PandwaRF battery is fully charged.
