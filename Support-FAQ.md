@@ -3,6 +3,9 @@ Here are some frequently asked questions. If you have a specific question, ask i
 # How do I know what frequency to scan?
 To sniff data you need to know the frequency. It is generally written on the device. If you don't know, try using one of the preset frequency bands in the Spectrum Analyzer (SpecAn) page.  
 
+# SpecAn graph is flat (but not empty)
+A flat line around -80dBm indicates that PandwaRF doesn't detect any RF activity. Check that the chosen frequency band is correct, eg. has some RF activity on it.
+
 # I try to sniff many RF devices and PandwaRF never sees anything. Is it normal ?         
 Possible causes are:
 * chosen frequency is incorrect (No RF activity on this frequency). Try the SpecAn page too to have an idea of the frequency.
