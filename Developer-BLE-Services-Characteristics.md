@@ -1,6 +1,17 @@
 # PandwaRF BLE Services & characteristics
 
+This page describes how PandwaRF organizes its features and can be accessed through BLE services and characteristics.
+[Refer here for a tutorial on how Bluetooth low energy Services.](https://devzone.nordicsemi.com/nordic/short-range-guides/b/bluetooth-low-energy/posts/ble-services-a-beginners-tutorial)
+
 ## Nordic UART Service (NUS)
+
+This is the most important service used by PandwaRF. It is a **serial port emulated over BLE**.
+
+"_BLE NUS is a proprietary BLE service, which has a service named "UART service" to mimic the older Bluetooth classic RFCOMM profile (UART over BT)._
+_NUS sets up one "RX" (characteristic with "write" properties) and one "TX" (characteristic with "notify" properties) data channel, to fit basic UART communication needs._"
+
+Refer [here](https://devzone.nordicsemi.com/f/nordic-q-a/10567/what-is-nus-nordic-uart-service/39318#39318) for more details.
+
 
 | UUID                  | Value                                                                                          |
 | --------------------- | ---------------------------------------------------------------------------------------------- |
