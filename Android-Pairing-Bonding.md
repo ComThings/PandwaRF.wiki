@@ -19,6 +19,7 @@ You now have to choose whether you want to use this new security feature or not.
 1. Blue and red LEDs will be ON for 1s, then blink quickly in sync for 2s
 1. Whitelist has now been cleared
 1. Warning: PandwaRF un-authorized access protection is now disabled. Any phone will now be able to bond and thus forbid other phones connection 
+1. If your phone was previously bonded to PandwaRF, you need to clear the bonding information from the BLE Param page in the PandwaRF Application
 
 ## Whitelist bypass mode procedure
 1. Press SW2 for 2s, then release
