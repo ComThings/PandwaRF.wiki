@@ -13,6 +13,9 @@ Unexpected BLE disconnect
 # Samsung Galaxy Sx
 Unexpected BLE disconnect
 
+# HUAWEI P9 lite
+Fail to update Nordic BLE FW
+
 # PandwaRF app cannot find any device when pressing the "Scan" button
 After upgrading to Android version 6.0 Bluetooth Low Energy (BLE) scanning will only work if Location services are enabled on the device.
 Please check that you have enabled your phone GPS.
