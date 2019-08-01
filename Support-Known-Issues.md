@@ -13,7 +13,7 @@ Unexpected BLE disconnect
 # Samsung Galaxy Sx
 Unexpected BLE disconnect
 
-# HUAWEI P9 lite
+# Huawei P9 lite
 Fail to update Nordic BLE FW
 
 # PandwaRF app cannot find any device when pressing the "Scan" button
