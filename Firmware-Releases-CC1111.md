@@ -2,6 +2,34 @@ Note: It may happen that we ship new PandwaRF with more recent FW versions than 
 In the Android app, if you notice you have a "**Current** CC1111 FW Version" higher than "**Last** CC1111 FW Version", don't panic, there is no issue and no need to downgrade manually your PandwaRF. If needed your PandwaRF will be automatically upgraded during next FW OTA campaign.
 
 # CC1111 FW releases
+## 1.1.9 - fd80c6b31 - 01 August 2019 - New shipping version, deployed over OTA
+### Rogue
+* Infinite Mode: handle Amplifier setup after strobe cmd
+* RLE encoding: force sending CMD_NIC_RECV_RLE messages if size reaches max RfCat frame
+* RLE encoding: remove usage of rfTxRleDecodingMode from CMD_NIC_ENCODING_MODE message
+* RLE encoding: add CMD_NIC_XMIT_RLE message to transmit compressed frames
+* RLE Decoding: Add flag for RLE Decoding which allow to decompress data from SPI memory
+* RLE Decoding: Decompress RLE data and store in new buffer with a fix size
+* RLE Decoding: Add new function to decode compressed data
+
+### Rogue + PandwaRF
+* RxStart, SpecanPrep: Rf status updated after strobe cmd
+* FreqFinder: update rf_status and handle amplifier before capturing RSSI
+* Specan: Rf_status updated and ampli handle
+* setRfAmplifiers: shutdown Amplifiers when Idle mode and when we don't know their state
+* create temporary state MAC_STATE_XMIT_NIC
+* handle IdleMode during gollum Idle state
+* fix position of DATA_SIZE field in CMD_RF_SEND_CONFIG message
+
+## 1.1.8 - 25b098c06 - 09 July 2019 - New shipping version, deployed over OTA
+### Rogue + PandwaRF
+* FreqFinder: remove old scanning algorithm
+* FreqFinder: decrease scanning time & improve precision
+* FreqFinder: fix bad cast
+* Blink the green LED to indicate RX ongoing
+* Data rate detection: fix DR detection not working after FreqFinder
+* factorize SpecAn and FreqFinder setup functions
+
 ## 1.1.7 - 9317de108 - 14 May 2019 - New shipping version, deployed over OTA
 ### Rogue
 * FreqFinder: add bands 315/433/434/867/868/869/915 MHz
