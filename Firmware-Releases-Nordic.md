@@ -11,6 +11,16 @@ If you still can't update Nordic BLE FW, please pay attention to bonding warning
 Please also have a look at [Nordic FW update issue](https://github.com/ComThings/PandwaRF/wiki/Android-Fragment-FW-Update#nordic-fw-update-issue), it may solve a FW update issue.
 Please fill a defect or send us a log if anything fails.
 
+## 0.11.6 - 375fde018 - 01 August 2019 - New shipping version, deployed over OTA
+* RLE encoding: create function to set RX RLE mode
+* Auto RX: Disable RLE Decoding when starting autonomous RX
+* Auto RX: RLE Decoding: allow RLE encoded RfCat frames to be saved to SPI memory
+* fix position of DATA_SIZE field in CMD_RF_SEND_CONFIG message
+* Auto RX/TX: factorize AutoCapture structure init
+* RX/TX autonomous: align autonomous structure on 32-bits to save memory
+* DFU: Fix DFU update error when bonded
+* UART: Fix possible deadloop caused by index on 8 bits while length on 16 bits
+
 ## 0.11.5 - e5a54d42f - 10 May 2019 - New shipping version, deployed over OTA
 * fix: centralize and export all extern variables into corresponding module headers
 * fix CC1111 FW version string overflow
