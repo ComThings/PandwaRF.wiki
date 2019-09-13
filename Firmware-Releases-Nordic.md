@@ -11,6 +11,19 @@ If you still can't update Nordic BLE FW, please pay attention to bonding warning
 Please also have a look at [Nordic FW update issue](https://github.com/ComThings/PandwaRF/wiki/Android-Fragment-FW-Update#nordic-fw-update-issue), it may solve a FW update issue.
 Please fill a defect or send us a log if anything fails.
 
+## 0.11.7 - 0ec8db372 - 13 Sept 2019 - New shipping version, deployed over OTA
+* Rogue: Auto RX: do not send CMD_RF_SET_RXFILTERBW when starting Auto RX mode
+* Rogue: removes useless specan stop cmd when rx autonomous stopped
+* Rogue: TX infinite: make function independant of DeBruijn sequence length
+* increase heap size from 2048 to 4096 bytes (Total RAM used: 17608)
+* UART: Send data, but do not reset if failure to transmit data
+* UART: force reset if failed to send RfCat control message
+* UART: Do not transmit if UART TX FIFO cannot contain data
+* UART: increase UART FIFOs to 4096 (TX) and 1024 (RX)
+* Timers: fix NRF_ERROR_NO_MEM when starting timer by allowing up to 2 more timers than expected
+* save CC1111 RF power amplifiers to SPI memory when receiving CMD_RF_SET_TXRX_POWER_AMP_MODE
+* memory: add functions to R/W CC1111 RF power amplifiers to SPI memory
+
 ## 0.11.6 - 375fde018 - 01 August 2019 - New shipping version, deployed over OTA
 * RLE encoding: create function to set RX RLE mode
 * Auto RX: Disable RLE Decoding when starting autonomous RX
