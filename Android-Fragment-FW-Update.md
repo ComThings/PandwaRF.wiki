@@ -17,6 +17,10 @@ Notes:
 When no battery is present, there are a lot of spurious interrupts caused by battery manager not finding the battery. This interrupts are causing side effects and for example, can cause FW update to fail. So you need to disable these interrupts when you don't have a battery.
 Please refer to [PandwaRF Bare Settings](https://github.com/ComThings/PandwaRF/wiki/PandwaRF-Bare-Settings) for more details.
 
+#### DFU status stays in "Connecting..."
+* Open the PandwaRF enclosure and reset the board by pressing SW5
+* Reconnect with the app and try Nordic FW update again
+
 ### CC1111 FW update issue
 If you encounter issues while updating the CC1111 FW (progress stuck, timeout, etc...), maybe the way PandwaRF uses your phone BLE stack has to be tweaked. You can change that from PandwaRF app Settings menu.
 
