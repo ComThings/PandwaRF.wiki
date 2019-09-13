@@ -2,6 +2,43 @@ Note: It may happen that we ship new PandwaRF with more recent FW versions than 
 In the Android app, if you notice you have a "**Current** CC1111 FW Version" higher than "**Last** CC1111 FW Version", don't panic, there is no issue and no need to downgrade manually your PandwaRF. If needed your PandwaRF will be automatically upgraded during next FW OTA campaign.
 
 # CC1111 FW releases
+## 1.1.10 - 2345a2e88 - 12 Sept 2019 - New shipping version, deployed over OTA
+### Rogue
+* DRM: do not allow bit duration caused by noise to stop the DRM process
+* DRM/RX: add auto DRM before RX if data rate is set to 0
+* Auto DRM: save requested packet length before auto DRM and restore when starting RX
+* Auto RX: set default RX filter bandwidth to 150 KHz when receiving CMD_RF_SET_RX_MODE_AUTO
+* DRM: handle amplifier and remove superflous startRx
+* Auto RX: remove unnecessary setAgc
+* TX: do not exit TX infinite mode if TX FIFO is empty
+* RLE encoding: prevent buffer overflow if next byte to encode results in 8 bytes (worst case)
+* fix register overlap due to MDMCTRL0H
+* fix RX buffer 1 not cleared when starting RX
+* minimize intermediate frequency and remove modifications outside idle mode
+* clean RF registers in idle
+* increase FILTER_LENGTH and MAGN_TARGET for better RSSI update rate
+* do no set RF amplifiers immediatly upon CMD_RF_SET_TXRX_POWER_AMP_MODE
+* handle IdleMode()/RxMode() in MAC_STATE_XX, not when processing messages
+* on transition from RX to Idle, send already captured bytes not yet send
+* RFIF/RFIM cleaning: enable RF interrupts based on RX/TX state
+* remove RFIF_IRQ_TIMEOUT RX timeout RF Interrupt handling
+* remove RFIF_IRQ_SFD Start of Frame Delimiter RF Interrupt handling
+* save received RX byte only if enough space in RfCat frame (< 250 bytes)
+
+### Rogue + PandwaRF
+* fix register overlap due to MDMCTRL0H
+* fix RX buffer 1 not cleared when starting RX
+* minimize intermediate frequency and remove modifications outside idle mode
+* clean RF registers in idle
+* increase FILTER_LENGTH and MAGN_TARGET for better RSSI update rate
+* do no set RF amplifiers immediatly upon CMD_RF_SET_TXRX_POWER_AMP_MODE
+* handle IdleMode()/RxMode() in MAC_STATE_XX, not when processing messages
+* on transition from RX to Idle, send already captured bytes not yet send
+* RFIF/RFIM cleaning: enable RF interrupts based on RX/TX state
+* remove RFIF_IRQ_TIMEOUT RX timeout RF Interrupt handling
+* remove RFIF_IRQ_SFD Start of Frame Delimiter RF Interrupt handling
+* save received RX byte only if enough space in RfCat frame (< 250 bytes)
+
 ## 1.1.9 - fd80c6b31 - 01 August 2019 - New shipping version, deployed over OTA
 ### Rogue
 * Infinite Mode: handle Amplifier setup after strobe cmd
