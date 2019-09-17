@@ -2,6 +2,9 @@ Note: It may happen that we ship new PandwaRF with more recent FW versions than 
 In the Android app, if you notice you have a "**Current** CC1111 FW Version" higher than "**Last** CC1111 FW Version", don't panic, there is no issue and no need to downgrade manually your PandwaRF. If needed your PandwaRF will be automatically upgraded during next FW OTA campaign.
 
 # CC1111 FW releases
+## 1.1.11 - 417c12b6b - 13 Sept 2019 - New shipping version, deployed over OTA
+* TX: fix deadloop in TX w/o Infinite mode due to MARCSTATE set to TX while waiting for first byte to transmit
+
 ## 1.1.10 - 2345a2e88 - 12 Sept 2019 - New shipping version, deployed over OTA
 ### Rogue
 * DRM: do not allow bit duration caused by noise to stop the DRM process
