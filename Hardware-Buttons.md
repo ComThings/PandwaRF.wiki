@@ -6,7 +6,7 @@
 |--------|-------------|-------------------------------------------------------------------|
 | SW1    |             | Shutdown PandwaRF                                                 |
 | SW2    |             | Whitelist bypass mode                                             |
-| SW3    |             | Delete all bonding information                                    |
+| SW3    |             | Factory reset)                                                    |
 | SW4    |             |                                                                   |
 | SW5    | Reset       |                                                                   |
 
@@ -16,9 +16,17 @@ Temporarily turn off usage of the whitelist until next connection.
 Pressing SW2 for 2s allows to connect to a phone which is not in whitelist. This is valid for a single connection. 
 To be granted access to PandwaRF permanently, this phone must then bond.
 
-## Delete all bonding information
-- Pressing SW3 for 2s or
-- Pressing SW3 and press/release SW5 reset at the same time to clears all bonding information.
-This allows any phone to connect to PandwaRF.
+## Reset to default settings (factory reset)
+To reset PandwaRF HW settings to factory values:
+- Press SW3 for 2s or
+- Press SW3 and press/release SW5 reset at the same time
+
+Factory reset will: 
+* Delete all bonding information. This allows any phone to connect to PandwaRF.
+* Disable Auto power off
+* Stop autonomous action (brute force, etc...) (Rogue Pro/Rogue Gov only)
+* Clear Alternative Advertizing Device name (Rogue Gov only)
+
+
 
   
