@@ -1,6 +1,6 @@
 You have the right to cancel and return your order within 14 days for a full refund. 
 
-We also provide a 1-year warranty from the date when the product is shipped.
+We also provide a 2-year warranty from the date when the product is shipped.
 
 In case your PandwaRF stops working:
 1. Check the wiki or the [forum](http://pandwarf.boards.net/) to verify it is not a know issue and if a fix is available
