@@ -4,7 +4,11 @@ You can replace your battery if you notice any issue with it:
 * etc...
 
 We don't sell replacement battery, but you can get it anywhere online from 3€ or 4 €.
+
 Under the PandwaRF PCB, there are 2 pads (BATT+, BATT-) that you can use to solder your new battery.
+
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_PCB_bottom.jpg|alt=PandwaRF_PCB_bottom]]
+
 Don't forget to remove old battery.
 
 Battery capacity differs according to the HW revision of your PandwaRF.
