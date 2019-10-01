@@ -1,3 +1,10 @@
+# Opening the PandwaRF enclosure
+You can access the buttons after opening the PandwaRF enclosure.
+Use a coin or similar tool as shown in the picture below.
+
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_How_to_open_enclosure.jpg| alt=PandwaRF_How_to_open_enclosure.jpg]]
+
+
 # Button position
 
 [[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Big_Legend_buttons.jpg| alt=PandwaRF_Big_Legend_buttons.jpg]]
