@@ -1,5 +1,7 @@
 Here are some frequently asked questions. If you have a specific question, ask it through the [PandwaRF Forum](http://pandwarf.boards.net/) and we will update both forum and this wiki section.
 
+Please also check the [FAQ page here](https://pandwarf.com/faq/).
+
 # How do I know what frequency to scan?
 To sniff data you need to know the frequency. It is generally written on the device. If you don't know, try using one of the preset frequency bands in the Spectrum Analyzer (SpecAn) page.  
 
