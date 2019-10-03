@@ -7,8 +7,9 @@ Here are some quick steps to get you started with PandwaRF.
 1. If it is the first use after unpacking the device, you need to charge and wake up PandwaRF.
 To wake up:
     * **Preferred method**: Plug PandwaRF onto an USB power source (the Orange & Blue lights will blink slowly to indicate charging & BLE advertising), or 
-    * **Alternative method**: Open the plastic enclosure and press any button (the Blue light will blink slowly to indicate BLE advertising).
-
+    * **Alternative method**: Open the plastic enclosure and 
+      * Rev.D/DE/E/E4: Press any button (the Blue light will blink slowly to indicate BLE advertising).
+      * Starting at Rev.F: toggle the SW5 power switch to ON position.
 1. For an explanation on the LEDs' meaning, check [[LEDs Indication States | Hardware-LEDs-Indication-State]]
 
 1. If Android displays a message asking you if you want to pair with your PandwaRF, **refuse** the pairing. 
