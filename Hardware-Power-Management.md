@@ -3,6 +3,8 @@ PandwaRF is shipped in shutdown mode.
 If it is the first use after unpacking the device, you need to wake up PandwaRF. 
 
 # PandwaRF wake-up
+PandwaRF will awaken if a button is pushed or if USB is plugged in.
+
 To wake up PandwaRF :
 * Preferred method: Plug PandwaRF onto an USB power source (the Orange & Blue lights will blink slowly to indicate charging & BLE advertising), or
 * Alternative method: Open the plastic enclosure and press any button (the Blue light will blink slowly to indicate BLE advertising).
@@ -14,12 +16,12 @@ When charged, the orange LED remains on.
 
 # PandwaRF low power mode
 When not plugged onto USB and not connected in BLE, PandwaRF enters low power mode and only advertises to allow BLE connection. 
-In this mode the Blue LED blinks every 5s : <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/LED/led_blue_0.2Hz.gif" alt="led_blue_0.2Hz.gif" width="20">
+In this mode the Blue LED blinks every 5s: <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/LED/led_blue_0.2Hz.gif" alt="led_blue_0.2Hz.gif" width="20">
 
 # PandwaRF shutdown
 In case you need to shut down PandwaRF completely, you can:
 * force a full power off from the BUS Service page. 
-* open the enclosure and press any of the 4 buttons (not the reset button) for 2s.
+* open the enclosure and press SW1 button (the button close to the USB connector) for 2s.
 
 PandwaRF will awaken if a button is pushed or if USB is plugged in.
 
