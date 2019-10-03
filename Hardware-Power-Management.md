@@ -9,10 +9,14 @@ To wake up PandwaRF :
 * Preferred method: Plug PandwaRF onto an USB power source (the Orange & Blue lights will blink slowly to indicate charging & BLE advertising), or
 * Alternative method: Open the plastic enclosure and press any button (the Blue light will blink slowly to indicate BLE advertising).
 
+Starting at Rev.F, the SW5 power switch is now a ON/OFF power switch replacing the reset push button.
+If your PandwaRF LEDs are off even while powered with USB, you should open the enclosure and check that **SW5 switch is in the ON position**.
+
+# Charging
 Several LEDs are used to indicate power status. Cf. [[LEDs Indication States | Hardware-LEDs-Indication-State]]
 
-While charging, the orange LED will blink slowly.
-When charged, the orange LED remains on.
+* While charging, the orange LED will blink slowly.
+* When charged, the orange LED remains on.
 
 # PandwaRF low power mode
 When not plugged onto USB and not connected in BLE, PandwaRF enters low power mode and only advertises to allow BLE connection. 
