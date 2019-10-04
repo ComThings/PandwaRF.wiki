@@ -2,6 +2,14 @@ Note: It may happen that we ship new PandwaRF with more recent FW versions than 
 In the Android app, if you notice you have a "**Current** CC1111 FW Version" higher than "**Last** CC1111 FW Version", don't panic, there is no issue and no need to downgrade manually your PandwaRF. If needed your PandwaRF will be automatically upgraded during next FW OTA campaign.
 
 # CC1111 FW releases
+## 1.1.12 - c595e87e0 - 01 Oct 2019 - New shipping version
+* UART send: do not send payload if data ptr is null               
+* add CMD_NIC_RECV_CAPTURE_STARTED message                         
+* add messages to request and receive un-transmitted data          
+* TX: RLE decode: handle CMD_NIC_XMIT_RLE message                  
+* TX: RLE decode: fix RLE decoding function                        
+* TX: handle repeat parameter                                      
+
 ## 1.1.11 - 417c12b6b - 13 Sept 2019 - New shipping version, deployed over OTA
 * TX: fix deadloop in TX w/o Infinite mode due to MARCSTATE set to TX while waiting for first byte to transmit
 
