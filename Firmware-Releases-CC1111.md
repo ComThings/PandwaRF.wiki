@@ -2,6 +2,13 @@ Note: It may happen that we ship new PandwaRF with more recent FW versions than 
 In the Android app, if you notice you have a "**Current** CC1111 FW Version" higher than "**Last** CC1111 FW Version", don't panic, there is no issue and no need to downgrade manually your PandwaRF. If needed your PandwaRF will be automatically upgraded during next FW OTA campaign.
 
 # CC1111 FW releases
+## 1.1.13 - 99f045ca6 - 7 Oct 2019 - New shipping version, deployed over OTA
+* Rogue: enabled RX infinite mode by default
+* Rogue: Set Rx Infinite mode and handle it in rfTxRxIntHandler
+* disable preamble/sync in TX by default
+* add 5 missing messages to check list (BF/DRM/RLE)
+* Fix lost byte in RX when ping pong buffer are switched
+
 ## 1.1.12 - c595e87e0 - 01 Oct 2019 - New shipping version
 * UART send: do not send payload if data ptr is null               
 * add CMD_NIC_RECV_CAPTURE_STARTED message                         
