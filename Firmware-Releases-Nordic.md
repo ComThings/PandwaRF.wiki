@@ -11,6 +11,18 @@ If you still can't update Nordic BLE FW, please pay attention to bonding warning
 Please also have a look at [Nordic FW update issue](https://github.com/ComThings/PandwaRF/wiki/Android-Fragment-FW-Update#nordic-fw-update-issue), it may solve a FW update issue.
 Please fill a defect or send us a log if anything fails.
 
+## 0.11.10 - b16ce1e1a - 7 Oct 2019 - New shipping version, deployed over OTA
+* Rogue: create a new command message to setup the RX infinite mode
+* Marauder: do not save RX captured data into SPI if data is all-0
+
+## 0.11.9 - 2560baa19 - 30 Sept 2019 - New shipping version
+* Bug fixes
+
+## 0.11.8 - e2bb1497b - 18 Sept 2019 - New shipping version, deployed over OTA
+* Rogue: SW3 button push: reset auto power off timer, alt. adv. name, auto status when clearing bonding info
+* Rogue: Memory: fix possible buffer overflow when writing Alt. Adv. name to SPI memory
+* Marauder: Put Blue LED back in the correct state after memory erase
+
 ## 0.11.7 - 0ec8db372 - 13 Sept 2019 - New shipping version, deployed over OTA
 * Rogue: Auto RX: do not send CMD_RF_SET_RXFILTERBW when starting Auto RX mode
 * Rogue: removes useless specan stop cmd when rx autonomous stopped
