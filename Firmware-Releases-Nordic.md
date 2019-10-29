@@ -29,7 +29,7 @@ Please fill a defect or send us a log if anything fails.
 * create new CMD_RF_STOP_ALL to stop all RF by entering directly in MAC state IDLE
 * update TX API to send RLE encoded data to CC1111
 * UART: allow sending RF frames with null payload
-* 
+
 ## 0.11.10 - b16ce1e1a - 7 Oct 2019 - New shipping version, deployed over OTA
 * Rogue: create a new command message to setup the RX infinite mode
 * Marauder: do not save RX captured data into SPI if data is all-0
