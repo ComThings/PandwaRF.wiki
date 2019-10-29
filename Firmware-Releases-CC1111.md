@@ -2,6 +2,25 @@ Note: It may happen that we ship new PandwaRF with more recent FW versions than 
 In the Android app, if you notice you have a "**Current** CC1111 FW Version" higher than "**Last** CC1111 FW Version", don't panic, there is no issue and no need to downgrade manually your PandwaRF. If needed your PandwaRF will be automatically upgraded during next FW OTA campaign.
 
 # CC1111 FW releases
+## 1.1.14 - 16650349b - 29 Oct 2019 - New shipping version, deployed over OTA
+### Marauder
+* RX remaining data: stay in RX after sending remaining bytes
+* send message indicating that RX capture has started
+
+### All variants
+* Brute Force: fix regression causing BF codewords not repeated
+* RX: fix remaining data not sent over UART
+* always re-enable UART interrupts when we are NOT in TX state      
+* DRM: disable RX infinite mode
+* TX FIFO overflow: De-assert UART CTS when TX Fifo is full to prevent filling TX FIFO faster than RF output
+* Fix inconsistent TX FIFO status message by disabling all interrupts during when building message
+* fix wrong fifo size check when putting byte into TX FIFO
+* Inform Nordic about CC1111 just waking up from interrupt 
+* do not use DMA finished timer to allow entering PM
+* set Sync mode to No preamble/sync, CS above threshold when receiving CMD_RF_SEND_CONFIG
+* add CMD to stop all RF by entering directly in MAC state IDLE
+* UART: do not send useless random byte in RfCat ACK message
+
 ## 1.1.13 - 99f045ca6 - 7 Oct 2019 - New shipping version, deployed over OTA
 * Rogue: enabled RX infinite mode by default
 * Rogue: Set Rx Infinite mode and handle it in rfTxRxIntHandler
