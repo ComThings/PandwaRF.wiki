@@ -11,6 +11,25 @@ If you still can't update Nordic BLE FW, please pay attention to bonding warning
 Please also have a look at [Nordic FW update issue](https://github.com/ComThings/PandwaRF/wiki/Android-Fragment-FW-Update#nordic-fw-update-issue), it may solve a FW update issue.
 Please fill a defect or send us a log if anything fails.
 
+## 0.11.11 - 80feb12ab - 29 Oct 2019 - New shipping version, deployed over OTA
+### Rogue
+* BLE connection: increase BLE throughput
+
+### Marauder
+* BLE connection: increase BLE throughput
+* use empty sector finder to find next sector
+* use structure tag versions when filling read_result
+* add version tag to status info & sector info/data
+* Send 1 MarauderMemoryCleared notification every 2x Block erase
+* enable TX/RX RLE encoding for all data frames
+* do not save RX data in SPI if 1s timer has elapsed
+* start 1s timer on NIC_RECV_CAPTURE_STARTED and request remaining data on timeout
+
+### All variants
+* create new CMD_RF_STOP_ALL to stop all RF by entering directly in MAC state IDLE
+* update TX API to send RLE encoded data to CC1111
+* UART: allow sending RF frames with null payload
+* 
 ## 0.11.10 - b16ce1e1a - 7 Oct 2019 - New shipping version, deployed over OTA
 * Rogue: create a new command message to setup the RX infinite mode
 * Marauder: do not save RX captured data into SPI if data is all-0
