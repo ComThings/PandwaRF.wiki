@@ -6,16 +6,25 @@ Notes:
 
 [[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Android_FW_update.png|alt=PandwaRF PandwaRF Android FW update]]
 
-## Warnings
+## Possible issues and workarounds
 ### Nordic FW update issue
+It can happen that the Nordic FW update fails with message 'Timeout in Nordic FW update' or 'DFU process failed.'
+Here are some reasons for this failure:
 #### Bonded device
 **Nordic FW update may fail if device is bonded.**
-* Clear bonding information and retry Nordic FW update (remember to decline bonding request on next connection).
-* Execute [Whitelist clear procedure](https://github.com/ComThings/PandwaRF/wiki/Android-Pairing-Bonding#whitelist-clear-procedure) by pressing SW3 for 2s to delete all bonding information
+* Clear bonding information
+  * disconnect the app from PandwaRF
+  * in the app go to BLE Params and Delete all bond information
+* Execute [Whitelist clear procedure](https://github.com/ComThings/PandwaRF/wiki/Android-Pairing-Bonding#whitelist-clear-procedure) 
+  * Open the PandwaRF enclosure
+  * press SW3 button for 2s until red and blue led start blinking.
+  * this will delete all bonding information in PandwaRF
+* Retry Nordic FW update (remember to decline bonding request on next connection).
 
 #### No battery present
 When no battery is present, there are a lot of spurious interrupts caused by battery manager not finding the battery. This interrupts are causing side effects and for example, can cause FW update to fail. So you need to disable these interrupts when you don't have a battery.
 Please refer to [PandwaRF Bare Settings](https://github.com/ComThings/PandwaRF/wiki/PandwaRF-Bare-Settings) for more details.
+Note: since Nordic release .11.12, PandwaRF is able to detect a missing or defective battery, and will disable battery monitoring.
 
 #### DFU status stays in "Connecting..."
 * Open the PandwaRF enclosure and reset the board by pressing SW5
