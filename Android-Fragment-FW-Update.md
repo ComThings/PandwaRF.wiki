@@ -24,11 +24,14 @@ Here are some reasons for this failure:
 #### No battery present
 When no battery is present, there are a lot of spurious interrupts caused by battery manager not finding the battery. This interrupts are causing side effects and for example, can cause FW update to fail. So you need to disable these interrupts when you don't have a battery.
 Please refer to [PandwaRF Bare Settings](https://github.com/ComThings/PandwaRF/wiki/PandwaRF-Bare-Settings) for more details.
-Note: since Nordic release .11.12, PandwaRF is able to detect a missing or defective battery, and will disable battery monitoring.
+Note: since Nordic release 0.11.12, PandwaRF is able to detect a missing or defective battery, and will disable battery monitoring.
 
 #### DFU status stays in "Connecting..."
 * Open the PandwaRF enclosure and reset the board by pressing SW5
 * Reconnect with the app and try Nordic FW update again
+
+#### Try Nordic FW update with another phone
+There are known issues with Huawei phones, so please try updating with another phone.
 
 ### CC1111 FW update issue
 If you encounter issues while updating the CC1111 FW (progress stuck, timeout, etc...), maybe the way PandwaRF uses your phone BLE stack has to be tweaked. You can change that from PandwaRF app Settings menu.
