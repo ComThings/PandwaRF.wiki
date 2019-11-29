@@ -2,6 +2,13 @@ Note: It may happen that we ship new PandwaRF with more recent FW versions than 
 In the Android app, if you notice you have a "**Current** CC1111 FW Version" higher than "**Last** CC1111 FW Version", don't panic, there is no issue and no need to downgrade manually your PandwaRF. If needed your PandwaRF will be automatically upgraded during next FW OTA campaign.
 
 # CC1111 FW releases
+## 1.1.15 - fd2900f50 - 29 Nov 2019 - New shipping version, deployed over OTA
+### Marauder
+* fix: send RF data detected CMD_NIC_RECV_CAPTURE_STARTED to UART without DMA
+
+### All variants
+* UART TX: fix: Wait until previous UART byte has been sent before sending new byte
+
 ## 1.1.14 - 16650349b - 29 Oct 2019 - New shipping version, deployed over OTA
 ### Marauder
 * RX remaining data: stay in RX after sending remaining bytes
