@@ -11,6 +11,36 @@ If you still can't update Nordic BLE FW, please pay attention to bonding warning
 Please also have a look at [Nordic FW update issue](https://github.com/ComThings/PandwaRF/wiki/Android-Fragment-FW-Update#nordic-fw-update-issue), it may solve a FW update issue.
 Please fill a defect or send us a log if anything fails.
 
+## 0.11.12 - 7e96e16da - 29 Nov 2019 - New shipping version, deployed over OTA
+### Rogue
+* SPI: fix wrong address mask used for security registers  
+* increase UART RX buffer size to 4096, RAM usage: 21344 (debug), 20092 (release)
+* disconnect BATT_STAT after detection of no battery present
+
+### Marauder
+* set default deviation to 41016 at init
+* when erasing memory, write the Free sector bitmap Length according to FW flavor
+* Mem: fix inverted logic in sector bitmap set status function
+* update sector bitmap when sector is used/cleared        
+* handle new message MARAUDER_CMD_READ_SECTOR_BITMAP to read all sectors status in a bitmap
+* Mem: add API to read sector bitmap from security registers
+* Mem: add API to R/W/Clear sector bitmap area in Security registers
+* SPI: add 8/16/32/64 bits functions to update Security registers
+* optim: remove un-needed write of numCapture to SPI memory
+* Save NIC_RECV frames even if received outside a 1s capture slot
+* save data even if received outside 1s timer
+* fix RfCat SYSTEM/SYSTEM_GOLLUM frame not sent on BLE link if RX is ongoing
+* fix: on connect, do not reset CC1111 if autonomous is ongoing (BF/TX/RX)
+* use stop all message to fix RX capture not stopping
+* SPI: fix wrong address mask used for security registers  
+* increase UART RX buffer size to 4096, RAM usage: 21344 (debug), 20092 (release)
+* disconnect BATT_STAT after detection of no battery present
+
+### PandwaRF
+* SPI: fix wrong address mask used for security registers  
+* increase UART RX buffer size to 4096, RAM usage: 21344 (debug), 20092 (release)
+* disconnect BATT_STAT after detection of no battery present
+
 ## 0.11.11 - 80feb12ab - 29 Oct 2019 - New shipping version, deployed over OTA
 ### Rogue
 * BLE connection: increase BLE throughput
