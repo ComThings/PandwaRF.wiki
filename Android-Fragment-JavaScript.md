@@ -1,3 +1,5 @@
+**Important note**: JavaScript activation is part of the "Dev Mode" feature, which can be enabled in **Menu/Settings/Features/Developer Mode**. Refer to [Android-Dev-Mode](https://github.com/ComThings/PandwaRF/wiki/Android-Dev-Mode) for more information.
+
 PandwaRF embeds the [[Duktape | https://duktape.org/]] JavaScript engine.
 It is running on the Android host, in our PandwaRF Android application. 
 You can access it using a dedicated page.
