@@ -13,7 +13,7 @@ Use a coin or similar tool as shown in the picture below.
 |--------|-------------|-------------------------------------------------------------------|
 | SW1    |             | Shutdown PandwaRF                                                 |
 | SW2    |             | Whitelist bypass mode                                             |
-| SW3    |             | Factory reset)                                                    |
+| SW3    |             | Factory reset + Whitelist clear procedure                         |
 | SW4    |             |                                                                   |
 | SW5    | Reset       |                                                                   |
 
