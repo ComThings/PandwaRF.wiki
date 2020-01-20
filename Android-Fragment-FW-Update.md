@@ -11,13 +11,15 @@ Notes:
 It can happen that the Nordic FW update fails with message 'Timeout in Nordic FW update' or 'DFU process failed.'
 Here are some reasons for this failure:
 #### Bonded device
-**Nordic FW update may fail if device is bonded.**
-* Clear bonding information
+Nordic FW update may fail if device is bonded. In this case, the DFU process will remain stuck at 1% or 2% of the firmware update.
+To fix this issue you have to erase all previous bonding information on both the PandwaRF app and the PandwaRF device.
+
+* Clear bonding information in PandwaRF app
   * disconnect the app from PandwaRF
   * in the app go to BLE Params and Delete all bond information
-* Execute [Whitelist clear procedure](https://github.com/ComThings/PandwaRF/wiki/Android-Pairing-Bonding#whitelist-clear-procedure) 
-  * Open the PandwaRF enclosure
-  * press SW3 button for 2s until red and blue led start blinking.
+* Execute [Whitelist clear procedure](https://github.com/ComThings/PandwaRF/wiki/Android-Pairing-Bonding#whitelist-clear-procedure) on PandwaRF device
+  * [Open the PandwaRF enclosure](https://github.com/ComThings/PandwaRF/wiki/Hardware-Buttons#opening-the-pandwarf-enclosure).
+  * press SW3 button for 2s **until red and blue led start blinking**.
   * this will delete all bonding information in PandwaRF
 * Retry Nordic FW update (remember to decline bonding request on next connection).
 
