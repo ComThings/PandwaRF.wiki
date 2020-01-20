@@ -12,7 +12,7 @@ It can happen that the Nordic FW update fails with message 'Timeout in Nordic FW
 Here are some reasons for this failure:
 #### Bonded device
 Nordic FW update may fail if device is bonded. In this case, the DFU process will remain stuck at 1% or 2% of the firmware update.
-To fix this issue you have to erase all previous bonding information on both the PandwaRF app and the PandwaRF device.
+To fix this issue you have to **erase all previous bonding information** on both the PandwaRF app and the PandwaRF device.
 
 * Clear bonding information in PandwaRF app
   * disconnect the app from PandwaRF
