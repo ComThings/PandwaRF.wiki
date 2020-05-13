@@ -2,11 +2,7 @@ Once connected to your PandwaRF Marauder (same procedure as for a regular Pandwa
 
 The following information applies to all variants of PandwaRF Marauder (Basic, Standard & Ultimate), but some fields may change (number of available slots, number of frequency bands, etc...).
 
-
-
-[[/resources/Marauder_Android_Config.png | Marauder_Android_Config]]
-
-
+![f](resources/Marauder_Android_Config.png)
 
 **Note on Marauder memory usage:**
 
@@ -36,4 +32,12 @@ This means a 1s capture at 20000 bits/s will generate twice more data than a 1s 
 
 - **RX compression**: if the sampling rate is much higher than data rate of incoming signal, the captured data will contain redundant information and more data bits than required. This additional bits will fill the 1s slot faster than when sampling rate and data rate are the same. Using RX compression can reduce the amount of data to be saved in the 1s slot. Enabling RX compression is only usefull when sampling at high sampling rates (more than 10000 bits/s). if you enable RX compression while sampling at the same rate as transmission data rate, PandwaRF will generate more data than without RX frame compression. Recommendation is to **enable RX frame compression when sampling more than 10x times faster than data rate of incoming transmission**.
 
-- **RF Power amplifiers**: Choose to enable RX RF power amplifiers as explained in [Android Fragment RF Power Amplifiers · ComThings/PandwaRF Wiki · GitHub](https://github.com/ComThings/PandwaRF/wiki/Android-Fragment-RF-Power-Amplifiers). Only RX amplifier will be enabled, which correspond to Power Mode 2
+- **RF Power amplifiers**: Choose to enable RX RF power amplifiers as explained in [Android Fragment RF Power Amplifiers](Android-Fragment-RF-Power-Amplifiers). Only RX amplifier will be enabled, which correspond to Power Mode 2
+
+Once configuration is complete, press Start capture button and Marauder will start RF capture.
+
+You can now disconnect Marauder app from Marauder device. Marauder will continue to record RF data.
+
+The internal battery shall allow the Marauder to operate between 10h to 20h, based on configuration. You can supply additional power to the Marauder by pluging a USB power bank.
+
+To see how to retrieve captured data, jump to [Android Marauder Fragment Captured Data](Android-Marauder-Fragment-Captured-Data)
