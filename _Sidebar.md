@@ -6,7 +6,7 @@
 * [[Development Status | Project-Information-Development-Status]]
 * [[Requirements | Project-Information-Requirements]]
 
-**Android Application (Normal Mode)**
+**PandwaRF Android Application (Normal Mode)**
 * [[Quick Start | Android-Quick-Start]]
 * [[Navigation | Android-Navigation-Drawer]]
 * [[Navigation on Tablet | Android-Navigation-Drawer-Tablet]]
@@ -30,12 +30,16 @@
 * [[USB Connection | Android-USB-Connection]]
 * [[Pairing/Bonding | Android-Pairing-Bonding]]
 
-**Android Application (Dev Mode)**
+**PandwaRF Android Application (Dev Mode)**
 * [[BLE Perf measurement | Android-Fragment-Ble-Perf]]
 * [[CC1111 RF registers direct access | Android-Fragment-CC1111-RF-Registers]]
 * [[BLE Errors | Android-Fragment-BLE-Errors]]
 * [[Bus Service Extended | Android-Fragment-Bus-Service-Extended]]
 * [[BLE Parameters | Android-Fragment-BLE-Parameters]]
+
+**Marauder Android Application**
+* [[Config | Android-Marauder-Fragment-Config]]
+* [[Captured Data| Android-Marauder-Fragment-Captured-Data]]
 
 **iOS Application**
 * [[Status | iOS-Status]]
