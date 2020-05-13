@@ -3,7 +3,7 @@
 Here is a detailed tutorial to implement a new bruteforce on the Android application. The following example is based on the model: 
 
 <p align="center">
-<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_Kerui_RC531.jpg" height="256" title="Kerui RC531">
+<img src="/resources/Tutorial/Tutorial_BF_Kerui_RC531.jpg" height="256" title="Kerui RC531">
 </p>
 It can be purchased here: [Kerui RC531 on Amazon](https://www.amazon.fr/gp/product/B01KWSL5BW).
 
@@ -29,7 +29,7 @@ Please note that all the above is also explained in URH user guide and [Youtube 
       * Enter the frequency in the right field and *Start* Spectrum Analyzer.
 
 - You should see a frequency peak ![as shown 
-there](https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_SpectrumAnalyzer.jpg) 
+there](/resources/Tutorial/Tutorial_BF_SpectrumAnalyzer.jpg)
 
 - Click on the center of the signal detected. When this is done, you can quit the Spectrum Analyzer.
 
@@ -45,15 +45,15 @@ Now you have to interpret what you have just recorded.
 ## C) Interpret signal
 
 In the *Interpretation* tab, the captured signal looks like:
-![One frame after pressing *Disarm* Button](https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_OnePressUnlock.jpg)      
+![One frame after pressing *Disarm* Button](/resources/Tutorial/Tutorial_BF_OnePressUnlock.jpg)
 
 - The first step is to choose your *modulation* (ASK, FSK or PSK). Generally signals are ASK encoded. Then, you have to find the **Bit Length**. To easily find it, you can change the *Signal View* to *Demodulated*. This will change the display of your signal. According to the following picture, measure your **Bit Length**. Be careful ! You have to be accurate, or your interpretation of the data will be wrong. You have to take the shortest (time meaning) peak.
 
-![Measure of peak](https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_DataMeasure.jpg)
+![Measure of peak](/resources/Tutorial/Tutorial_BF_DataMeasure.jpg)
 
 - You can now go into the *Analysis* tab. Choose how you want to see your data (hex is useful quite often). 
 
-![View as hex](https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_AnalysisArmDisarm.jpg)
+![View as hex](/resources/Tutorial/Tutorial_BF_AnalysisArmDisarm.jpg)
 
 As shown, it can be interesting to *Mark difference in protocol* (checkbox on left) between two set of captured data and find the **function** part (you can select your *Message reference* by right clicking on one bit of the frame). 
 
@@ -108,7 +108,7 @@ Launch the app, connect your app to your PandwaRF, go into the *Brute Force* tab
 * Modulation: ASK/OOK
 
 <p align="center">
-<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_Freq_CW_settings.png" height="512" title="Tutorial_BF_Freq_CW_settings">
+<img src="/resources/Tutorial/Tutorial_BF_Freq_CW_settings.png" height="512" title="Tutorial_BF_Freq_CW_settings">
 </p> 
 
 
@@ -121,7 +121,7 @@ Launch the app, connect your app to your PandwaRF, go into the *Brute Force* tab
   * Endianess : The byte-order you want to use, generally *Big-Endian*.
 
 <p align="center">
-<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_CW_settings.jpg" height="300" title="Tutorial_BF_CW_settings">
+<img src="/resources/Tutorial/Tutorial_BF_CW_settings.jpg" height="300" title="Tutorial_BF_CW_settings">
 </p>
 
 * Function Mask & Value:
@@ -132,7 +132,7 @@ Note that these are bitwise AND/bitwise OR.
 
 
 <p align="center">
-<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_FM_settings.jpg" height="300" title="Tutorial_BF_FM_settings">
+<img src="/resources/Tutorial/Tutorial_BF_FM_settings.jpg" height="300" title="Tutorial_BF_FM_settings">
 </p>
 
 * Symbols Encoding
@@ -144,7 +144,7 @@ The corresponding encoding base is automatically displayed based on the number o
 * Delay Between attemps: This is the delay between each frame you send. I put 50ms for example. Minimum value is 100ms for a regular PandwaRF, 0ms for a PandwaRF Rogue Pro.
 
 <p align="center">
-<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_Symbols_settings.jpg" height="300" title="Tutorial_BF_Symbols_settings">
+<img src="/resources/Tutorial/Tutorial_BF_Symbols_settings.jpg" height="300" title="Tutorial_BF_Symbols_settings">
 </p>
 
 
@@ -152,7 +152,7 @@ The corresponding encoding base is automatically displayed based on the number o
 * Press "Start Brute Force Attack" button. The Attack status shall display the Brute Force progress.  
 
 <p align="center">
-<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_Attack_running.png" height="512" title="Tutorial_BF_Attack_running">
+<img src="/resources/Tutorial/Tutorial_BF_Attack_running.png" height="512" title="Tutorial_BF_Attack_running">
 </p>
 
 * This is now really important to test your signal and adjust parameters such as *Delay between attempts* or *Frame Repetition*

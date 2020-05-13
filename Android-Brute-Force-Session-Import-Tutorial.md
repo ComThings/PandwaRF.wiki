@@ -69,11 +69,11 @@ Note: the way you "View data as" (Bits, Hex or ASCII) in URH doesn't have any in
 ### Set up message names
 First of all, you have to select, in order to name, each message as shown in the picture below. Do this for all of your messages. The name(s) you give will be the name(s) of the button(s) displayed in the application.
 
-[[https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_config_URH_AddMessageName.png| alt=Tutorial_BF_config_URH_AddMessageName.png]]
+[[/resources/Tutorial/Tutorial_BF_config_URH_AddMessageName.png| alt=Tutorial_BF_config_URH_AddMessageName.png]]
 
 And type the name there : 
 
-[[https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_config_URH_TypeMessageName.png| alt=Tutorial_BF_config_URH_TypeMessageName.png]]
+[[/resources/Tutorial/Tutorial_BF_config_URH_TypeMessageName.png| alt=Tutorial_BF_config_URH_TypeMessageName.png]]
 
 ### Set up protocol labels
 You have to add "protocol label" to define what you want: 
@@ -83,7 +83,7 @@ You have to add "protocol label" to define what you want:
 
 For example, your URH file can look like that: 
 
-[[https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_config_URH_MessagesComputed.png| alt=Tutorial_BF_config_URH_MessagesComputed.png]]
+[[/resources/Tutorial/Tutorial_BF_config_URH_MessagesComputed.png| alt=Tutorial_BF_config_URH_MessagesComputed.png]]
   
 ### Save the protocol
 On top right of the screen, click on "Save current protocol" and save the xml protocol (protocol.proto.xml).
@@ -141,7 +141,7 @@ The XML file should look like this:
 
 You can just see the important fields in the picture (of the previous code) below. In red you have the name of your buttons, and in green, you can see (in bits) the different parts of all of your messages (Sync word starts at bit 0 and ends at bit 16 for example).
 
-[[https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_config_URH_ImportantFields.png| alt=Tutorial_BF_config_URH_ImportantFields.png]]
+[[/resources/Tutorial/Tutorial_BF_config_URH_ImportantFields.png| alt=Tutorial_BF_config_URH_ImportantFields.png]]
   
 ### Copy the xml protocol to your smartphone
 You can now just put the file (protocol.proto.xml) into your smartphone `Document/Gollum/BruteForce/Configs`

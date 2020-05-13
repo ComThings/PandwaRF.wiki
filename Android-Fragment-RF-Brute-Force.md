@@ -7,7 +7,7 @@ Note: Have a look also at the [Android Brute Force Tutorial](https://github.com/
 # Parameters that need to be set up before use
 
 <p align="center">
-<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Android_RF_Brute_Force_1.png" height="1024" title="PandwaRF_Android_RF_Brute_Force_1">
+<img src="/resources/PandwaRF_Android_RF_Brute_Force_1.png" height="1024" title="PandwaRF_Android_RF_Brute_Force_1">
 </p>
 
 ## RF parameters
@@ -21,7 +21,7 @@ Note: Have a look also at the [Android Brute Force Tutorial](https://github.com/
 * Endianess : The byte-order you want to use, generally Big-Endian.
 
 <p align="center">
-<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Android_RF_Brute_Force_2.png" height="1024" title="PandwaRF_Android_RF_Brute_Force_2">
+<img src="/resources/PandwaRF_Android_RF_Brute_Force_2.png" height="1024" title="PandwaRF_Android_RF_Brute_Force_2">
 </p>
 
 ## Function Mask & Value

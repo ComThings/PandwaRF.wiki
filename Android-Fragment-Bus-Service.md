@@ -23,7 +23,7 @@ This tab will display some information about the PandwaRF you are connected to:
 ***
 
 
-[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Android_Bus_Fragment_2.png|alt=PandwaRF_Android_Bus_Fragment_2]]
+[[/resources/PandwaRF_Android_Bus_Fragment_2.png|alt=PandwaRF_Android_Bus_Fragment_2]]
 
 
-[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Android_Bus_Fragment.png|alt=PandwaRF_Android_Bus_Fragment]]
+[[/resources/PandwaRF_Android_Bus_Fragment.png|alt=PandwaRF_Android_Bus_Fragment]]

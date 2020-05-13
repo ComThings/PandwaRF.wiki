@@ -1,6 +1,6 @@
 This is where you can have a minimum control on the Bus characteristic that PandwaRF uses internally to control its internal mess (non RF related).
 
-[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Android_Bus_Service_Extended.png|alt=PandwaRF_Android_Bus_Service_Extended]]
+[[/resources/PandwaRF_Android_Bus_Service_Extended.png|alt=PandwaRF_Android_Bus_Service_Extended]]
 
 You can switch on and off the LEDs. This can be usefull in case you have several phones connected to several PandwaRF and want to find out who's married with who. 
 Useless otherwise since PandwaRF will reclaim (and obtain) [[control of the LEDs | Hardware-LEDs-Indication-State]] again as soon as you initiate an action from the smartphone.

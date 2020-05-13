@@ -4,7 +4,7 @@ Notes:
 * CC1111 FW update can only be done using this page of the Android Application. CC1111 FW update using a PC is not supported.
 * Nordic FW update preferable way for updating is by using this page of the Android Application. Alternatively, Nordic FW update can also be done using the [Support Recovery Mode](https://github.com/ComThings/PandwaRF/wiki/Support-Recovery-Mode) or any other method to update the [Nordic Semiconductor nRF51822](https://www.nordicsemi.com/eng/Products/Bluetooth-low-energy/nRF51822)
 
-[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Android_FW_update.png|alt=PandwaRF PandwaRF Android FW update]]
+[[/resources/PandwaRF_Android_FW_update.png|alt=PandwaRF PandwaRF Android FW update]]
 
 ## Possible issues and workarounds
 ### Nordic FW update issue

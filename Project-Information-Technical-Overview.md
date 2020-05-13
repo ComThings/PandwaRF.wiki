@@ -5,7 +5,7 @@ PandwaRF is composed of 2 elements:
 
 # PandwaRF HW dongle
 
-[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Big_Legend.jpg | alt=Pandwa_RF_Big_Legend.jpg]]
+[[/resources/PandwaRF_Big_Legend.jpg | alt=Pandwa_RF_Big_Legend.jpg]]
 
 
 The PandwaRF dongle contains:
@@ -23,7 +23,7 @@ The PandwaRF dongle contains:
 # PandwaRF Android app
 
 <a href='https://play.google.com/store/apps/details?id=com.comthings.pandwarf' target='_blank'>
-<img src='https://github.com/ComThings/PandwaRF/blob/master/resources/google-play-badge.png' border='0' alt='PandwaRF google-play-badge'/>
+<img src='/resources/google-play-badge.png' border='0' alt='PandwaRF google-play-badge'/>
 
 
 

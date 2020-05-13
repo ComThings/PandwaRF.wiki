@@ -15,7 +15,7 @@ Note: End Freq = Start Freq + (Number of channels * Increment)
 
 
 ## Spectrum Analyzer in BLE mode
-[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Specan_BLE.png|alt=PandwaRF Spectrum Analyzer BLE mode]]
+[[/resources/PandwaRF_Specan_BLE.png|alt=PandwaRF Spectrum Analyzer BLE mode]]
 
 BLE has a limited bandwidth so some constraints are set:
 * the number of channels is fixed to 52 to optimize BLE bandwidth
@@ -23,7 +23,7 @@ BLE has a limited bandwidth so some constraints are set:
 
 
 ## Spectrum Analyzer in USB mode
-[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Specan_USB.png|alt=PandwaRF Spectrum Analyzer USB mode]]
+[[/resources/PandwaRF_Specan_USB.png|alt=PandwaRF Spectrum Analyzer USB mode]]
 
 Since USB has a much higher thoughput rate than BLE, the number of channels can be adjusted from 10 to 200.
 The Packet interval is also reduced to 0 ms.
