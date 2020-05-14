@@ -3,7 +3,7 @@
 Here is a detailed tutorial to implement a new bruteforce on the Android application. The following example is based on the model: 
 
 <p align="center">
-<img src="/resources/Tutorial/Tutorial_BF_Kerui_RC531.jpg" height="256" title="Kerui RC531">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_Kerui_RC531.jpg" height="256" title="Kerui RC531">
 </p>
 It can be purchased here: [Kerui RC531 on Amazon](https://www.amazon.fr/gp/product/B01KWSL5BW).
 
@@ -108,7 +108,7 @@ Launch the app, connect your app to your PandwaRF, go into the *Brute Force* tab
 * Modulation: ASK/OOK
 
 <p align="center">
-<img src="/resources/Tutorial/Tutorial_BF_Freq_CW_settings.png" height="512" title="Tutorial_BF_Freq_CW_settings">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_Freq_CW_settings.png" height="512" title="Tutorial_BF_Freq_CW_settings">
 </p> 
 
 
@@ -121,7 +121,7 @@ Launch the app, connect your app to your PandwaRF, go into the *Brute Force* tab
   * Endianess : The byte-order you want to use, generally *Big-Endian*.
 
 <p align="center">
-<img src="/resources/Tutorial/Tutorial_BF_CW_settings.jpg" height="300" title="Tutorial_BF_CW_settings">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_CW_settings.jpg" height="300" title="Tutorial_BF_CW_settings">
 </p>
 
 * Function Mask & Value:
@@ -132,7 +132,7 @@ Note that these are bitwise AND/bitwise OR.
 
 
 <p align="center">
-<img src="/resources/Tutorial/Tutorial_BF_FM_settings.jpg" height="300" title="Tutorial_BF_FM_settings">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_FM_settings.jpg" height="300" title="Tutorial_BF_FM_settings">
 </p>
 
 * Symbols Encoding
@@ -144,7 +144,7 @@ The corresponding encoding base is automatically displayed based on the number o
 * Delay Between attemps: This is the delay between each frame you send. I put 50ms for example. Minimum value is 100ms for a regular PandwaRF, 0ms for a PandwaRF Rogue Pro.
 
 <p align="center">
-<img src="/resources/Tutorial/Tutorial_BF_Symbols_settings.jpg" height="300" title="Tutorial_BF_Symbols_settings">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_Symbols_settings.jpg" height="300" title="Tutorial_BF_Symbols_settings">
 </p>
 
 
@@ -152,7 +152,7 @@ The corresponding encoding base is automatically displayed based on the number o
 * Press "Start Brute Force Attack" button. The Attack status shall display the Brute Force progress.  
 
 <p align="center">
-<img src="/resources/Tutorial/Tutorial_BF_Attack_running.png" height="512" title="Tutorial_BF_Attack_running">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_Attack_running.png" height="512" title="Tutorial_BF_Attack_running">
 </p>
 
 * This is now really important to test your signal and adjust parameters such as *Delay between attempts* or *Frame Repetition*

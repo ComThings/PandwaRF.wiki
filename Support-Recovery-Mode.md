@@ -20,7 +20,7 @@ If your PandwaRF LEDs keep blinking without any possibility to connect, even aft
 * In nRF Connect Android app, press Scan.
 * You shall see a device called **DfuTarg**
 * Connect to device **DfuTarg**
-* Click on the DFU button <img src="/resources/DFU_icon_2.jpg" width="48"> on the top right of the screen
+* Click on the DFU button <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/DFU_icon_2.jpg" width="48"> on the top right of the screen
 * Choose "Distribution packet (ZIP)"
 * Select the PandwaRF BLE Nordic zip file you have downloaded
 * Nordic FW update shall begin...
