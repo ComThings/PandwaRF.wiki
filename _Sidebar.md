@@ -38,7 +38,7 @@
 * [[BLE Parameters | Android-Fragment-BLE-Parameters]]
 
 **Marauder Android Application**
-* [[Config | Android-Marauder-Fragment-Config]]
+* [[Capture Configuration | Android-Marauder-Fragment-Config]]
 * [[Captured Data| Android-Marauder-Fragment-Captured-Data]]
 
 **iOS Application**
