@@ -4,7 +4,7 @@ The following information applies to all variants of PandwaRF Marauder (Basic, S
 
 ![f](https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Config.png)
 
-**Note on Marauder memory usage:**
+# Marauder memory usage
 
 The Marauder records data in slots of 1 second. Each 1s capture consume one slot, whatever the sampling rate is. If Marauder detects a transmission of more than 1s, it will keep storing data in memory slots for as long as the transmission lasts. Eg. for a 3s transmission, 3 slots will be consumed.
 
