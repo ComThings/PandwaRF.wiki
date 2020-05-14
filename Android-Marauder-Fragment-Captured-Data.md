@@ -6,7 +6,7 @@ This page is where you have information about every captured slot like data/time
 
 # Terms used in this page
 
-- **Capture**: 1s of RF data captured at a given time. Usually contains one press of a key fob. Captures are saved on sectors.
+- **Capture**: 1 second of RF data captured at a given time. Usually contains one press of a key fob. Captures are saved on sectors.
 
 - **Sector**: the memory area where one capture is stored. Marauder contains 256 or 512 sectors depending on variant.
 
