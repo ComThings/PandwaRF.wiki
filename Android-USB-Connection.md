@@ -27,7 +27,7 @@ If you decide to connect PandwaRF to Android using a USB cable, you need a **Mic
 
 Do not try to assemble 2 normal USB cables as in [#77](https://github.com/ComThings/PandwaRF/issues/77). The result is highly uncertain.
 
-[[/resources/PandwaRF_USB_OTG_Male_Male_cable.jpg| alt=PandwaRF_USB_OTG_Male_Male_cable.jpg]]
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_USB_OTG_Male_Male_cable.jpg| alt=PandwaRF_USB_OTG_Male_Male_cable.jpg]]
 
 Note also that the PandwaRF Android app can connect either to :
 * PandwaRF. This is the prefered device as it gives access to all features: RX/TX/BF/SpecAn/DRM

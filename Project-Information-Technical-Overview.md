@@ -5,7 +5,7 @@ PandwaRF is composed of 2 elements:
 
 # PandwaRF HW dongle
 
-[[/resources/PandwaRF_Big_Legend.jpg | alt=Pandwa_RF_Big_Legend.jpg]]
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Big_Legend.jpg | alt=Pandwa_RF_Big_Legend.jpg]]
 
 
 The PandwaRF dongle contains:

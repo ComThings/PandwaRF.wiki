@@ -9,7 +9,7 @@ The CC1111 FW will be lost, and **you will not be able to reflash CC1111** as we
 # Debug connectors
 
 
-[[/resources/PandwaRF_RevE_CONN3_4.jpg|alt=PandwaRF_RevE_CONN3_4]]
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_RevE_CONN3_4.jpg|alt=PandwaRF_RevE_CONN3_4]]
 
 
 # CC1111 RF Transceiver
@@ -54,7 +54,7 @@ PandwaRF nRF51822 can be programmed using either:
 * [nRF51 DK single-board development kit](http://www.nordicsemi.com/eng/Products/Bluetooth-low-energy/nRF51822#nrf51sdk). The nRF51 DK board supports programming and debugging of external boards. To debug an external 
 board, connect to the Debug out (P19) connector with a 10 pin cable. 
 
-[[/resources/nRF51_DK_debugging_external_boards.jpg|alt=n_RF51_DK_debugging_external_boards]]
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/nRF51_DK_debugging_external_boards.jpg|alt=n_RF51_DK_debugging_external_boards]]
 Source: [nRF51 Development Kit User Guide v1.1](http://infocenter.nordicsemi.com/pdf/nRF51_DK_UG_v1.1.pdf)
 
 We have a preference for the nRF51 DK option, as it allows you to also write code for the nRF51822 embedded on this DK, for an unbeatable price (about 50€).
@@ -105,6 +105,6 @@ The nRF51822 FW is composed of:
 * SoftDevice (Bluetooth LE stack)
 * PandwaRF FW
 
-[[/resources/Nordic_FW_memory_regions.jpg|alt=Nordic FW memory regions]]
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/Nordic_FW_memory_regions.jpg|alt=Nordic FW memory regions]]
 
 So take care to flash also a bootloader and a SoftDevice (S110 v8.0.0), otherwise PandwaRF won't start.

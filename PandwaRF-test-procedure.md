@@ -4,7 +4,7 @@ You just received your PandwaRF and want to check if everything is working as ex
 * [Install the PandwaRF application](https://play.google.com/store/apps/details?id=com.comthings.pandwarf&hl=fr) and launch it
 * Go to the **Settings** menu. You should see **Enable Dev Mode** in the **Feature** category:
 
-[[/resources/PandwaRF_Test_Enable_Dev_Mode.png|alt=PandwaRF Test Enable Dev Mode]]
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Test_Enable_Dev_Mode.png|alt=PandwaRF Test Enable Dev Mode]]
 
 * Click on **Enable Dev Mode**. This will give you access to Self-test status, performance measurement, LED checks, etc.
 
@@ -12,7 +12,7 @@ You just received your PandwaRF and want to check if everything is working as ex
 * The app will automatically start scanning for PandwaRF devices nearby
 * You should see your device in the scan list, with the MAC address, the model version (PandwaRF/Rogue Pro), and the RSSI level
 
-[[/resources/PandwaRF_Test_Scanning.png|alt=PandwaRF Test Scanning]]
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Test_Scanning.png|alt=PandwaRF Test Scanning]]
 
 * If you have multiple PandwaRF, they will all appear in the list
 
@@ -21,12 +21,12 @@ _==> If success, continue to next test_
 # Test 2: Connecting
 * Click on the device (leave the **Connect & refresh cache** checked and **AutoConnect** unchecked)
 * The app should display _Connecting..._, then immediately after _Ready_
-[[/resources/PandwaRF_Test_Connecting.png|alt=PandwaRF Test Connecting]]
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Test_Connecting.png|alt=PandwaRF Test Connecting]]
 
 If the Status remains on _Connected_, press **Disconnect** and retry connection
 * Once device is _Ready_, the Bus Service page is displayed. This page will summarize some useful information
 
-[[/resources/PandwaRF_Test_BUS_Service.png|alt=PandwaRF Test Bus Service]]
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Test_BUS_Service.png|alt=PandwaRF Test Bus Service]]
 
 You should see the PandwaRF MAC address and the Nordic and CC1111 FW versions
 
@@ -35,7 +35,7 @@ _==> If success, continue to next test_
 # Test 3: Self Test
 * Go to the **Self Test** in **Dev Mode** section
 
-[[/resources/PandwaRF_Test_Power_On_Self_Test.png|alt=PandwaRF Test Power On Self Test]]
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Test_Power_On_Self_Test.png|alt=PandwaRF Test Power On Self Test]]
 
 * Is there any test marked as FAILED (in red)?
 Everything should be PASS. Whitelist mode or Whitelist bypass mode might be Disabled, this is OK 
@@ -48,7 +48,7 @@ _==> If success, continue to next test_
 * Press **Read all**. All the RF registers should be displayed, with their current value.
 * If you have a timeout, then something is wrong
 
-[[/resources/PandwaRF_Test_CC1111_Registers.png|alt=PandwaRF Test CC1111 Registers]]
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Test_CC1111_Registers.png|alt=PandwaRF Test CC1111 Registers]]
 
 _==> If success, continue to next test_
 
@@ -66,7 +66,7 @@ _==> If success, continue to next test_
 * The number of packets sent and received should increase. If there are less received packets than transmitted packets, it is OK, don't worry.
 
 The important point in this test is to verify that the BLE link is OK in both directions.  
-[[/resources/PandwaRF_Test_BLE_Perf.png|alt=PandwaRF Test BLE Perf]]
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Test_BLE_Perf.png|alt=PandwaRF Test BLE Perf]]
 
 **Don't forget to disable loopback mode when you have finished with BLE throughput measurement**
 
@@ -76,7 +76,7 @@ _==> If success, continue to next test_
 * Go to **Bus Service Extended** page
 * Check all the LEDs are working by clicking on each ON/OFF button
 
-[[/resources/PandwaRF_Test_Bus_Service_extended.png|alt=PandwaRF Test Bus Service extended]]
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Test_Bus_Service_extended.png|alt=PandwaRF Test Bus Service extended]]
 
 _==> If success, continue to next test_
 
@@ -87,7 +87,7 @@ _==> If success, continue to next test_
 * You should see some peaks on the Spectrum Analyzer graph.
 * If there is no visible signal on the graph, check the Amplifier Mode: it should be Off, or with RX amplifiers ON. If RF amplifiers are set to TX, this is probably why you don't see anything. Change them to **Turn on RX amplifiers always**.
 
-[[/resources/PandwaRF_Test_Specan.png|alt=PandwaRF Test Spectrum Analyzer]]
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Test_Specan.png|alt=PandwaRF Test Spectrum Analyzer]]
   
 _==> If success, continue to next test_
 

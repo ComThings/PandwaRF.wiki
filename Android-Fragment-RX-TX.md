@@ -2,7 +2,7 @@ This tab is used to:
 * capture data from your PandwaRF
 * transmit data to your PandwaRF
 
-[[/resources/PandwaRF_Android_RX_TX_1.png|alt=PandwaRF_Android_RX_TX_1]]
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Android_RX_TX_1.png|alt=PandwaRF_Android_RX_TX_1]]
 
 # Parameters that need to be set up before use
 * **Frequency** in Hz: the range is [300000000, 928000000] Hz

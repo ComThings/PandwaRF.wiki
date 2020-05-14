@@ -2,7 +2,7 @@ Once connected to your PandwaRF Marauder (same procedure as for a regular Pandwa
 
 The following information applies to all variants of PandwaRF Marauder (Basic, Standard & Ultimate), but some fields may change (number of available slots, number of frequency bands, etc...).
 
-![f](resources/Marauder_Android_Config.png)
+![f](https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Config.png)
 
 **Note on Marauder memory usage:**
 

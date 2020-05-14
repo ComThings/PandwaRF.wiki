@@ -4,7 +4,7 @@ PandwaRF embeds the [[Duktape | https://duktape.org/]] JavaScript engine.
 It is running on the Android host, in our PandwaRF Android application. 
 You can access it using a dedicated page.
 
-[[/resources/PandwaRF_Android_JavaScript.png|alt=PandwaRF_Android_JavaScript]]
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Android_JavaScript.png|alt=PandwaRF_Android_JavaScript]]
 
 I emphasize again that JS engine runs on the host, you need to understand this to correctly use this feature.
 Running on the host means:

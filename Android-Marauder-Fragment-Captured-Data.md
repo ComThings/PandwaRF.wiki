@@ -36,7 +36,7 @@ This page is where you have information about every captured slot like data/time
 
 When you connect to your Marauder and want to have an insight on what captures have been made, jump to *Captured Data page*.
 
-![dd](resources/Marauder_Android_Data_Capture_No_Captured_Data.png)
+![dd](https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Data_Capture_No_Captured_Data.png)
 
 Press **Fetch captures** button to start downloading a short summary of Marauder memory content. This will not download the full Marauder memory, which can be quite long (from few seconds to few minutes), but will only display the following information:
 
@@ -48,19 +48,19 @@ Press **Fetch captures** button to start downloading a short summary of Marauder
 
 **Note**: If you want to automatically fetch memory status upon BLE connection, enable the *Auto fetch* option from *Settings* menu.
 
-![dd](resources/Marauder_Android_Data_Capture_Sector_Info_Fetch_Dialog.png)
+![dd](https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Data_Capture_Sector_Info_Fetch_Dialog.png)
 
 Press **Restart** to start fetching data from sector 0. If a fetch was made previously and there are already some sectors displayed in the app, the **Resume** button will be enabled to allow user to not re-download all data from zero.
 
 Note: you can always choose to restart the full download from 0 without loosing any data, the transfer will only be a few seconds longer.
 
-![dd](resources/Marauder_Android_Data_Capture_Sector_Info_Fetching.png)
+![dd](https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Data_Capture_Sector_Info_Fetching.png)
 
 According to your phone model (all models have different BLE performances) and number of sector used, fetching a memory summary from Marauder shall not last more than 60s.
 
 In the example below, we have fetched the summary of 20 sectors in about 5s (Nexus 5X, Android 8.1.0).
 
-![dd](resources/Marauder_Android_Data_Capture_Data_Fetch.png)
+![dd](https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Data_Capture_Data_Fetch.png)
 
 You can scroll through all captured sectors to find the one of interest to you.
 
@@ -80,7 +80,7 @@ There are 2 options to retrieve sector data:
 
 To display more details about a specific sector, just expand the sector with the ▼.
 
-![dd](resources/Marauder_Android_Data_Capture_Sector_Data_Not_Downloaded.png)
+![dd](https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Data_Capture_Sector_Data_Not_Downloaded.png)
 
 Detailed sector information contains:
 
@@ -122,7 +122,7 @@ When testing sector data, it is recommended to replay once and check if there is
 
 Once you have found a sector of interest and replayed the data successfully, you can download the complete sector data from Marauder to the app by pressing the **Download** button.
 
-![dd](resources/Marauder_Android_Data_Capture_Sector_Data_Downloading.png)
+![dd](https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Data_Capture_Sector_Data_Downloading.png)
 
 Once sector data has been downloaded:
 
@@ -134,7 +134,7 @@ Once sector data has been downloaded:
 
 **Note**: you can also save data from all sectors at the same time by pressing **Save captures** button at the top of the screen.
 
-![dd](resources/Marauder_Android_Data_Capture_Sector_Data_Downloaded.png)
+![dd](https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Data_Capture_Sector_Data_Downloaded.png)
 
 # Download all sectors data
 
@@ -148,7 +148,7 @@ At any time you can choose to save information from all sectors at the same time
 
 Once a sector data has been downloaded (either globally with **Download data** or individually with **Download**), the **Show data** button is enabled and you can view the resulting JSON file in a text viewer.
 
-![dd](resources/Marauder_Android_Data_Capture_Sector_Data_JSON.png)
+![dd](https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Data_Capture_Sector_Data_JSON.png)
 
 Once a data has been viewed once, the icon is displayed in the sector status bar to remind the user this sector data has already been viewed. This is to ease sector triage and classification.
 
@@ -160,22 +160,22 @@ After sector analysis, user can decide to remove a sector that contain useless d
 
 Usually, sectors with few amount of data (less than 50 bytes) are garbage from previous transmissions or false detection that can be removed.
 
-![dd](resources/Marauder_Android_Data_Capture_Sector_Data_Erase_Dialog.png)
+![dd](https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Data_Capture_Sector_Data_Erase_Dialog.png)
 
 Removing a sector make it available for storing data in a subsequent capture.
 
 **Note**: you have the option to hide empty sectors from the **Settings **menu. Uncheck *Show empty sectors* if you want to hide empty sectors.
 
-![dd](resources/Marauder_Android_Data_Capture_Sector_Erased.png)
+![dd](https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Data_Capture_Sector_Erased.png)
 
 # Triage and classification
 
 Each time you perform an action on a sector for the first time, an icon is displayed in the sector status bar
 
-![dd](resources/Marauder_Android_Data_Sector_Status_Bar.png)
+![dd](https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Data_Sector_Status_Bar.png)
 
-- ![dd](resources/Marauder_Android_Data_Sector_Status_Bar_Play.png) : Capture has been played at least once
-- ![dd](resources/Marauder_Android_Data_Sector_Status_Bar_Play_10x.png) : Capture has been played in 10x repeat mode at least once
-- ![dd](resources/Marauder_Android_Data_Sector_Status_Bar_Download_Done.png) : Capture data has been downloaded to phone
-- ![dd](resources/Marauder_Android_Data_Sector_Status_Bar_Saved.png) : Capture data has been saved to file
-- ![dd](resources/Marauder_Android_Data_Sector_Status_Bar_Viewed.png) : Capture JSON data has been viewed at least once
+- ![dd](https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Data_Sector_Status_Bar_Play.png) : Capture has been played at least once
+- ![dd](https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Data_Sector_Status_Bar_Play_10x.png) : Capture has been played in 10x repeat mode at least once
+- ![dd](https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Data_Sector_Status_Bar_Download_Done.png) : Capture data has been downloaded to phone
+- ![dd](https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Data_Sector_Status_Bar_Saved.png) : Capture data has been saved to file
+- ![dd](https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Data_Sector_Status_Bar_Viewed.png) : Capture JSON data has been viewed at least once
