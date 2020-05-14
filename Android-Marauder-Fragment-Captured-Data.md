@@ -96,7 +96,7 @@ Detailed sector information contains:
 
   - Compressed: data was captured and stored compressed
 
-- Data rate: data rate is computed automatically once data is downloaded (cf. Download sector data)
+- Data rate: data rate is computed automatically once data is downloaded (Cf. [Download single sector data](#download-single-sector-data))
 
 - Power amplifier usage
 
@@ -108,7 +108,7 @@ A set of actions to perform on this sector data is now available:
 
 - **Replay 10x**:  Send the same sector data 10 times, in case capture was too short
 
-- **Erase sector**: Erase a sector from Marauder memory (Cf. Erase sector data)
+- **Erase sector**: Erase a sector from Marauder memory. Cf. [Erase sector data](#erase-sector-data)
 
 - **Download**: Transfer sector data from Marauder to app
 
@@ -152,7 +152,9 @@ Once a sector data has been downloaded (either globally with **Download data** o
 
 Once a data has been viewed once, the icon is displayed in the sector status bar to remind the user this sector data has already been viewed. This is to ease sector triage and classification.
 
-Cf. Triage and classification
+Cf. [Triage and classification](#triage-and-classification)
+
+
 
 # Erase sector data
 
