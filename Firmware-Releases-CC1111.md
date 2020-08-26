@@ -2,6 +2,39 @@ Note: It may happen that we ship new PandwaRF with more recent FW versions than 
 In the Android app, if you notice you have a "**Current** CC1111 FW Version" higher than "**Last** CC1111 FW Version", don't panic, there is no issue and no need to downgrade manually your PandwaRF. If needed your PandwaRF will be automatically upgraded during next FW OTA campaign.
 
 # CC1111 FW releases
+## 1.2.0 - 382c928e8-dirty - 18 Aug 2020 - New shipping version, deployed over OTA
+### Marauder
+* Send frequency detected by FreqFinder to host once Rx started
+* Add new command to configure the FreqFinder frequencies
+* Fix FreqFinder RSSI break threshold
+* Fix scanning bug within the first call of the function: perform a SIDLE command before starting the scan
+* integrate MarauderFreqFinder to the application state machine
+* Add MarauderFreqFinderScan function: scan 2 fixed frequencies (315/433)
+* FreqFinder before Rx: go to MAC_STATE_FREQFINDER_BEFORE_RX_PREP state only when the frequency = 0
+* FreqFinder optimization: break round 2 when detecting a decreasing RSSI value
+* FreqFinder: Add freqfinder fast version: stop first round's scanning as soon as a frequency is found
+* Add FreqFinder before RX: Scan and set the frequency before entering RX mode to receive data
+* FreqFinder: Fix scanning bug due to the insufficient RSSI waiting time when entering RX mode
+* FreqFinder: Fix frequency calculation bug by casting to char
+* FreqFinder: Blink during Freq Finder before RX
+* FreqFinder Fix: read PKTSTATUS register value to verify carrier sense
+
+### Rogue
+* Jamming: add delay between jamming channel spacing: make the noise evenly distributed over the frequency band
+* Add new DRM implementation                     
+* Freq Scan: fix false freq found detection
+
+### All variants
+* Fix TX/BF/Jam after specan: Re-enable the charge pump calibration after a SPECAN
+* Fix return codes for Rf process functions
+* Update setFreq() function to validate when frequency range limits is correct
+* Fix LED green blinking with BLINK_ALIVE flag
+* Make UART interrupt priority greater than RF interrupt priority
+* Define respPayload globally for appReturnTxFifoStatus function
+* Apply more robust verification for RfCat header bytes received on UART
+
+Yes I know, this release is dirty, will fix this in next one.
+
 ## 1.1.15 - fd2900f50 - 29 Nov 2019 - New shipping version, deployed over OTA
 ### Marauder
 * fix: send RF data detected CMD_NIC_RECV_CAPTURE_STARTED to UART without DMA
