@@ -11,6 +11,16 @@ If you still can't update Nordic BLE FW, please pay attention to bonding warning
 Please also have a look at [Nordic FW update issue](https://github.com/ComThings/PandwaRF/wiki/Android-Fragment-FW-Update#nordic-fw-update-issue), it may solve a FW update issue.
 Please fill a defect or send us a log if anything fails.
 
+## 0.12.0 - a2cc5fe65 - 18 Aug 2020 - New shipping version, deployed over OTA
+### Rogue
+* Add support for DeBruijn byte encoding
+
+### PandwaRF
+* Fuel Gauge: adapt fuel gauge to support Rev F2 boards (500mAh battery) 
+* Fix sleep_mode_enter() function [Power OFF by App and Timer OK] 
+* fix RF amplifiers mode not saved into SPI memory
+* SPI memory: fix wrong address used depending on memory IC used
+
 ## 0.11.12 - 7e96e16da - 29 Nov 2019 - New shipping version, deployed over OTA
 ### Rogue
 * SPI: fix wrong address mask used for security registers  
