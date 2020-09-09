@@ -12,7 +12,7 @@ This page is where you have information about every captured slot like data/time
 
 - **Fetch captures**: the action of retrieving captures summary
 
-- **Download (all|sector) data**: the action of retrieving (all|specific sector) captured RF data
+- **Download (all|sector) data**: the action of retrieving (all or specific sector) captured RF data
 
 - **Data rate**: the speed at which target device sends RF data
 
