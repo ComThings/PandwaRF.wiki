@@ -73,6 +73,7 @@
 * [[Software and available applications | Software-and-available-applications]]
 
 **Support**
+* [[User Guides| Support-User-Guides]]
 * [[FAQ | Support-FAQ]]
 * [[Tested Devices | Android-Tested-Devices]]
 * [[Known Issues | Support-Known-Issues]]
