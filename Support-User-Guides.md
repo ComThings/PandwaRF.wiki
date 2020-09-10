@@ -1,0 +1,2 @@
+* [PandwaRF User Guide](https://github.com/ComThings/PandwaRF/raw/master/Guides/PandwaRF_User_Guide.pdf)
+* [PandwaRF Marauder User Guide](https://github.com/ComThings/PandwaRF/raw/master/Guides/PandwaRF_Marauder_User_Guide.pdf)
