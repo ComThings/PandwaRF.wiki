@@ -44,6 +44,16 @@ Setting the frequency can be done using a predefined setting or entering custom 
 
 - **RF Power amplifiers**: PandwaRF Marauder contains internal RX and TX RF amplifiers. Depending on the distance to the target, amplifiers need to be enabled. Choose to enable RX RF power amplifiers as explained in [Android Fragment RF Power Amplifiers](Android-Fragment-RF-Power-Amplifiers). Only RX amplifier will be enabled, which correspond to Power Mode 2
 
+- **Stealth BLE advertising (Ultimate)**: 
+To be even more discreet, Marauder Ultimate includes the possibility to de-activate the Bluetooth Low Energy advertising. This makes the Marauder Ultimate completely invisible to a Bluetooth scan from a smartphone.
+In this mode, the Marauder Ultimate operates with Bluetooth Low Energy advertising is de-activated. So you will not be able to reconnect with the app unless BLE Advertising Stealth mode is disabled.
+Once activated, disabling BLE Advertising Stealth mode can only be disabled with a physical access to the Marauder.
+To disable BLE Advertising Stealth mode:
+•	open the Marauder enclosure
+•	press any button
+•	open the Android application and re-scan.
+
+# Start Marauder
 Once configuration is complete, press Start capture button and Marauder will start RF capture.
 
 You can now disconnect Marauder app from Marauder device:
