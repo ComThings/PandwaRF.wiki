@@ -11,6 +11,36 @@ If you still can't update Nordic BLE FW, please pay attention to bonding warning
 Please also have a look at [Nordic FW update issue](https://github.com/ComThings/PandwaRF/wiki/Android-Fragment-FW-Update#nordic-fw-update-issue), it may solve a FW update issue.
 Please fill a defect or send us a log if anything fails.
 
+## 0.12.3 - cf13c5421 - 15 Sept 2020 - New shipping version, deployed over OTA
+* FW update issue fix: correct Nordic image safety-check
+
+## 0.12.2 - cf13c5421 - 7 Sept 2020 - New shipping version, deployed over OTA
+### Marauder
+* TX: adjust inter-frame delay with duration of RLE compressed frame when it will be un-compressed by CC111
+* reduce packet data size from 250 to 240 bytes
+* SWA: add a delay before CMD_NIC_ENCODING_MODE to allow CC1111 process previous CMD_RF_SET_RXFILTERBW
+* SPI memory: do not save more than 250 bytes from NIC recv message
+* reduce default RF frame capture length from 250 to 240 to comply with max RfCat frame
+* fix delay too short after CC1111 reset for CC1111 to be ready: wait 100ms instead of 10ms
+* update ble_gollum_autonomous_rx_s to version 4 (addition of scanType)
+* TX: fix delay between each UART transmission using incorrect datarate
+* send RfCat RX Filter BW message after after CMD_RF_SEND_CONFIG
+
+### PandwaRF
+* fix Undefined behavior in byteArrayToHexString() due to p_output used as parameter and destination in sprintf()
+
+## 0.12.1 - 8ba9e1e25 - 26 Aug 2020 - New shipping version, deployed over OTA
+### Marauder
+* Set channel filter BW on Start Capture
+* Add MARAUDER_CMD_SET_FREQ_FINDER_SCAN_MODE command to receive FreqFinder scan type parameter from Android
+* Configure FreqFinder before RX
+* Ignore enable and disable USB functions on Marauder builds (GOLLUM_USE_USB not defined on CC1111)
+* Update payload for CMD_FREQFINDER_SET_FREQS to send scan type byte
+* Create version TAG 3 with new byte indicating the scan type for FreqFinder before RX
+
+### PandwaRF
+* SPI memory: fix security register address mask
+
 ## 0.12.0 - a2cc5fe65 - 18 Aug 2020 - New shipping version, deployed over OTA
 ### Rogue
 * Add support for DeBruijn byte encoding
