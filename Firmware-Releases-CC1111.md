@@ -2,6 +2,50 @@ Note: It may happen that we ship new PandwaRF with more recent FW versions than 
 In the Android app, if you notice you have a "**Current** CC1111 FW Version" higher than "**Last** CC1111 FW Version", don't panic, there is no issue and no need to downgrade manually your PandwaRF. If needed your PandwaRF will be automatically upgraded during next FW OTA campaign.
 
 # CC1111 FW releases
+## 1.2.2 - c3aae0af2  - 7Sept 2020
+### Marauder
+* fix local variable rawRssiHolder shadowing outer variable
+
+### All variants
+* RX: fix Automatic frequency calibration not set when going from IDLE to RX
+* fix no TX after Specan due to MCSM0 calibration mode kept to Never
+* TX: limit the number of byte to transmit in NIC XMIT/XMIT_RLE
+* UART: force RX DMA start if UART bytes have already been received when arming the RX DMA
+* Keil: optimize for size for RogueDebugRevD, RogueDebugRevF & RogueUnitTestRevF due to program size exceeded
+* fix mutliple TX blocked due to CTS staying high and TX FIFO never emptied
+* fix wrong calculation of TX FIFO size when R > W
+* TX FIFO status: move temporary payload array from global to local
+* Always enable enable UART0 RX once for all on startup
+* use txdata_noDma instead of appReturn to avoid using potentially corrupted uart0.OUTapp & uart0.OUTcmd
+* fix detected datarate sent in big endian in ack of CMD_NIC_STOP_DATARATE_DETECTION
+* Minor fixes on marauderfreqFinderBandScan() function
+* do not clear UART U0CSR.RX_BYTE to avoid potential overflow caused by RTS asserted
+* MAJOR fix: Disable UART RX interrupt (URX0IE = 0) until main loop process the message
+* UART: always clear UART buffer after uart0 struct for main loop is filled
+* RLE: switch UART buffer if more than PKTLEN in RLE encoded buffer
+* do not use DMA to send RfCat UART ACK message to Nordic
+* if UART msg length is too big, start a DMA, but mark the message as garbage to throw it away
+* fix end of NIC XMIT response with UART TX FIFO status being corrupted with next UART transmission
+* TX FIFO status: fix local variable respPayload shadowing outer variable
+
+## 1.2.1 - 382c928e8-dirty - 26 Aug 2020
+### Rogue
+* USB: use different VID/PID for Rogue
+
+### Marauder
+* Clear freqFinder.rfFreqBase array at the beginning of every Marauder Start Capture
+* Update processMsgSetFreqFinderFreqs() function to enable FreqFinder band scanning
+* Minor fixes and refactors
+* Update number of bands to scan to 2 (max currently supported)
+* Update RSSI break threshold to -50 dB on marauderfreqFinderBandScan() function
+* Remove unnecessary channelSpacing parameter from marauderFreqFinderFreqScan() function
+* Organize FreqFinder variables into structures
+* Get rid of unused variables
+* Add CMD_FREQFINDER_SET_FREQS to isCmdValid() function
+
+### All variants
+* Make P2 interrupt handler independent of GOLLUM_USE_USB flag
+
 ## 1.2.0 - 382c928e8-dirty - 18 Aug 2020 - New shipping version, deployed over OTA
 ### Marauder
 * Send frequency detected by FreqFinder to host once Rx started
