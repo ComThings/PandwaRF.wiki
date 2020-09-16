@@ -26,11 +26,12 @@ To start jamming:
 If you want to jam on a single frequency simply uncheck the stop frequency checkbox.
 The data rate sets the bandwidth for the jamming. The higher the data rate the greater the bandwidth is. Here is an example showing a jamming on 434MHz with respectively 20 Kbits/s and 250 Kbits/s data rate.
 
+## Data rate = 20 Kbits/s   
 [[https://github.com/ComThings/PandwaRF/blob/master/resources/Jamming_SDR_Sharp_20K.png|alt=Jamming_SDR_Sharp_20K]]
-Data rate = 20 Kbits/s         
-
+      
+## Data rate = 250 Kbits/s     
 [[https://github.com/ComThings/PandwaRF/blob/master/resources/Jamming_SDR_Sharp_250K.png|alt=Jamming_SDR_Sharp_250K]]
-Data rate = 250 Kbits/s             
+        
 
 
 
