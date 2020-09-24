@@ -4,6 +4,8 @@ If your PandwaRF LEDs keep blinking without any possibility to connect, even aft
 [Provided FW are only for PandwaRF version](https://github.com/ComThings/PandwaRF/tree/master/SW/releases/Nordic)
 , not Rogue or Marauder. 
 
+**Warning**: FW provided above are obsolete and shall not be used. Please send us an email if you need to perform a Nordic FW recovery.
+
 * Flashing a PandwaRF FW on a Rogue or Marauder HW will **revert your device back to a PandwaRF** !
 * If you own a Rogue or Marauder, please contact us before updating the FW.
 * We sometime ship PandwaRF with Nordic FW version more recent than what is currently available for OTA FW update. If you use the recovery procedure to downgrade a PandwaRF, you may have to wait until a new OTA FW update is triggered or we provide latest .hex FW.
@@ -11,18 +13,16 @@ If your PandwaRF LEDs keep blinking without any possibility to connect, even aft
 
 # Preferred Method
 * Download [Nordic Semiconductor nRF Connect for Android](https://play.google.com/store/apps/details?id=no.nordicsemi.android.mcp&hl=fr)
-* Download the [latest PandwaRF BLE Nordic binary (zip file)](https://github.com/ComThings/PandwaRF/tree/master/SW/releases/Nordic)
 * In nRF Connect Android app, press Scan.
 * You shall see your device called **PandwaRF**, **Rogue Pro**, **Marauder Standard**, etc...
 * Connect to the device
 * Click on the DFU button <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/DFU_icon_2.jpg" width="48"> on the top right of the screen
 * Choose "Distribution packet (ZIP)"
-* Select the PandwaRF BLE Nordic zip file you have downloaded
+* Select the PandwaRF BLE Nordic zip file you have downloaded or received from us.
 * Nordic FW update shall begin...
 
 # Alternate Method
 * Download [Nordic Semiconductor nRF Connect for Android](https://play.google.com/store/apps/details?id=no.nordicsemi.android.mcp&hl=fr)
-* Download the [latest PandwaRF BLE Nordic binary (zip file)](https://github.com/ComThings/PandwaRF/tree/master/SW/releases/Nordic)
 * Open the case
 * Press the [SW4 button](Hardware-Architecture#button-position) and keep it pressed
 * While the SW4 button is down, **press and release** the [Reset button](Hardware-Architecture#button-position) **without releasing SW4** 
