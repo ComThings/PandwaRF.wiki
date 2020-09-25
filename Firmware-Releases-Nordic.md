@@ -11,6 +11,10 @@ If you still can't update Nordic BLE FW, please pay attention to bonding warning
 Please also have a look at [Nordic FW update issue](https://github.com/ComThings/PandwaRF/wiki/Android-Fragment-FW-Update#nordic-fw-update-issue), it may solve a FW update issue.
 Please fill a defect or send us a log if anything fails.
 
+## 0.12.4 - 641fb7f15 - 24 Sept 2020 - New shipping version, deployed over OTA
+### Rogue
+* fix autonomous Brute Force not restarting after reset
+
 ## 0.12.3 - cf13c5421 - 15 Sept 2020 - New shipping version, deployed over OTA
 * FW update issue fix: correct Nordic image safety-check
 
