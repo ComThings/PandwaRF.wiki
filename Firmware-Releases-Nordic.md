@@ -15,6 +15,9 @@ Please fill a defect or send us a log if anything fails.
 ### Rogue
 * fix autonomous Brute Force not restarting after reset
 
+### Marauder
+* Allow BLE advertizing disable only for Marauder Ultimate 
+
 ## 0.12.3 - cf13c5421 - 15 Sept 2020 - New shipping version, deployed over OTA
 * FW update issue fix: correct Nordic image safety-check
 
