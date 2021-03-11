@@ -15,7 +15,11 @@ This means a 1s capture at 20000 bits/s will generate twice more data than a 1s 
 
 # Parameters that need to be set up before use
 
-- **Frequency**
+- **Frequency/band**
+Configure the frequency of the target (keyfob, …) to capture.
+Always try to know the center frequency onto which the keyfob is transmitting (!).
+Setting the correct frequency has an impact on RX data quality (of course). The more you know the exact frequency, the more you get a chance to capture the keyfob signal.
+For example 433 MHz is not precise information, you need to know if it is 433.42 MHz, 433.92 MHz, etc...
 
   - You can either:
     - choose one the predefined frequencies (433.92, 868.8, etc...)
@@ -28,10 +32,16 @@ Note on frequency support per variant:
   * supports scanning/recording on 2 frequencies
   * can also be configured to scan a frequency band of 500 KHz bandwidth instead of a single frequency.
 
-Note: when configured to scan 2 frequencies or a band, the Marauder Standard/Ultimate alternatively scans (very fast) the different frequencies. If it detects a signal then Marauder starts recording. So there is a small chance to miss the capture if the data is being transmitted while Marauder is busy scanning another frequency.
+Note: when configured to scan 2 frequencies or a band, the Marauder Standard/Ultimate alternatively scans (very fast) the different frequencies. If it detects a signal then Marauder starts recording. So there is a small chance to **miss the capture** if the data is being transmitted while Marauder is busy scanning another frequency. It is **better to use 2 Marauders**, each of them being locked onto a single frequency, rather than a single Marauder scanning 2 frequencies.
 
 Note: You can measure the exact frequency by using the Spectrum analyzer available in the PandwaRF, PandwaRF Rogue Pro, or PandwaRF Rogue Gov.
 Setting the frequency can be done using a predefined setting or entering custom value.
+
+Setting the frequency can be done using a predefined setting or entering custom value:
+* You can set a custom frequency value in Hz: the range is [300.000.000, 928.000.000] Hz
+* You can choose one the predefined frequencies (433.92, 868.8, etc...) for frequency #1
+* You can choose one the predefined frequencies (433.92, 868.8, etc...) or none (N/A) for frequency #2
+
 
 
 - **Modulation**: Keyfobs are mostly OOK, but we have also seen PSK or 2-FSK for some keyfobs. 2-FSK, GFSK, MSK, ASK, and OOK modulation formats are supported.
@@ -40,7 +50,7 @@ Setting the frequency can be done using a predefined setting or entering custom 
 
 - **Sampling Rate**: When recording a signal, the Marauder samples the input data at the specified sampling rate. The higher the sampling rate, the more precise the captured data is, but the bigger the memory space used. We recommend using the default value of 30.000 bits/s.
 
-- **RX compression**: if the sampling rate is much higher than data rate of incoming signal, the captured data will contain redundant information and more data bits than required. This additional bits will fill the 1s slot faster than when sampling rate and data rate are the same. Using RX compression can reduce the amount of data to be saved in the 1s slot. Enabling RX compression is only useful when sampling at high sampling rates (more than 10000 bits/s). if you enable RX compression while sampling at the same rate as transmission data rate, PandwaRF will generate more data than without RX frame compression. Recommendation is to **enable RX frame compression when sampling more than 10x times faster than data rate of incoming transmission**.
+- **RX compression**: if the sampling rate is much higher than data rate of incoming signal, the captured data will contain redundant information and more data bits than required. This additional bits will fill the 1s slot faster than when sampling rate and data rate are the same. Using RX compression can reduce the amount of data to be saved in the 1s slot. Enabling RX compression is only useful when sampling at high sampling rates (more than 10000 bits/s). If you enable RX compression while sampling at the same rate as transmission data rate, PandwaRF will generate more data than without RX frame compression. Recommendation is to **enable RX frame compression when sampling more than 10x times faster than data rate of incoming transmission**.
 
 - **RF Power amplifiers**: PandwaRF Marauder contains internal RX and TX RF amplifiers. Depending on the distance to the target, amplifiers need to be enabled. Choose to enable RX RF power amplifiers as explained in [Android Fragment RF Power Amplifiers](Android-Fragment-RF-Power-Amplifiers). Only RX amplifier will be enabled, which correspond to Power Mode 2
 
@@ -48,10 +58,11 @@ Setting the frequency can be done using a predefined setting or entering custom 
 To be even more discreet, Marauder Ultimate includes the possibility to de-activate the Bluetooth Low Energy advertising. This makes the Marauder Ultimate completely invisible to a Bluetooth scan from a smartphone.
 In this mode, the Marauder Ultimate operates with Bluetooth Low Energy advertising is de-activated. So you will not be able to reconnect with the app unless BLE Advertising Stealth mode is disabled.
 Once activated, disabling BLE Advertising Stealth mode can only be disabled with a physical access to the Marauder.
+
 To disable BLE Advertising Stealth mode:
-•	open the Marauder enclosure
-•	press any button
-•	open the Android application and re-scan.
+* open the Marauder enclosure
+* press any button
+* open the Android application and re-scan.
 
 # Start Marauder
 Once configuration is complete, press Start capture button and Marauder will start RF capture.
