@@ -8,8 +8,8 @@ Below are LED states for PandwaRF Big Rev.D (1.04) and later revisions.
 |-----------------|--------|------------|
 | Right |  <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/LED/led_orange_on.png" alt="led_orange_on.png" width="20"> Orange |        USB Charging status  |
 | Right |  <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/LED/led_blue_on.png" alt="led_blue_on.png" width="20"> Blue       | BLE state       |
-| Left  | <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/LED/led_green_on.png" alt="led_green_on.png" width="20"> Green    |  RX/TX      |
-| Left  |  <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/LED/led_red_on.png" alt="led_red_on.png" width="20"> Red          | Error           |
+| Left  | <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/LED/led_green_on.png" alt="led_green_on.png" width="20"> Green    |  RX      |
+| Left  |  <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/LED/led_red_on.png" alt="led_red_on.png" width="20"> Red          | TX/Error           |
 
 ## Detailled LEDs indication states
 
@@ -18,8 +18,8 @@ Below are LED states for PandwaRF Big Rev.D (1.04) and later revisions.
 | Eye   | LED id | Color                                                                                            | Pin       | Used for        | Pin    | Used for   |
 | Right | 2      | <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/LED/led_orange_on.png" alt="led_orange_on.png" width="20"> Orange | 2         | Charging status | P1_3   | USB        |
 | Right | 4      | <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/LED/led_blue_on.png" alt="led_blue_on.png" width="20"> Blue       | 8         | BLE state       | P1_0   | -          |
-| Left  | 1      | <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/LED/led_green_on.png" alt="led_green_on.png" width="20"> Green    | 1         | -               | P1_2   | RX/TX      |
-| Left  | 3      | <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/LED/led_red_on.png" alt="led_red_on.png" width="20"> Red          | 0         | Error           | P1_1   | Error      |
+| Left  | 1      | <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/LED/led_green_on.png" alt="led_green_on.png" width="20"> Green    | 1         | -               | P1_2   | RX      |
+| Left  | 3      | <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/LED/led_red_on.png" alt="led_red_on.png" width="20"> Red          | 0         | Error           | P1_1   | TX      |
 
 ------------------------------------------------------------------------
 
