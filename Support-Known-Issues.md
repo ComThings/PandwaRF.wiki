@@ -1,3 +1,7 @@
+# BLE connection issues
+
+If you experiment some BLE connection issues, please check the wiki page: [BLE connection issues tips](https://github.com/ComThings/PandwaRF/wiki/BLE-connection-issues-tips)
+
 # Unexpected disconnect
 
 After selecting the PandwaRF in the Scan screen, if it shows a Connected and shortly after a Disconnected message, please try to clear your phone Bluetooth device cache.
