@@ -12,10 +12,19 @@
 
 Note: End Freq = Start Freq + (Number of channels * Increment)
 
+## Highest RSSI selection
+When SpecAn is started, it will automatically select the frequency with the highest RSSI value (Received signal strength indication).
+No need to setup the frequency manually, it is done for you on-the-fly while RF band is scanned. Each highest RSSI peak detected also updates the frequency in the other pages (RX/TX, Brute Force, De Bruijn, etc…) and you can directly receive or transmit on this frequency.
 
+Clicking on the graph will disable automatic highest RSSI selection, allowing you to set the frequency manually.
+
+## Automatic frequency finder
+The PandwaRF Rogue also has an automatic frequency finder integrated into the spectrum analyser.
+When “Auto frequency finder” is enabled in the SpecAn page, the graph will automatically detect the frequency used and switch to the band (315/433/868/915, …) with highest RF activity.
+This is very useful when you want to quickly find the frequency used by your remote.
 
 ## Spectrum Analyzer in BLE mode
-[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Specan_BLE.png|alt=PandwaRF Spectrum Analyzer BLE mode]]
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Specan_BLE.png" width="400">
 
 BLE has a limited bandwidth so some constraints are set:
 * the number of channels is fixed to 52 to optimize BLE bandwidth
@@ -23,10 +32,17 @@ BLE has a limited bandwidth so some constraints are set:
 
 
 ## Spectrum Analyzer in USB mode
-[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Specan_USB.png|alt=PandwaRF Spectrum Analyzer USB mode]]
+If you connect to your PandwaRF using an USB OTG cable, you will notice that the SpecAn refresh rate is much higher than in Bluetooth.
+
+While connected in BLE, we have observed (depending on your phone) an average of 10 packets / second, with 52 points per packet.
+In USB the measurement rate can go up to 25 packets per second, with up to 200 points per packet.
+
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Specan_USB.png" width="400">
 
 Since USB has a much higher thoughput rate than BLE, the number of channels can be adjusted from 10 to 200.
 The Packet interval is also reduced to 0 ms.
+
+
 
 ## Troubleshooting
 ### SpecAn graph is empty
