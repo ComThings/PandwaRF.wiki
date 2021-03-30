@@ -6,6 +6,8 @@ So when you connect to PandwaRF, these errors are downloaded onto your phone.
 
 When this happens, you are asked if you would like to send the errors to us so we can fix them.
 
-[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Android_BLE_errors_detected.png|alt=PandwaRF_Android_BLE_errors_detected]]
+<p align="center">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Android_BLE_errors_detected.png" width="500" title="PandwaRF_Android_BLE_errors_detected">
+</p>
 
 You are kindly required to comply :-)
