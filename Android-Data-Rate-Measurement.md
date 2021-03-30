@@ -9,7 +9,7 @@ In the RX/TX tab:
 
 Note: PandwaRF uses a fixed internal sampling rate of 100 KBits/s. You cannot change this.
 
-[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Android_Data_Rate_Meas_Start.png|alt=PandwaRF_Android_Data_Rate_Meas_Start]]
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Android_Data_Rate_Meas_Start.png" width="400">
 
 # Result of the data rate measurement
 
@@ -18,7 +18,7 @@ Note: PandwaRF uses a fixed internal sampling rate of 100 KBits/s. You cannot ch
 * Data rate will slowly converge to whatever the data rate of your device is, in our case: 1554 Bits/s
 * Note: no RX data will be sent by PandwaRF when doing a Data rate measurement. PandwaRF measures the data rate internally and only sends the results to the Smartphone.
 
-[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Android_Data_Rate_Meas_End.png|alt=PandwaRF_Android_Data_Rate_Meas_End]]
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Android_Data_Rate_Meas_End.png" width="400">
 
 You can now use this optimized data rate as a basis for capturing RF data for your device.
 Of course you can always use a higher data rate, but it will use more bandwidth of the BLE link.
