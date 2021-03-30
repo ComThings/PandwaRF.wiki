@@ -28,9 +28,10 @@ Please note that all the above is also explained in URH user guide and [Youtube 
       * Put the device on **RTL-SDR**, or any other SDR you have plugged in.  
       * Enter the frequency in the right field and *Start* Spectrum Analyzer.
 
-- You should see a frequency peak ![as shown 
-there](/resources/Tutorial/Tutorial_BF_SpectrumAnalyzer.jpg)
-
+- You should see a frequency peak 
+<p align="center">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_SpectrumAnalyzer.jpg">
+</p>
 - Click on the center of the signal detected. When this is done, you can quit the Spectrum Analyzer.
 
 ## B) Record signal
@@ -45,16 +46,20 @@ Now you have to interpret what you have just recorded.
 ## C) Interpret signal
 
 In the *Interpretation* tab, the captured signal looks like:
-![One frame after pressing *Disarm* Button](/resources/Tutorial/Tutorial_BF_OnePressUnlock.jpg)
+<p align="center">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_OnePressUnlock.jpg" title="One frame after pressing *Disarm* Button">
+</p>
 
 - The first step is to choose your *modulation* (ASK, FSK or PSK). Generally signals are ASK encoded. Then, you have to find the **Bit Length**. To easily find it, you can change the *Signal View* to *Demodulated*. This will change the display of your signal. According to the following picture, measure your **Bit Length**. Be careful ! You have to be accurate, or your interpretation of the data will be wrong. You have to take the shortest (time meaning) peak.
 
-![Measure of peak](/resources/Tutorial/Tutorial_BF_DataMeasure.jpg)
-
+<p align="center">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_DataMeasure.jpg" title="Measure of peak">
+</p>
 - You can now go into the *Analysis* tab. Choose how you want to see your data (hex is useful quite often). 
 
-![View as hex](/resources/Tutorial/Tutorial_BF_AnalysisArmDisarm.jpg)
-
+<p align="center">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Tutorial/Tutorial_BF_AnalysisArmDisarm.jpg" title="View as hex">
+</p>
 As shown, it can be interesting to *Mark difference in protocol* (checkbox on left) between two set of captured data and find the **function** part (you can select your *Message reference* by right clicking on one bit of the frame). 
 
 In this picture, you can note that the difference between the **Disarm** and **Arm** buttons _seems to be_ on symbols [22-23].
