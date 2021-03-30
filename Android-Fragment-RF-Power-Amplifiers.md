@@ -4,7 +4,7 @@ PandwaRF has integrated RX and TX amplifiers.
 
 You can enable/disable them using the RF Power Amplifiers tab from the Android app.
 
-[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Android_RF_Power.png|alt=PandwaRF_Android_RF_Power]]
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Android_RF_Power.png" width="400">
 
 | Constant                                 | Value | Usage                                                         |
 |------------------------------------------|-------|---------------------------------------------------------------|
