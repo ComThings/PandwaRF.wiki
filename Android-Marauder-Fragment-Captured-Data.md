@@ -36,7 +36,9 @@ This page is where you have information about every captured slot like data/time
 
 When you connect to your Marauder and want to have an insight on what captures have been made, jump to *Captured Data page*.
 
-![dd](https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Data_Capture_No_Captured_Data.png)
+<p align="center">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Data_Capture_No_Captured_Data.png" width="500" title="Marauder_Android_Data_Capture_No_Captured_Data">
+</p>
 
 Press **Fetch captures** button to start downloading a short summary of Marauder memory content. This will not download the full Marauder memory, which can be quite long (from few seconds to few minutes), but will only display the following information:
 
@@ -48,19 +50,25 @@ Press **Fetch captures** button to start downloading a short summary of Marauder
 
 **Note**: If you want to automatically fetch memory status upon BLE connection, enable the *Auto fetch* option from *Settings* menu.
 
-![dd](https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Data_Capture_Sector_Info_Fetch_Dialog.png)
+<p align="center">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Data_Capture_Sector_Info_Fetch_Dialog.png" width="500" title="Marauder_Android_Data_Capture_Sector_Info_Fetch_Dialog">
+</p>
 
 Press **Restart** to start fetching data from sector 0. If a fetch was made previously and there are already some sectors displayed in the app, the **Resume** button will be enabled to allow user to not re-download all data from zero.
 
 Note: you can always choose to restart the full download from 0 without loosing any data, the transfer will only be a few seconds longer.
 
-![dd](https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Data_Capture_Sector_Info_Fetching.png)
+<p align="center">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Data_Capture_Sector_Info_Fetching.png" width="500" title="Marauder_Android_Data_Capture_Sector_Info_Fetching">
+</p>
 
 According to your phone model (all models have different BLE performances) and number of sector used, fetching a memory summary from Marauder shall not last more than 60s.
 
 In the example below, we have fetched the summary of 20 sectors in about 5s (Nexus 5X, Android 8.1.0).
 
-![dd](https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Data_Capture_Data_Fetch.png)
+<p align="center">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Data_Capture_Data_Fetch.png" width="500" title="Marauder_Android_Data_Capture_Data_Fetch">
+</p>
 
 You can scroll through all captured sectors to find the one of interest to you.
 
@@ -80,7 +88,9 @@ There are 2 options to retrieve sector data:
 
 To display more details about a specific sector, just expand the sector with the ▼.
 
-![dd](https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Data_Capture_Sector_Data_Not_Downloaded.png)
+<p align="center">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Data_Capture_Sector_Data_Not_Downloaded.png" width="500" title="Marauder_Android_Data_Capture_Sector_Data_Not_Downloaded">
+</p>
 
 Detailed sector information contains:
 
@@ -122,7 +132,9 @@ When testing sector data, it is recommended to replay once and check if there is
 
 Once you have found a sector of interest and replayed the data successfully, you can download the complete sector data from Marauder to the app by pressing the **Download** button.
 
-![dd](https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Data_Capture_Sector_Data_Downloading.png)
+<p align="center">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Data_Capture_Sector_Data_Downloading.png" width="500" title="Marauder_Android_Data_Capture_Sector_Data_Downloading">
+</p>
 
 Once sector data has been downloaded:
 
@@ -134,7 +146,9 @@ Once sector data has been downloaded:
 
 **Note**: you can also save data from all sectors at the same time by pressing **Save captures** button at the top of the screen.
 
-![dd](https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Data_Capture_Sector_Data_Downloaded.png)
+<p align="center">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Data_Capture_Sector_Data_Downloaded.png" width="500" title="Marauder_Android_Data_Capture_Sector_Data_Downloaded">
+</p>
 
 # Download all sectors data
 
@@ -148,7 +162,9 @@ At any time you can choose to save information from all sectors at the same time
 
 Once a sector data has been downloaded (either globally with **Download data** or individually with **Download**), the **Show data** button is enabled and you can view the resulting JSON file in a text viewer.
 
-![dd](https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Data_Capture_Sector_Data_JSON.png)
+<p align="center">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Data_Capture_Sector_Data_JSON.png" width="500" title="Marauder_Android_Data_Capture_Sector_Data_JSON">
+</p>
 
 Once a data has been viewed once, the icon is displayed in the sector status bar to remind the user this sector data has already been viewed. This is to ease sector triage and classification.
 
@@ -162,13 +178,17 @@ After sector analysis, user can decide to remove a sector that contain useless d
 
 Usually, sectors with few amount of data (less than 50 bytes) are garbage from previous transmissions or false detection that can be removed.
 
-![dd](https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Data_Capture_Sector_Data_Erase_Dialog.png)
+<p align="center">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Data_Capture_Sector_Data_Erase_Dialog.png" width="500" title="Marauder_Android_Data_Capture_Sector_Data_Erase_Dialog">
+</p>
 
 Removing a sector make it available for storing data in a subsequent capture.
 
 **Note**: you have the option to hide empty sectors from the **Settings **menu. Uncheck *Show empty sectors* if you want to hide empty sectors.
 
-![dd](https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Data_Capture_Sector_Erased.png)
+<p align="center">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Marauder_Android_Data_Capture_Sector_Erased.png" width="500" title="Marauder_Android_Data_Capture_Sector_Erased">
+</p>
 
 # Triage and classification
 
