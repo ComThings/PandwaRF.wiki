@@ -10,8 +10,10 @@ Quick...
 
 Closing my eyes...
 
-[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Android_CC1111_RF_registers.png|alt=PandwaRF_Android_CC1111_RF_registers]]
 
+<p align="center">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Android_CC1111_RF_registers.png" width="500" title="PandwaRF_Android_CC1111_RF_registers">
+</p>
 
 Still here ? Ok you started it. I warned you.
 
