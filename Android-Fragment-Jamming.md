@@ -2,7 +2,9 @@ PandwaRF Rogue Gov includes a jamming feature, configured by the smartphone.
 Any signal on a given frequency will be jammed and the target receiver will be blinded, forbidding the target message to reach its receiver.
 Note: the RF output power is limited, and cannot compete with high power dedicated RF jammers.
 
-[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Android_Jamming.png|alt=PandwaRF_Android_Jamming]]
+<p align="center">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Android_Jamming.png" title="PandwaRF_Android_Jamming">
+</p>
 
 It is strongly recommended to test the effective range of jamming a device before attacking a real target, since jamming performance may vary with frequency, position of PandwaRF vs target remote control vs target receiver, etc.
 The jamming feature allows to jam between two frequencies in order to make all receivers installed in place deaf for the frequency band.
@@ -27,11 +29,15 @@ If you want to jam on a single frequency simply uncheck the stop frequency check
 The data rate sets the bandwidth for the jamming. The higher the data rate the greater the bandwidth is. Here is an example showing a jamming on 434MHz with respectively 20 Kbits/s and 250 Kbits/s data rate.
 
 ## Data rate = 20 Kbits/s   
-[[https://github.com/ComThings/PandwaRF/blob/master/resources/Jamming_SDR_Sharp_20K.png|alt=Jamming_SDR_Sharp_20K]]
+<p align="center">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Jamming_SDR_Sharp_20K.png" width="600" title="Jamming_SDR_Sharp_20K">
+</p>
+
       
 ## Data rate = 250 Kbits/s     
-[[https://github.com/ComThings/PandwaRF/blob/master/resources/Jamming_SDR_Sharp_250K.png|alt=Jamming_SDR_Sharp_250K]]
-        
+<p align="center">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Jamming_SDR_Sharp_250K.png" width="600" title="Jamming_SDR_Sharp_250K">
+</p>        
 
 
 
