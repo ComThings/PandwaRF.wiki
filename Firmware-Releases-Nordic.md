@@ -11,6 +11,41 @@ If you still can't update Nordic BLE FW, please pay attention to bonding warning
 Please also have a look at [Nordic FW update issue](https://github.com/ComThings/PandwaRF/wiki/Android-Fragment-FW-Update#nordic-fw-update-issue), it may solve a FW update issue.
 Please fill a defect or send us a log if anything fails.
 
+## 0.12.6 - 2fc9aa5ae - 17 June 2021 - New shipping version, deployed over OTA
+### Rogue
+* Increase the duration of Advertising Fast to ensure better connectivity during short periods          
+* Fix of UART HW flow control after FW update                                                           
+* Store/Load the USB settings in memory after power off/reset                                                         
+
+### Marauder
+* Update message version to V6 for MarauderReadStatusInfo                                                         
+* Increase the duration of Advertising Fast to ensure better connectivity during short periods                    
+* Fix of UART HW flow control after FW update                                                                                                                                                                                           
+
+### PandwaRF
+* Increase the duration of Advertising Fast to ensure better connectivity during short periods          
+* Fix of UART HW flow control after FW update                                                           
+* Store/Load the USB settings in memory after power off/reset      
+
+## 0.12.5 - 6ebc81a25 - 20 May 2021 - New shipping version
+### Rogue
+* Advertising name not updated to default when reset using android app (Reset using empty name)         
+* Advertising name reset to default mapped to PB 4 on RogueGov variant. Removed from PB 3               
+* Bug Fix: Erasing default configuration before performing the initial configuration                    
+* Bug fix: Using correct parameters to configure button long press in default mode                      
+
+### Marauder
+* Advertising name not updated to default when reset using android app (Reset using empty name)                                                       
+* Bug Fix: Erasing default configuration before performing the initial configuration                                                                  
+* Bug fix: Using correct parameters to configure button long press in default mode                                                                    
+* Proper handling of numPagesIn variable                                                                                                              
+* Add new field 'Number of pages in sector' in android message for each sector info                                                                   
+* Handle last sector page number correctly to prevent overwrite of data                                                                               
+* Prevent unnecessary sector allocation, overwrite to store last page of previous capture, inc number of captures only when valid sector found        
+* Decrement number of captures each time a sector is erased else the number of captures increases beyond valid value                                  
+* Fix bug with Marauder Read Status Info                                                                                                              
+* Reconfiguring button 4 for Exit Stealth. Removing any other functionality with button 4                                                             
+
 ## 0.12.4 - 641fb7f15 - 24 Sept 2020 - New shipping version, deployed over OTA
 ### Rogue
 * fix autonomous Brute Force not restarting after reset
