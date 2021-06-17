@@ -2,6 +2,28 @@ Note: It may happen that we ship new PandwaRF with more recent FW versions than 
 In the Android app, if you notice you have a "**Current** CC1111 FW Version" higher than "**Last** CC1111 FW Version", don't panic, there is no issue and no need to downgrade manually your PandwaRF. If needed your PandwaRF will be automatically upgraded during next FW OTA campaign.
 
 # CC1111 FW releases
+## 1.3.1 - 7db6a9ea3 - 17 June 2021
+### Rogue
+* Add check of calculated data rate and retry if value below expectations                          
+* Tweaks to DRM algorithm for improved accuracy                                                    
+* Fixed issue with FreqFinder. Reset data rate to default before FreqFinder/SpecAn                 
+
+### All variants
+* Fix issue of CC1111 reset seen during TX when connected via USB 
+
+## 1.3.0 - bbe656133 - 20 May 2021
+### Rogue
+* Add support for the reverse brute force feature
+
+### Marauder
+* BugFix: NIC message order, Send NIC_RECV_CAPTURE_STARTED before NIC_RECV                                                                                                                                       
+
+### All variants
+* Bug Fix: Data greater than 250 bytes were sent to Nordic causing an error                                                                                                                                      
+* Add additional check when starting UART TX to prevent indefinite wait time when the TX interrupt flag is not set again
+* Bug Fix, DMA double copy of UART RX data                                                                                                                                                                       
+* CC1111 UART error fix           
+
 ## 1.2.2 - c3aae0af2  - 7 Sept 2020
 ### Marauder
 * fix local variable rawRssiHolder shadowing outer variable
