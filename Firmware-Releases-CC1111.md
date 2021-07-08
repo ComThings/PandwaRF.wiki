@@ -2,6 +2,10 @@ Note: It may happen that we ship new PandwaRF with more recent FW versions than 
 In the Android app, if you notice you have a "**Current** CC1111 FW Version" higher than "**Last** CC1111 FW Version", don't panic, there is no issue and no need to downgrade manually your PandwaRF. If needed your PandwaRF will be automatically upgraded during next FW OTA campaign.
 
 # CC1111 FW releases
+## 1.3.2 - 29746961c - 8 July 2021
+### All variants
+* Fix UART transfer of last two bytes
+
 ## 1.3.1 - 7db6a9ea3 - 17 June 2021
 ### Rogue
 * Add check of calculated data rate and retry if value below expectations                          
