@@ -11,6 +11,10 @@ If you still can't update Nordic BLE FW, please pay attention to bonding warning
 Please also have a look at [Nordic FW update issue](https://github.com/ComThings/PandwaRF/wiki/Android-Fragment-FW-Update#nordic-fw-update-issue), it may solve a FW update issue.
 Please fill a defect or send us a log if anything fails.
 
+## 0.12.7 - e871f8251 - 8 July 2021 - New shipping version, deployed over OTA
+### Marauder
+* Bug Fix: Ensure numPages is initialised to the proper value at the start of each capture     
+
 ## 0.12.6 - 2fc9aa5ae - 17 June 2021 - New shipping version, deployed over OTA
 ### Rogue
 * Increase the duration of Advertising Fast to ensure better connectivity during short periods          
