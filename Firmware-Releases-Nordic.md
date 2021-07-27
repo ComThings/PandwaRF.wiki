@@ -11,6 +11,11 @@ If you still can't update Nordic BLE FW, please pay attention to bonding warning
 Please also have a look at [Nordic FW update issue](https://github.com/ComThings/PandwaRF/wiki/Android-Fragment-FW-Update#nordic-fw-update-issue), it may solve a FW update issue.
 Please fill a defect or send us a log if anything fails.
 
+## 0.12.8 - 19112832c - 27 July 2021 - New shipping version, deployed over OTA
+### Marauder
+* Bug Fix: Ensure that the CC1111 is not shutdown after sector TX when bluetooth is still connected
+* Bug Fix: Remove sending redundant commands for Marauder   
+
 ## 0.12.7 - e871f8251 - 8 July 2021 - New shipping version, deployed over OTA
 ### Marauder
 * Bug Fix: Ensure numPages is initialised to the proper value at the start of each capture     
