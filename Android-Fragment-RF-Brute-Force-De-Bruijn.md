@@ -1,4 +1,4 @@
-The De Bruijn sequence is an algorithm used to efficiently produce every possible code in as few bits as possible. It is very effective against old receivers that contain shift registers. Using the De Bruijn mathematical algorithm, PandwaRF Rogue Gov is able to brute force a 12 bit code in 1.2 s instead of a normal brute forced duration of 8mn.
+The [De Bruijn sequence](https://en.wikipedia.org/wiki/De_Bruijn_sequence) is an algorithm used to efficiently produce every possible code in as few bits as possible. It is very effective against old receivers that contain shift registers. Using the De Bruijn mathematical algorithm, PandwaRF Rogue Gov is able to brute force a 12 bit code in 1.2 s instead of a normal brute forced duration of 8mn.
 Besides classical RF parameters such as frequency, data rate and modulation, the only parameter needed is the length of the codeword to Brute force.
 Old receivers usually use from 8 bit to 12 bit codewords.
 
