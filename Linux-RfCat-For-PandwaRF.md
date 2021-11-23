@@ -1,4 +1,4 @@
-PandwaRF is compatible with the [amazing RfCat](https://bitbucket.org/atlas0fd00m/rfcat).
+PandwaRF is compatible with the [amazing RfCat](https://github.com/atlas0fd00m/rfcat).
 
 But we have forked some time ago, and added new features, such as UART support, specific messages with bandwitdh optimization, power management, etc...
 
