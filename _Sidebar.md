@@ -83,8 +83,9 @@
 * [[Recovery mode| Support-Recovery-Mode]]
 * [[PandwaRF Device Bounty| PandwaRF-Device-Bounty]]
 * [[Product return information| Support-Product-Return-Information]]
-* [Forum](http://pandwarf.boards.net/)
-* [Chat](https://gitter.im/ComThings/Lobby)
+* [Discord Server](https://discord.gg/cN35Z5eyjM)
+* [Forum (legacy)](http://pandwarf.boards.net/)
+* [Chat (legacy)](https://gitter.im/ComThings/Lobby)
 * [[Privacy Policy| Privacy-Policy]]
 * [[Terms & Conditions| Terms-And-Conditions]]
 
