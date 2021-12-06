@@ -10,7 +10,7 @@ We are actively developing new features and fixing some issues.
 * Fixed code support
 * Android USB connection
 * Android API & SDK
-
-# Feature currently under development
 * De Bruijn attack (OpenSesame)
 * Rolling code support
+
+# Feature currently under development
