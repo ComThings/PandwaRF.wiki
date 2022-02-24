@@ -28,9 +28,9 @@ Depending on the phone manufacturer, the way to unpair may vary.
 
 On Samsung:
 
-1.<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/how_to_clear_bonding/samsung_ble_settings_select_bluetooth_device.jpg" width="300" height="600">
-2.<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/how_to_clear_bonding/samsung_ble_settings_click_on_unpair.jpg" width="300" height="600">
-3.<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/how_to_clear_bonding/samsung_ble_settings_confirm_unpair.jpg" width="300" height="600">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/how_to_clear_bonding/samsung_ble_settings_select_bluetooth_device.jpg" width="300" height="600">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/how_to_clear_bonding/samsung_ble_settings_click_on_unpair.jpg" width="300" height="600">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/how_to_clear_bonding/samsung_ble_settings_confirm_unpair.jpg" width="300" height="600">
 
 
 
