@@ -1,13 +1,13 @@
 # How To Clear secure pairing from your Android phone
 
-## Step 1:
+## 1. clear secure pairing between your PandwaRF and your mobile app
 
 To clear secure pairing between your PandwaRF and your mobile app you have to connect your PandwaRF via bluetooth with your mobile phone.
 
 _If you can't connect your PandwaRF with any device via Bluetooth, click on the following link:_ [Whitelist clear procedure
 ](https://github.com/ComThings/PandwaRF/wiki/Android-Pairing-Bonding#whitelist-clear-procedure)
 
-## Step 2:
+## 2. Open Settings
 
 * Open Menu
 
@@ -22,8 +22,8 @@ _If you can't connect your PandwaRF with any device via Bluetooth, click on the 
 <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/how_to_clear_bonding/clear_bonding_step_3.jpg" width="500" height="600">
 
 
-## Step 3:
-Bluetooth settings page is  displayed, now you have to select the PandwaRF to unpair.
+## 3. Unpair your PandwaRF from your mobile phone.
+Bluetooth settings page is displayed, now you have to select the PandwaRF to unpair.
 Depending on the phone manufacturer, the way to unpair may vary.
 
 [On Samsung](#On-Samsung)
