@@ -26,13 +26,19 @@ _If you can't connect your PandwaRF with any device via Bluetooth, click on the 
 Bluetooth settings page is  displayed, now you have to select the PandwaRF to unpair.
 Depending on the phone manufacturer, the way to unpair may vary.
 
-On Samsung:
+[On Samsung](On-Samsung)
+
+[On Motorola](On-Motorola)
+
+<br/><br/><br/>
+#### On Samsung:
 
 <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/how_to_clear_bonding/samsung_ble_settings_select_bluetooth_device.jpg" width="300" height="600">
 <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/how_to_clear_bonding/samsung_ble_settings_click_on_unpair.jpg" width="300" height="600">
 <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/how_to_clear_bonding/samsung_ble_settings_confirm_unpair.jpg" width="300" height="600">
 
-On Motorola:
+<br/><br/><br/>
+#### On Motorola:
 
 <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/how_to_clear_bonding/motorola_ble_settings_open_previous_connected_devices.png" width="300" height="600">
 <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/how_to_clear_bonding/motorola_ble_settings_select_bluetooth_device.png" width="300" height="600">
