@@ -78,7 +78,7 @@
 * [[Tested Devices | Android-Tested-Devices]]
 * [[Known Issues | Support-Known-Issues]]
 * [[BLE connection issues | BLE-connection-issues-tips]]
-* [[How to clear bonding | BLE-how-to-clear-bonding]]
+* [[How to clear bonding | How-To-Clear-bonding]]
 * [[How to report an issue| Support-How-to-report-an-issue]]
 * [[PandwaRF test procedure| PandwaRF-Test-Procedure]]
 * [[Recovery mode| Support-Recovery-Mode]]
