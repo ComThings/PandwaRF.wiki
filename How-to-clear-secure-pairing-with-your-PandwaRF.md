@@ -26,9 +26,9 @@ _If you can't connect your PandwaRF with any device via Bluetooth, click on the 
 Bluetooth settings page is  displayed, now you have to select the PandwaRF to unpair.
 Depending on the phone manufacturer, the way to unpair may vary.
 
-[On Samsung](On-Samsung)
+[On Samsung](#On-Samsung)
 
-[On Motorola](On-Motorola)
+[On Motorola](#On-Motorola)
 
 <br/><br/><br/>
 #### On Samsung:
