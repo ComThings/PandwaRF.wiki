@@ -32,7 +32,9 @@ On Samsung:
 <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/how_to_clear_bonding/samsung_ble_settings_click_on_unpair.jpg" width="300" height="600">
 <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/how_to_clear_bonding/samsung_ble_settings_confirm_unpair.jpg" width="300" height="600">
 
+On Motorola:
 
-
-
-
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/how_to_clear_bonding/motorola_ble_settings_open_previous_connected_devices.png" width="300" height="600">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/how_to_clear_bonding/motorola_ble_settings_select_bluetooth_device.png" width="300" height="600">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/how_to_clear_bonding/motorola_ble_settings_confirm_unpair.png" width="300" height="600">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/how_to_clear_bonding/motorola_ble_settings_click_on_unpair.png" width="300" height="600">
