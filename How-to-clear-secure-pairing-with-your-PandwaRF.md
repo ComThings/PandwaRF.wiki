@@ -19,7 +19,7 @@ _If you can't connect your PandwaRF with any device via Bluetooth, click on the 
 
 * Click on 'Clear secure pairing'
 
-<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/how_to_clear_bonding/clear_bonding_step_3.jpg" width="500" height="600">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/how_to_clear_bonding/clear_bonding_step_3.png" width="500" height="600">
 
 ## 3. Clear secure pairing from your PandwaRF.
 
