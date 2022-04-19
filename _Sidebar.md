@@ -29,6 +29,7 @@
 * [[Dev Mode | Android-Dev-Mode]]
 * [[USB Connection | Android-USB-Connection]]
 * [[Pairing/Bonding | Android-Pairing-Bonding]]
+* [[Keeloq Secure Decrypt | Secure-Decrypt]]
 
 **PandwaRF Android Application (Dev Mode)**
 * [[BLE Perf measurement | Android-Fragment-Ble-Perf]]
