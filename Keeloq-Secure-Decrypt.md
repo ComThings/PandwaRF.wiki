@@ -24,9 +24,11 @@ Here is a tutorial which explain how to configure a Keeloq Secure Decrypt reques
 
 ## Step 5 : Well done, Keeloq decrypt is running, you can check progress of the task from the history.
 
-<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/keeloq_secure_decrypt/seed-history_running-job.jpg" title="Select search options" width="275" height="525">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/keeloq_secure_decrypt/seed-history_running-job.jpg" title="history running" width="275" height="525">
 
 ## Step 6 : Show analysis result:
 
 * Click on 'Open' and check 'outputs' section.
 * You can see generated remotes, you can load it on Rx/Tx page by clicking on 'open', then you can generate rolling codes for this remote.
+
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/keeloq_secure_decrypt/seed-details-outputs.jpg" title="Show result" width="275" height="525">
