@@ -1,0 +1,27 @@
+# Rolling code analysis & generation
+
+You can analyze captured data and generate new rolling codes from the RX/TX page.
+1.	Capture some data (Cf. RX/TX)
+2.	Expand the Analyze section
+3.	Click on Rolling code (server)
+ 
+Android_Rolling_code_analysis_from_RX_TX_page
+Figure 35 Rolling code analysis from RX/TX page
+4.	The Kaiju Analysis page will open
+ 
+Figure 36 Kaiju generated rolling codes
+If rolling code analysis is successful (i.e. The captured data corresponds to a rolling code data AND the brand/model is supported by Kaiju), then information about the captured rolling code will be displayed:
+•	Brand, model of the target device,
+•	Serial number identifying the target device,
+•	Synchronization counter of the captured frame,
+•	Etc.…
+A list of available rolling codes will also be displayed, and ready for transmission.
+Each rolling code corresponds to a synchronization counter, and is only valid once.
+Once transmitted and received by the target, it becomes useless.
+PandwaRF keeps track of rolling code status and indicates to the user which rolling codes have already been transmitted. 
+Ex: a frame has been captured and analyzed. Kaiju indicates the sync counter of this frame is 100 and generates 20 rolling codes frames for sync counters 101 to 120. If the user chooses to transmit rolling code with sync counter 105, then frames with sync counters 101 to 105 will become useless, and marked with status: Used.
+Note: the following parameters depend on your Kaiju quota:
+•	Number of complete analysis of input data: brand, model, SN, Sync, cipher, etc...
+•	Number of blank remotes that can be created	
+•	Number of rolling codes that can be generated. 1 rolling code = 1 key press of a keyfob	
+•	Number of subsequent rolling codes generated after an analysis
