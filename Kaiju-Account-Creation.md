@@ -20,6 +20,6 @@
 7.	Your Kaiju account is now created and linked to the PandwaRF application and to your email.
 
 Your Kaiju account can be used:
-•	Directly from the Android application, using the RX/TX page, or
-•	Directly from your browser using the following link: https://rolling.pandwarf.com/
+* Directly from the Android application, using the RX/TX page, or
+* Directly from your browser using the following link: https://rolling.pandwarf.com/
 The data sent from PandwaRF Android app will be available on Kaiju if you signed-in with the same Google account as in PandwaRF Android App.
