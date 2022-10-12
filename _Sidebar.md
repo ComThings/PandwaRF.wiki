@@ -8,6 +8,7 @@
 
 **PandwaRF Android Application (Normal Mode)**
 * [[Quick Start | Android-Quick-Start]]
+* [[Kaiju account creation | Kaiju-Account-Creation]]
 * [[Navigation | Android-Navigation-Drawer]]
 * [[Navigation on Tablet | Android-Navigation-Drawer-Tablet]]
 * [[Android Permissions | Android-Permissions]]
@@ -15,6 +16,7 @@
 * [[Scan | Android-Fragment-Scan]]
 * [[Bus Service | Android-Fragment-Bus-Service]]
 * [[Rx/Tx | Android-Fragment-RX-TX]]
+* [[Rolling code analysis & generation | Android-Rolling-Code-Analysis-Generation]]
 * [[Rx Data Rate Measurement | Android-Data-Rate-Measurement]]
 * [[Spectrum Analyzer | Android-Fragment-Spectrum-Analyzer]]
 * [[RF Power Amplifiers | Android-Fragment-RF-Power-Amplifiers]]
