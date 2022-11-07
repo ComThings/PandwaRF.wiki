@@ -46,7 +46,7 @@
 **iOS Application**
 * [[Status | iOS-Status]]
 
-** Kaiju **
+**Kaiju**
 * [[Kaiju account creation | Kaiju-Account-Creation]]
 
 **Linux**
