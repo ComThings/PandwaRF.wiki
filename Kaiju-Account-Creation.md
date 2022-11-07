@@ -23,3 +23,10 @@ Your Kaiju account can be used:
 * Directly from the Android application, using the RX/TX page, or
 * Directly from your browser using the following link: https://rolling.pandwarf.com/
 The data sent from PandwaRF Android app will be available on Kaiju if you signed-in with the same Google account as in PandwaRF Android App.
+
+
+# troubleshooting
+
+## Your PandwaRF is already assigned.
+If this dialog is displayed when you connect your PandwaRF please click on 'contact us', we will help you to fix your issue.
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Android_Kaiju_Pandwarf_Already_Assigned.png" width="400">
