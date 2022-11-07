@@ -8,7 +8,6 @@
 
 **PandwaRF Android Application (Normal Mode)**
 * [[Quick Start | Android-Quick-Start]]
-* [[Kaiju account creation | Kaiju-Account-Creation]]
 * [[Navigation | Android-Navigation-Drawer]]
 * [[Navigation on Tablet | Android-Navigation-Drawer-Tablet]]
 * [[Android Permissions | Android-Permissions]]
@@ -46,6 +45,9 @@
 
 **iOS Application**
 * [[Status | iOS-Status]]
+
+** Kaiju **
+* [[Kaiju account creation | Kaiju-Account-Creation]]
 
 **Linux**
 * [[Quick Start | Linux-Quick-Start]]
