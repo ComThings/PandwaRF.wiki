@@ -12,9 +12,11 @@
 * [[Navigation on Tablet | Android-Navigation-Drawer-Tablet]]
 * [[Android Permissions | Android-Permissions]]
 * [[Activity states | Android-Activity-States]]
+* [[Kaiju account creation | Kaiju-Account-Creation]]
 * [[Scan | Android-Fragment-Scan]]
 * [[Bus Service | Android-Fragment-Bus-Service]]
 * [[Rx/Tx | Android-Fragment-RX-TX]]
+* [[Kaiju analysis | Kaiju-Analysis]]
 * [[Rolling code analysis & generation | Android-Rolling-Code-Analysis-Generation]]
 * [[Rx Data Rate Measurement | Android-Data-Rate-Measurement]]
 * [[Spectrum Analyzer | Android-Fragment-Spectrum-Analyzer]]
@@ -45,9 +47,6 @@
 
 **iOS Application**
 * [[Status | iOS-Status]]
-
-**Kaiju**
-* [[Kaiju account creation | Kaiju-Account-Creation]]
 
 **Linux**
 * [[Quick Start | Linux-Quick-Start]]
