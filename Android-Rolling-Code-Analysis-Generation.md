@@ -28,3 +28,26 @@ Note: the following parameters depend on your Kaiju quota:
 * Number of blank remotes that can be created	
 * Number of rolling codes that can be generated. 1 rolling code = 1 key press of a keyfob	
 * Number of subsequent rolling codes generated after an analysis
+
+# Troubleshooting
+
+Possible error message:
+
+`No License found for product xx-xx-xx-xx-xx-xx` -> You must attach/buy a license to your PandwaRF before requesting a Kaiju analysis.
+
+`Monthly Quota {} exceeded` -> You have reached your monthly quota. You can check your quota from the profile page.
+
+`Daily Quota {} exceeded` -> You have reached your daily quota. You can check your quota from the profile page.
+
+`Request body must include rawBitStream XOR rawHexStream` -> You're request is malformed, if you get this error on Android App please contact us.
+
+`samplingRate must be within range [{xxxx}, {yyyy}] bits/s` -> You're request contains a sampling rate too low or too high, please set your sampling rate between the given range.
+
+`rawHexStream must be hexadecimal string ([0-9A-F])` -> You're request contains a hexadecimal payload with unsupported values, please check your payload, contact us if you get this error on Android App.
+
+`rawHexStream must be within range [{}, {}] bytes` -> Your're request contains an hexadecimal payload too small or too big, please check your payload, contact us if you get this error on Android App.
+
+`rawBitStream must be binary string (0 or 1)` -> You're request contains a binary payload with unsupported values, please check your payload, contact us if you get this error on Android App.
+
+
+`rawBitStream must be within range [{}, {}] bits` -> Your're request contains an binary payload too small or too big, please check your payload, contact us if you get this error on Android App.
