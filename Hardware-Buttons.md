@@ -5,11 +5,11 @@ Use a coin or similar tool as shown in the picture below.
 [[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_How_to_open_enclosure.jpg| alt=PandwaRF_How_to_open_enclosure.jpg]]
 
 
-# Button position of PandwaRF V3
+# Button positions on PandwaRF V3
 
 [[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Big_Legend_buttons.jpg| alt=PandwaRF_Big_Legend_buttons.jpg]]
 
-# Button position of PandwaRF V4
+# Button positions on PandwaRF V4
 
 <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Big_buttons_v4.png" width="300">  
 
