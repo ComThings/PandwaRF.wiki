@@ -10,7 +10,8 @@ Use a coin or similar tool as shown in the picture below.
 [[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Big_Legend_buttons.jpg| alt=PandwaRF_Big_Legend_buttons.jpg]]
 
 # Button position of PandwaRF V4
-[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Big_buttons_v4.jpg| alt=PandwaRF_Big_buttons_v4.jpg]]
+
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Big_buttons_v4.png" width="300">  
 
 
 | PandwaRF V3 | PandwaRF V4 | Short press | Long press (>2s)                                                  |
