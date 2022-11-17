@@ -9,13 +9,13 @@ Use a coin or similar tool as shown in the picture below.
 
 [[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Big_Legend_buttons.jpg| alt=PandwaRF_Big_Legend_buttons.jpg]]
 
-| Button | Short press | Long press (>2s)                                                  |
-|--------|-------------|-------------------------------------------------------------------|
-| SW1    |             | Shutdown PandwaRF                                                 |
-| SW2    |             | Whitelist bypass mode                                             |
-| SW3    |             | Factory reset + Whitelist clear procedure                         |
-| SW4    |             |                                                                   |
-| SW5    | Reset       |                                                                   |
+| PandwaRF V3 | PandwaRF V4 | Short press | Long press (>2s)                                                  |
+|-------------|-------------|-------------|-------------------------------------------------------------------|
+| SW1         | Button 3    |             | Shutdown PandwaRF                                                 |
+| SW2         | Button 1    |             | Whitelist bypass mode                                             |
+| SW3         | Button 4    |             | Factory reset + Whitelist clear procedure                         |
+| SW4         | Button 2    |             |                                                                   |
+| SW5         |  ON/OFF     |  Reset      |                                                                   |
 
 
 ## Whitelist bypass mode
