@@ -34,13 +34,13 @@ Use a coin or similar tool as shown in the picture below.
 
 ## Whitelist bypass mode
 Temporarily turn off usage of the whitelist until next connection.
-Pressing SW2 for 2s allows to connect to a phone which is not in whitelist. This is valid for a single connection. 
+Pressing SW2/Button 1 for 2s allows to connect to a phone which is not in whitelist. This is valid for a single connection. 
 To be granted access to PandwaRF permanently, this phone must then bond.
 
 ## Reset to default settings (factory reset)
 To reset PandwaRF HW settings to factory values:
-- Press SW3 for 2s or
-- Press SW3 and press/release SW5 reset at the same time
+- Press SW3/Button 4 for 2s or
+- Press SW3/Button 4 and reset at the same time
 
 Factory reset will: 
 * Delete all bonding information. This allows any phone to connect to PandwaRF.
