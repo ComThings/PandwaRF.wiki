@@ -25,10 +25,10 @@ Use a coin or similar tool as shown in the picture below.
 
 | Buttons   | Short press | Long press (>2s)                                              |
 |-----------|-------------|---------------------------------------------------------------|
-| Button 1  |             | Whitelist bypass mode                                         |
-| Button 2  |             |                                                               |
-| Button 3  |             | Shutdown PandwaRF                                             |
-| Button 4  |             | Factory reset + Whitelist clear procedure                     |
+| Button 1  |             | Shutdown PandwaRF                                             |
+| Button 2  |             | Whitelist bypass mode                                         |
+| Button 3  |             | Factory reset + Whitelist clear procedure                     |
+| Button 4  |             |                                                               |
 | ON/OFF    |    Reset    |                                                               |
 
 
