@@ -18,9 +18,9 @@ To fix this issue you have to **erase all previous bonding information** on both
 The easiest way is to accept to unbond the device when the FW update dialog request you to do it.
 
 You can also do it manually whenever you want:
-* Clear bonding information in PandwaRF app
-  * disconnect the app from PandwaRF
-  * in the app go to BLE Params and Delete all bond information
+* Enable BLE secure pairing in PandwaRF app
+  * connect the app to the pandwaRF
+  * To the top of the app, click on the white shield, a dialog about BLE secure pairing will appears, then click on 'enable'.
 * Execute [Whitelist clear procedure](https://github.com/ComThings/PandwaRF/wiki/Android-Pairing-Bonding#whitelist-clear-procedure) on PandwaRF device
   * [Open the PandwaRF enclosure](https://github.com/ComThings/PandwaRF/wiki/Hardware-Buttons#opening-the-pandwarf-enclosure).
   * press SW3 button for 2s **until red and blue led start blinking**.
@@ -35,6 +35,11 @@ Note: since Nordic release 0.11.12, PandwaRF is able to detect a missing or defe
 #### DFU status stays in "Connecting..."
 * Open the PandwaRF enclosure and reset the board by pressing SW5
 * Reconnect with the app and try Nordic FW update again
+
+### DFU status stays in "Progress 0%..."
+* Enable BLE secure pairing in PandwaRF app
+  * connect the app to the pandwaRF
+  * To the top of the app, click on the white shield, a dialog about BLE secure pairing will appears, then click on 'enable'.
 
 #### Try Nordic FW update with another phone
 There are known issues with Huawei phones, so please try updating with another phone.
