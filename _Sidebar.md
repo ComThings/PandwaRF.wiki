@@ -33,6 +33,7 @@
 * [[USB Connection | Android-USB-Connection]]
 * [[Pairing/Bonding | Android-Pairing-Bonding]]
 * [[Keeloq Secure Decrypt | Keeloq-Secure-Decrypt]]
+* [[Get PandwaRF Gov App | How-get-PandwaRF-Gov-App]]
 
 **PandwaRF Android Application (Dev Mode)**
 * [[BLE Perf measurement | Android-Fragment-Ble-Perf]]
