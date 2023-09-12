@@ -29,7 +29,6 @@ Use a coin or similar tool as shown in the picture below.
 | 2  | Transmit config 2 | Whitelist bypass mode                                   |
 | 3  | Transmit config 3 | Factory reset + Whitelist clear procedure               |
 | 4  | Transmit config 4 | Clear Alternative Advertizing Device name               |
-| ON/OFF    |    Power ON/OFF |
 
 
 ## Whitelist bypass mode
