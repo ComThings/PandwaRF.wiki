@@ -25,11 +25,11 @@ Use a coin or similar tool as shown in the picture below.
 
 | Buttons   | Short press | Long press (>2s)                                              |
 |-----------|-------------|---------------------------------------------------------------|
-| Button 1  | Transmit config 1 | Shutdown PandwaRF                                       |
-| Button 2  | Transmit config 2 | Whitelist bypass mode                                   |
-| Button 3  | Transmit config 3 | Factory reset + Whitelist clear procedure               |
-| Button 4  | Transmit config 4 | Clear Alternative Advertizing Device name               |
-| ON/OFF    |    Power On/OFF |
+| 1  | Transmit config 1 | Shutdown PandwaRF                                       |
+| 2  | Transmit config 2 | Whitelist bypass mode                                   |
+| 3  | Transmit config 3 | Factory reset + Whitelist clear procedure               |
+| 4  | Transmit config 4 | Clear Alternative Advertizing Device name               |
+| ON/OFF    |    Power ON/OFF |
 
 
 ## Whitelist bypass mode
