@@ -11,11 +11,11 @@ Use a coin or similar tool as shown in the picture below.
 
 | Buttons     | Short press | Long press (>2s)                                                  |
 |-------------|-------------|-------------------------------------------------------------------|
-| SW1         |             | Shutdown PandwaRF                                                 |
-| SW2         |             | Whitelist bypass mode                                             |
-| SW3         |             | Factory reset + Whitelist clear procedure                         |
-| SW4         |             |                                                                   |
-| SW5         |    Reset    |                                                                   |
+| SW1         | Transmit config 1 | Shutdown PandwaRF                                           |
+| SW2         | Transmit config 2 | Whitelist bypass mode                                       |
+| SW3         | Transmit config 3 | Factory reset + Whitelist clear procedure                   |
+| SW4         | Transmit config 4 | Clear Alternative Advertizing Device name                   |
+| SW5         |    Reset    | Reset                                                             |
 
 
 # Button positions on PandwaRF V4
@@ -25,11 +25,11 @@ Use a coin or similar tool as shown in the picture below.
 
 | Buttons   | Short press | Long press (>2s)                                              |
 |-----------|-------------|---------------------------------------------------------------|
-| Button 1  |             | Shutdown PandwaRF                                             |
-| Button 2  |             | Whitelist bypass mode                                         |
-| Button 3  |             | Factory reset + Whitelist clear procedure                     |
-| Button 4  |             |                                                               |
-| ON/OFF    |    Reset    |                                                               |
+| Button 1  | Transmit config 1 | Shutdown PandwaRF                                       |
+| Button 2  | Transmit config 2 | Whitelist bypass mode                                   |
+| Button 3  | Transmit config 3 | Factory reset + Whitelist clear procedure               |
+| Button 4  | Transmit config 4 | Clear Alternative Advertizing Device name               |
+| ON/OFF    |    Power On/OFF |
 
 
 ## Whitelist bypass mode
