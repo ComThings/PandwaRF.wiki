@@ -13,7 +13,7 @@ allprojects {
         ...
         maven {
             // Repo Read URL for PandwaRF Gollum Android Lib
-            url "http://mymavenrepo.com/repo/l8uzsKQuWwYGByPmlbZ4/"
+            url "https://mymavenrepo.com/repo/l8uzsKQuWwYGByPmlbZ4/"
         }
     }
 }
