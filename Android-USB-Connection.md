@@ -34,7 +34,7 @@ It's important to note that both ends of the cable do not have the same function
 
 |     Host     	| Adapter connected to host 	|  PandwaRF V3 	| Adapter connected to PandwaRF 	|                                 Comments                                 	|   	|
 |:------------:	|:-------------------------:	|:------------:	|:-----------------------------:	|:------------------------------------------------------------------------:	|---	|
-|  USB Type A  	|     All possible types    	| Micro Type-B 	|       All possible types      	|                                                                          	| ✔ 	|
+|  USB Type A  	|     All possible types    	| Micro Type-B 	|       All possible types      	|                                     -                                    	| ✔ 	|
 | Micro Type-B 	|     All possible types    	| Micro Type-B 	|       All possible types      	| The peripheral end of the cable should be connected to the PandwaRF side 	| ✔ 	|
 |  USB Type-C  	|     All possible types    	| Micro Type-B 	|       All possible types      	| The peripheral end of the cable should be connected to the PandwaRF side 	| ✔ 	|
 
@@ -48,7 +48,15 @@ If you choose to connect the PandwaRF to an Android device using a USB cable, tw
 ![PandwaRF V4 USB Micro Type-B host](https://github.com/ComThings/PandwaRF/blob/master/resources/USB_V4_Micro_host.png)
 
 ## USB connections
-![PandwaRF V4 USB compatibility](https://github.com/ComThings/PandwaRF/blob/master/resources/V4_USB_compatibility.png)
+
+|     Host     	|  Adapter connected to host  	| PandwaRF V4 	| Adapter connected to PandwaRF 	|                                 Comments                                 	|   	|
+|:------------:	|:---------------------------:	|:-----------:	|:-----------------------------:	|:------------------------------------------------------------------------:	|:-:	|
+|  USB Type A  	|      All possible types     	|  USB Type-C 	|       All possible types      	|                                     -                                    	| ✔ 	|
+| Micro Type-B 	|              -              	|  USB Type-C 	|               -               	|                     This cable type is not supported                     	| ✗ 	|
+| Micro Type-B 	|              -              	|  USB Type-C 	|        Type-B to Type-C       	| The peripheral end of the cable should be connected to the PandwaRF side 	| ✔ 	|
+| Micro Type-B 	|       Type A to Type-B      	|  USB Type-C 	|       All possible types      	|                                     -                                    	| ✔ 	|
+| Micro Type-B 	| Any other than those listed 	|  USB Type-C 	|       All possible types      	|                     This cable type is not supported                     	| ✗ 	|
+|  USB Type-C  	|      All possible types     	|  USB Type-C 	|       All possible types      	|                                     -                                    	| ✔ 	|
 
 ##
 Note also that the PandwaRF Android app can connect either to :
