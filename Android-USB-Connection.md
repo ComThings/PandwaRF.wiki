@@ -1,10 +1,9 @@
 We have designed PandwaRF to be connected to an Android smartphone either using Bluetooth Smart or a USB cable.
 
-Connecting in USB gives you more throughput than in BLE connection.
-This is clearly visible in RX capture and Spectrum Analyzer mode.
+Connecting via USB provides higher throughput than a BLE connection, as evident in RX capture and Spectrum Analyzer modes.
 
-But if you connect in USB, you **cannot** access some PandwaRF services that are only available in BLE.
-List of features not available in USB mode:
+However, when connected via USB, access to certain PandwaRF services is restricted, as these services are exclusively available in BLE mode.
+The following is a list of features not accessible in USB mode:
 * Bus Service:
   * Device information
   * Firmware information
@@ -20,15 +19,33 @@ List of features not available in USB mode:
 
 To connect to PandwaRF using USB, your phone needs to have the [USB Host feature](https://en.wikipedia.org/wiki/USB_On-The-Go).
 
-# Micro USB OTG Male-Male cable
-If you decide to connect PandwaRF to Android using a USB cable, you need a **Micro USB OTG Male-Male cable** (provided). Both ends of the cable are not equal:
-* The red end should be connected to the Smartphone
-* The black end is connected to PandwaRF
+# PandwaRF V3
+The PandwaRF V3 contains a **Micro Type-B** port, serving as a peripheral device for both charging and data transfer when connected to a host (such as a PC or Android device).
+If you choose to connect the PandwaRF to Android device using a USB cable, you will require a **Micro USB OTG Male-Male cable** (provided).
+It's important to note that both ends of the cable do not have the same functionality:
+* The red end, designated as the **HOST**, should be connected to the Smartphone.
+* The black end, identified as the **Peripheral Device**, should be connected to the PandwaRF.
 
-Do not try to assemble 2 normal USB cables as in [#77](https://github.com/ComThings/PandwaRF/issues/77). The result is highly uncertain.
 
-[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_USB_OTG_Male_Male_cable.jpg| alt=PandwaRF_USB_OTG_Male_Male_cable.jpg]]
+![PandwaRF_USB_OTG_Male_Male_cable](https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_USB_OTG_Male_Male_cable.jpg)
 
+
+## USB connections
+![PandwaRF V3 USB compatibility](https://github.com/ComThings/PandwaRF/blob/master/resources/V3_USB_compatibility.png)
+
+# PandwaRF V4
+The PandwaRF V4 contains a **USB Type-C** port, serving as a peripheral device for both charging and data transfer when connected to a host.
+If you choose to connect the PandwaRF to an Android device using a USB cable, two solutions are possible depending on your smartphone's port:
+* If your smartphone has a **USB Type-C port**, you only need a cable with two USB Type-C ends (provided).
+* If your smartphone has a **Micro Type-B port**, in this case, you will need a cable with **two Micro Type-B ends** and a **Micro Type-B to USB Type-C adapter**.
+
+
+![PandwaRF V4 USB Micro Type-B host](https://github.com/ComThings/PandwaRF/blob/master/resources/USB_V4_Micro_host.png)
+
+## USB connections
+![PandwaRF V4 USB compatibility](https://github.com/ComThings/PandwaRF/blob/master/resources/V4_USB_compatibility.png)
+
+##
 Note also that the PandwaRF Android app can connect either to :
 * PandwaRF. This is the prefered device as it gives access to all features: RX/TX/BF/SpecAn/DRM
 * [Yard Stick One](http://greatscottgadgets.com/yardstickone/). Limited features: RX/TX
@@ -38,8 +55,8 @@ Note also that the PandwaRF Android app can connect either to :
 
 Last USB status is with:
 * Android App v1.4.21 
-* Firmware Nordic v0.11.1
-* CC1111 v1.1.1
+* Firmware Nordic v0.13.14
+* CC1111 v1.4.14
 
 USB has been tested and works fine with:
 * Motorola MotoE2 on Android 6.0, API 23
