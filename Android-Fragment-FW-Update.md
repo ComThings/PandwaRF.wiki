@@ -10,9 +10,9 @@ Notes:
 
 ## Nordic FW update
 <p>
-<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/FW_update/Nordic/FW_update_setup_1.jpg" width="400" title="PandwaRF Android FW update">
-<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/FW_update/Nordic/FW_update_transmitting_3.jpg" width="400" title="PandwaRF Android FW update">
-<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/FW_update/Nordic/FW_update_completed_4.jpg" width="400" title="PandwaRF Android FW update">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/FW_update/Nordic/FW_update_setup_1.jpg" width="300" title="PandwaRF Android FW update">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/FW_update/Nordic/FW_update_transmitting_3.jpg" width="300" title="PandwaRF Android FW update">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/FW_update/Nordic/FW_update_completed_4.jpg" width="300" title="PandwaRF Android FW update">
 </p>
 
 ## Possible issues and workarounds
