@@ -31,7 +31,12 @@ It's important to note that both ends of the cable do not have the same function
 
 
 ## USB connections
-![PandwaRF V3 USB compatibility](https://github.com/ComThings/PandwaRF/blob/master/resources/V3_USB_compatibility.png)
+
+|     Host     	| Adapter connected to host 	|  PandwaRF V3 	| Adapter connected to PandwaRF 	|                                 Comments                                 	|   	|
+|:------------:	|:-------------------------:	|:------------:	|:-----------------------------:	|:------------------------------------------------------------------------:	|---	|
+|  USB Type A  	|     All possible types    	| Micro Type-B 	|       All possible types      	|                                                                          	| ✔ 	|
+| Micro Type-B 	|     All possible types    	| Micro Type-B 	|       All possible types      	| The peripheral end of the cable should be connected to the PandwaRF side 	| ✔ 	|
+|  USB Type-C  	|     All possible types    	| Micro Type-B 	|       All possible types      	| The peripheral end of the cable should be connected to the PandwaRF side 	| ✔ 	|
 
 # PandwaRF V4
 The PandwaRF V4 contains a **USB Type-C** port, serving as a peripheral device for both charging and data transfer when connected to a host.
