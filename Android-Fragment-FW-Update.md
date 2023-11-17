@@ -8,6 +8,11 @@ Notes:
 <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Android_FW_update.jpg" width="500" title="PandwaRF Android FW update">
 </p>
 
+## Nordic FW update
+<p>
+
+</p>
+
 ## Possible issues and workarounds
 ### Nordic FW update issue
 It can happen that the Nordic FW update fails with message 'Timeout in Nordic FW update' or 'DFU process failed.'
