@@ -5,7 +5,7 @@ Notes:
 * Nordic FW update preferable way for updating is by using this page of the Android Application. Alternatively, Nordic FW update can also be done using the [Support Recovery Mode](https://github.com/ComThings/PandwaRF/wiki/Support-Recovery-Mode) or any other method to update the [Nordic Semiconductor nRF51822](https://www.nordicsemi.com/eng/Products/Bluetooth-low-energy/nRF51822)
 
 <p align="center">
-<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Android_FW_update.jpg" width="500" title="PandwaRF Android FW update">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Android_FW_update.png" width="500" title="PandwaRF Android FW update">
 </p>
 
 ## Possible issues and workarounds
