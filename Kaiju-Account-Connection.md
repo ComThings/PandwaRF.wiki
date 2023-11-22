@@ -1,4 +1,4 @@
-# Kaiju account creation
+# Connect to Kaiju account
 1. On the side menu, click on **Kaiju Account**.
 
 <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Android_Kaiju_Account_Menu.png" width="400"> 
