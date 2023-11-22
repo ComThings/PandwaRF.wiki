@@ -12,7 +12,7 @@
 * [[Navigation on Tablet | Android-Navigation-Drawer-Tablet]]
 * [[Android Permissions | Android-Permissions]]
 * [[Activity states | Android-Activity-States]]
-* [[Kaiju account creation | Kaiju-Account-Creation]]
+* [[Kaiju account creation | Kaiju-Account-Connection]]
 * [[Scan | Android-Fragment-Scan]]
 * [[Bus Service | Android-Fragment-Bus-Service]]
 * [[Rx/Tx | Android-Fragment-RX-TX]]
