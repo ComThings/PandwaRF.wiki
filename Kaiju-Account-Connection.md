@@ -37,7 +37,7 @@ The data sent from PandwaRF Android app will be available on Kaiju if you signed
 4. Open the profile page, you will see a QR code displayed.
 <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Kaiju_website_profile_QR_code_view.png" width="400" height="500">
 
-5. Flash the QR code from the PandwaRF Android Application.
+5. Scan the QR code from the PandwaRF Android Application.
 <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/Android_Kaiju_scan_qrcode_view.jpg" width="300" height="600">
 
 6. Congratulations your PandwaRF Android Application is connected to your Kaiju account.
