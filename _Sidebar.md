@@ -13,7 +13,7 @@
 * [[Android Permissions | Android-Permissions]]
 * [[Activity states | Android-Activity-States]]
 * [[Kaiju account connection | Kaiju-Account-Connection]]
-* [[Kaiju delete account | Kaiju-Account-Deletion]]
+* [[Kaiju delete account | Kaiju-Delete-Account]]
 * [[Scan | Android-Fragment-Scan]]
 * [[Bus Service | Android-Fragment-Bus-Service]]
 * [[Rx/Tx | Android-Fragment-RX-TX]]
