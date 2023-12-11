@@ -1,17 +1,19 @@
 This tab is used to:
-* capture data from your PandwaRF
-* transmit data to your PandwaRF
+* Capture data from your PandwaRF
+* Transmit data via your PandwaRF
 
-<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Android_RX_TX_1.png" width="400">
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Anroid_RXTX.png" width="350">
 
-# Parameters that need to be set up before use
-* **Frequency** in Hz: the range is [300000000, 928000000] Hz
-* **RX Filter BW** in KHz: Receiver Channel Filter Bandwidth: For best performance, the channel filter bandwidth should be selected so that the signal bandwidth occupies at most 80% of the channel filter bandwidth. If RX capture with Auto value gives incorrect results (lot of 0), it probably means that the **Frequency** value is not centered onto the signal you are trying to capture. Solution can be to adjust the **Frequency** or to increase the RX Filter BW (but doing so may capture also some side signals). The range is [54-750 KHz].
-* **Modulation**: 2-FSK, GFSK, MSK, ASK, and OOK modulation formats are supported
-* **Deviation**: When FSK/GFSK modulation is used the DEVIATN register specifies the expected frequency deviation of incoming signal in RX and should be the same as the TX deviation for demodulation to be performed reliably and robustly. 
-* **Data rate**: do not go higher than 10000 Bits/s if you are doing data capture. Remember: it is always better to know the target device data rate. See [[Data Rate Measurement | Android-Data-Rate-Measurement]] for more information.
-* **Repeat**: 0 (no repetition)
-* **Desired Payload**: Indicate how many bytes you want to capture. This is only valid for RX. The capture duration will be : Desired Payload x Data rate seconds. 
+# Parameters to be defined before use
+## Using synchronous mode
+* [RX & TX] **Frequency** in Hz: The range is [300-348]MHz, [391-464]MHz and [782-928]MHz.
+* [RX] **RX filter BW** in KHz [Valid when expert mode is activated]: Receiver Channel Filter Bandwidth : To optimize performance, it's recommended to select a channel filter bandwidth where the signal bandwidth occupies at most 80% of the channel filter bandwidth. If the RX capture with Auto value produces incorrect results (a lot of 0), it likely indicates that the **frequency** value is not centered on the signal you are trying to capture. The solution may involve **adjusting the frequency** or **increasing the RX Filter BW**, though the latter may capture additional side signals. The acceptable range is [54-750 KHz].
+* [RX] **RX RSSI threshold** in dBm: This parameter establishes the target RSSI threshold, allowing data capture when its RSSI surpasses this specified value.
+* [RX & TX] **Modulation**: 2-FSK, 4-FSK, GFSK, MSK, ASK, and OOK modulation formats are supported.
+* [RX & TX] **Deviation** in Hz: In the case of FSK/GFSK modulation, the DEVIATN register specifies the anticipated frequency deviation of the incoming signal in RX. It is crucial for this deviation to match the RX deviation of the incoming signal to ensure reliable and robust demodulation.
+* [RX & TX] **Data rate** in bps: When performing data capture, ensure the data rate does not exceed 10,000 Bits/s. It's crucial to be aware of the target device's data rate for optimal results. For additional information, refer to [[Data Rate Measurement | Android-Data-Rate-Measurement]].
+* [TX] **Repeat**: 0 (no repetition)
+* [RX] **Desired Payload**: Specify the number of bytes you wish to capture. This parameter is only applicable for RX. The capture duration will be : Desired Payload x Data rate seconds. 
   * If value is too low, captured sequence may not be complete. 
   * If value is too high, PandwaRF app will not stop the capture by itself and you will have to stop it manually.
 
@@ -21,24 +23,32 @@ The Desired Payload is only used to indicate to PandwaRF how many bytes to captu
   * In RX mode: you can specifiy the size of the packet that the CC1111 transceiver needs to capture before sending it to Android Application.
   * In TX mode: This indicates how data present in the Data section will be split into smaller chunks and sent to CC1111 for RF transmission. Be aware that there will be some blank data between 2 split chunks.
 
+## Using asynchronous mode (Only for V4)
+* [RX & TX] **Frequency** in Hz: The range is [300-348]MHz, [391-464]MHz and [782-928]MHz.
+* [RX] **RX filter BW** in KHz [Valid when expert mode is activated]: Receiver Channel Filter Bandwidth : To optimize performance, it's recommended to select a channel filter bandwidth where the signal bandwidth occupies at most 80% of the channel filter bandwidth. If the RX capture with Auto value produces incorrect results (a lot of 0), it likely indicates that the **frequency** value is not centered on the signal you are trying to capture. The solution may involve **adjusting the frequency** or **increasing the RX Filter BW**, though the latter may capture additional side signals. The acceptable range is [54-750 KHz].
+* [RX] **RX RSSI threshold** in dBm: This parameter establishes the target RSSI threshold, allowing data capture when its RSSI surpasses this specified value.
+* [RX & TX] **Modulation**: 2-FSK, ASK, and OOK modulation formats are supported.
+* [RX & TX] **Deviation** in Hz: for 2-FSK modulation.
+* [TX] **Repeat**: 0 (no repetition)
+
+When using asynchronous mode for data capture, the data rate will be **automatically determined** and displayed for each capture block.
+
+
 # Capture and transmit data
-* **Sniff**: send capture data order to the PandwaRF dongle, using setup parameters
-* **Xmit**: transmit whatever data is shown below this button, using setup parameters
-* **Clear**: erase RX/TX data buffer (Android side)
-* **Display**: uncheck if you are not interested in viewing the captured data. The most useless parameter of this app.
+* **Capture**: Send a capture data order to the PandwaRF dongle using the specified setup parameters.
+* **Transmit All**: Transmit the data displayed below this button using the specified setup parameters.
+* **Clear**: Erase RX/TX data buffer (Android side)
 
 
+# Details on RF data reception
+It's important to note that every RF data requested for capture by PandwaRF will then be transmitted to the phone using a Bluetooth Smart (BLE) connection. This connection is relatively slow and depends on what smartphone you have (see [[Measuring the throughput of the BLE link between your Android phone and PandwaRF | Android-Fragment-Ble-Perf]]).
 
-# Details on RF data reception (aka RF sniffing)
-It is important to remember that every RF data you request PandwaRF to capture will then travel to the phone using a Bluetooth Smart (BLE) connection. This connection is relatively slow and depends on what smartphone you have (see [[Measuring the throughput of the BLE link between your Android phone and PandwaRF | Android-Fragment-Ble-Perf]]).
-
-So it is important to capture data at a _correct_ rate.
-A _correct_ rate means:
-* not too high as it would be a waste of bandwitdh and might overload the BLE link
-* not too low as it could cause the captured data to be wrong (missing bits due to under-sampling)
+So, capturing data at the correct rate is crucial.
+A correct rate entails balancing it: 
+* Not too high to avoid wasting bandwidth and potentially overloading the BLE link.
+* Not too low to prevent capturing inaccurate data (missing bits due to under-sampling).
 
 To measure the data rate of the RF device you want to sniff, check [[Rx Data Rate Measurement | Android-Data-Rate-Measurement]].
-
 
 
 # Step by step for capturing RF data from a keyfob
