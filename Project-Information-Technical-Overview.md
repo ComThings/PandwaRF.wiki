@@ -4,9 +4,13 @@ PandwaRF is composed of 2 elements:
 
 
 # PandwaRF HW dongle
+## V3
 
 [[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Big_Legend.jpg | alt=Pandwa_RF_Big_Legend.jpg]]
 
+## V4
+
+[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_4A.png | alt=PandwaRF_4A.png]]
 
 The PandwaRF dongle contains:
 * Bluetooth Smart Module ISP130301, based on nRF51.
@@ -17,7 +21,7 @@ The PandwaRF dongle contains:
 * SMA connector.
 * 4 buttons.
 * 4 status LEDs.
-* Debug connectors & GPIOs
+* Debug connectors & GPIOs.
 
 
 # PandwaRF Android app
