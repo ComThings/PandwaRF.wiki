@@ -9,14 +9,14 @@ PandwaRF is composed of 2 elements:
 
 
 The PandwaRF dongle contains:
-* Bluetooth Smart Module ISP130301, based on nRF51
-* CC1111 Low-Power SoC with Sub-1 GHz RF Transceiver
-* 16 Mbit Flash Memory to save custom RF protocols
-* Rechargeable battery powered for stand-alone operation
-* Battery fuel gauge
-* SMA connector
-* 4 buttons
-* 4 Status LEDs
+* Bluetooth Smart Module ISP130301, based on nRF51.
+* CC1111 Low-Power SoC with Sub-1 GHz RF Transceiver.
+* 16/32/64 Mbit Flash Memory to store custom RF protocols based on your model.
+* Rechargeable battery-powered for stand-alone operation.
+* Battery fuel gauge.
+* SMA connector.
+* 4 buttons.
+* 4 status LEDs.
 * Debug connectors & GPIOs
 
 
