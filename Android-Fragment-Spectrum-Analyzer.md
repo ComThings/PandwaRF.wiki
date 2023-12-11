@@ -1,16 +1,18 @@
 # Android Spectrum Analyzer:
 ## Parameters:
-* RSSI: real time RSSI value, in dBm
-* Max RSSI: highest RSSI value observed for the last X measurements, in dBm
-* Avg RSSI: Average RSSI, computed from the last X measurements, in dBm
-* Max Ever RSSI: highest RSSI value observed sinc ebeginning of the capture, in dBm
-* RSSI Auto Scale: if setn RSSI range is automatically computed from min/max RSSI observed. Use this mode in case of very low signals.
-* Start Freq: base frequency, in MHz
-* Number of channels: number of RSSI samples captured, starting at Start Freq
-* Increment: channel spacing (separation between each measure), in Hz.
-* Packet interval: delay between each capture of a full frequency range, in ms. Only used in BLE mode.
+* **RSSI**: Real-time Received Signal Strength Indication (RSSI) value, measured in dBm.
+* **Max RSSI**: The highest observed RSSI value among the last X measurements, expressed in dBm.
+* **Avg RSSI**: Average RSSI, computed from the last X measurements, in dBm
+* **Max Ever RSSI**: highest RSSI value observed sinc ebeginning of the capture, in dBm
+* **RSSI Auto Scale**: When enabled, the RSSI range is automatically computed based on the observed minimum and maximum RSSI values. This mode is recommended for very low signal scenarios.
+* **Auto frequency finder**:  When enabled, the spectrum analyzer is not initiated **until a frequency is detected**. Data corresponding to the detected frequency are then displayed on the view.
+* **Start Freq**: base frequency, in MHz.
+* **Number of channels**: Indicates the count of RSSI samples captured, starting at the specified **Start Freq**
+* **Increment**: Represents the channel spacing, which is the separation between each measurement, measured in Hz.
+* **Packet interval**:  Represents the delay between each capture of the full frequency range, measured in milliseconds. This parameter is applicable only in BLE mode.
 
 Note: End Freq = Start Freq + (Number of channels * Increment)
+
 
 ## Highest RSSI selection
 When SpecAn is started, it will automatically select the frequency with the highest RSSI value (Received signal strength indication).
