@@ -8,7 +8,7 @@ Bluetooth Smart (BLE) to Sub-1 GHz module. PandwaRF can be used to bridge any BL
 [[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_case_closed_external.jpg| alt=PandwaRF_case_closed_external.jpg]]
 
 [PandwaRF](http://pandwarf.com/) ([formerly GollumRF](http://gollumrf.com/news/no-more-gollumrf/)) is an RF analysis tool featuring a sub-1 GHz wireless transceiver controlled by a smartphone or PC.
-Its purpose is to *capture*, *display* & *transmit* RF data very easily.
+Its purpose is to **capture**, **display** & **transmit** RF data very easily.
 It can be connected to an Android smartphone via BLE or USB, and to Linux via USB.
 It's based on the well-known RfCat & Yard Stick One tools with the Texas Instruments CC1111 RF transceiver, but with many new features, making PandwaRF the perfect portable RF analysis tool.
 
