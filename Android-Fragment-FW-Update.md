@@ -9,10 +9,18 @@ Notes:
 </p>
 
 ## Nordic FW update
+
+For Nordic FW update a dedicated page show the progress of the update
+
 <p>
 <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/FW_update/Nordic/FW_update_setup_1.jpg" width="300" title="PandwaRF Android FW update">
 <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/FW_update/Nordic/FW_update_transmitting_3.jpg" width="300" title="PandwaRF Android FW update">
 <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/FW_update/Nordic/FW_update_completed_4.jpg" width="300" title="PandwaRF Android FW update">
+</p>
+
+<p>
+Sometimes the FW update need you to perform an action with the buttons of your PandwaRF.
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/FW_update/Nordic/FW_update_need_user_action_5.jpg" width="300" title="PandwaRF Android FW update">
 </p>
 
 ## Possible issues and workarounds
