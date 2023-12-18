@@ -92,5 +92,14 @@ You need to be out of range of the keyfob receiver (aka car), as you don't want 
 * **Load**: load RX data from Android data storage
 * **Delete all**: erases previously saved RX data from internal storage. Be careful if you want to keep some data...
 
+## Captured data
 
+For sync capture, the whole data is divided according to different criteria:
+* The length of suit of 0 exceed 150ms
+* 2 seconds of latencies between 2 radio signals received
+* Max size of a chunk is reached (512 bytes)
 
+For async capture data is divided when:
+* When a pulse bigger than 20ms is received, that value could be configured from the settings
+* 500ms of latencies between 2 radio signals received
+* Max size of a chunk is reached (sum of received pulses reach 1 second)
