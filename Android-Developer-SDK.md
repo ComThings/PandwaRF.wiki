@@ -35,61 +35,73 @@ dependencies {
 ```
 
 # Using the library
+
+## Permissions
+Your application must be authorized to connect via bluetooth and to scan bluetooth devices, here is the list of permissions to grant before using the library
+```
+ - android.permission.BLUETOOTH_CONNECT
+ - android.permission.BLUETOOTH_SCAN
+```
+
 ## Connection
 All PandwaRF methods are accessible using a singleton instance of GollumDongle class.
 
 ### BLE connection
-#### Register for BLE callbacks
-```
-GollumDongle.getInstance(getActivity()).setBleManagerAppCallbacks(bleManagerCallbacks);
-```
 
+#### Register for BLE callbacks (Connection/Disconnection/... events)
+```
+GollumDongle.getInstance(context).setBleManagerAppCallbacks(bleManagerCallbacks)
+```
 #### BLE scan for PandwaRF devices
 ```
-GollumDongle.getInstance(getActivity()).searchDevice(new ScannerListener() {
-	@Override
-	public void onSignalNewDevice(final ExtendedBluetoothDevice device) {
-...
-          GollumDongle.getInstance(getActivity()).openDevice(device, true, false, bleManagerCallbacks);
-...
-	}
+        GollumDongle.getInstance(context).searchDevice(object : ScannerListener {
+            override fun onSignalNewDevice(bluetoothDevice: ExtendedBluetoothDevice?) {
+                // Here you can check if the detected device is your PandwaRF by checking the address and/or the name.
+            }
 
-	@Override
-	public void onSignalUpdateDevice(ExtendedBluetoothDevice device) {
-	}
+            override fun onSignalUpdateDevice(p0: ExtendedBluetoothDevice?) {
+            }
 
-	@Override
-	public void onSignalEndScan(Exception e) {     
-	}
-});
+            override fun onSignalConnectedDevice(p0: ExtendedBluetoothDevice?) {
+            }
+
+            override fun onSignalEndScan(p0: Boolean, p1: Exception?) {
+            }
+        }, false)
 ```
 
 #### Stop BLE scanning for PandwaRF devices
 ```
-GollumDongle.getInstance(getActivity()).stopSearchDevice();
+GollumDongle.getInstance(context).stopSearchDevice()
 ```
 
 #### Open PandwaRF connection
 ```
-GollumDongle.getInstance(getActivity()).openDevice(device, true, false, bleManagerCallbacks);
+        val bleAddress = "XX:XX:XX:XX:XX:XX"
+        val autoconnect = false
+        val reconnectIfError = true
+        val refreshDeviceCacheBeforeConnect = false
+        val useTxFifoQueue = false
+        val hideBleAddress = false
+        GollumDongle.getInstance(context)
+            .openGollumBleDevice(bleAddress, autoconnect, reconnectIfError, refreshDeviceCacheBeforeConnect, useTxFifoQueue, hideBleAddress)
 ```
 
-#### Close PandwaRF connection
+#### Close PandwaRF BLE connection
 ```
-GollumDongle.getInstance(getActivity()).closeDevice();
+GollumDongle.getInstance(context).closeGollumBleDevice()
 ```
 
 #### Pause PandwaRF connection
 in your activity onPause() method
 ```
-@Override
-protected void onPause() {
+override fun onPause() {
 ...
         // If you want to keep BLE background connection
 	if (!isKeepConnectionInBackgroundEnabled()) {
 		Log.d(TAG, "BLE connection pause, going to background");
                 // Warning: Do not call this if connected in USB
-		GollumDongle.getInstance(getParent()).pause();
+		GollumDongle.getInstance(context).pause()
 	}	
 ...
 ```
@@ -97,13 +109,12 @@ protected void onPause() {
 #### Resume PandwaRF connection
 in your activity onResume() method
 ```
-@Override
-protected void onResume() {
+override fun onResume() {
 ...
         // If you want to resume BLE background connection
 	if (!isKeepConnectionInBackgroundEnabled()) {
-		Log.d(TAG, "Auto reconnect - onResume() - to last BLE mac address");
-		GollumDongle.getInstance(this).reconnect("");
+		Log.d(TAG, "Auto reconnect - onResume() - to last BLE mac address")
+		GollumDongle.getInstance(context).reconnect("")
 	}	
 ...
 ```
@@ -112,7 +123,7 @@ protected void onResume() {
 
 #### Register for USB callbacks
 ```
-GollumDongle.getInstance(getActivity()).setUsbManagerAppCallbacks(usbManagerCallbacks);
+GollumDongle.getInstance(getActivity()).setUsbManagerAppCallbacks(usbManagerCallbacks)
 ```
 
 #### React to USB events
@@ -126,10 +137,10 @@ public void onUsbDeviceDisconnected(String deviceName);
 **Do not call the pause() method if you are connected in USB.**
 ```
 @Override
-protected void onPause() {
+override fun onPause() {
 ...
   // Warning: Do not call pause() if connected in USB
-  //GollumDongle.getInstance(getParent()).pause();
+  //GollumDongle.getInstance(context).pause()
 ...
 ```
 
@@ -137,9 +148,9 @@ protected void onPause() {
 in your activity onDestroy() method
 ```
 @Override
-protected void onDestroy() {
+override fun onDestroy() {
 ...
-   GollumDongle.getInstance(this).destroy();
+   GollumDongle.getInstance(context).destroy()
 ...
 ```
 
@@ -147,74 +158,64 @@ protected void onDestroy() {
 ### Send data
 
 ```
-GollumDongle.getInstance(getActivity()).txSetup(freq, mod, datarate);
+GollumDongle.getInstance(context).txSetup(freq, mod, datarate)
 
 // txSend() takes an ASCII buffer as input
 // 1 byte = 2 hex digits ==> Eg. "0xAB0F" is stored in data[] as [0x41, 0x42, 0x30, 0x46, ...]
 byte[] data = { 0x41, 0x42, 0x30, 0x46, ... };
-GollumDongle.getInstance(getActivity()).txSend(data.getBytes(), data.getBytes().length / 2, true);
+GollumDongle.getInstance(context).txSend(bytesArray, bytesArray.size, true)
 ```
 
 ### Receive data
 
 Receive from background task:
 ```
-GollumDongle.getInstance(getActivity()).rxSetup(freq, mod, drate, frameLength);
+GollumDongle.getInstance(context).rxSetup(freq, mod, drate, frameLength);
 while(true) {
-    byte[] bufferHex = new byte[frameLength];    // Hex buffer : range [0x00 to 0xFF]
-    rx_size = GollumDongle.getInstance(getActivity()).rxListen(bufferHex , frameLength);
+    byte[] bufferHex = ByteArray(frameLength)    // Hex buffer : range [0x00 to 0xFF]
+    val rx_size = GollumDongle.getInstance(context).rxListen(bufferHex , frameLength)
 
     // Convert buffer to ASCII. Since 1 byte is coded in 2 ASCII digits, bufferAsciiStr size = bufferHex size * 2
-    String bufferAsciiStr = Utils.byteArrayToHexString(bufferHex, rx_size);
+    val bufferAsciiStr = Utils.byteArrayToHexString(bufferHex, rx_size)
 
 }
 ```
 
 Receive from UI thread:
 ```
-GollumDongle.getInstance(getActivity()).rxSetup(freq, mod, drate, frameLength, new GollumCallbackGetInteger() {
-    @Override
-    public void done(int result) {
-        Log.d(TAG, "rxSetup finished: " + result);
-
-        while (true) {
-            byte[] bufferHex = new byte[frameLength];    // Local Hex buffer : range [0x00 to 0xFF]
-            rx_size = GollumDongle.getInstance(getActivity()).rxListen(bufferHex, frameLength, new GollumCallbackGetInteger() {
-                @Override
-                public void done(int result) {
-                    Log.d(TAG, "rxListen finished: " + rx_size);
-  
-                }
-            });
+// For capture sync
+GollumDongle.getInstance(context).rxSetup(frequency, modulation, datarate, frameLength, bandwidth, deviation, false) { res, exception ->
+    while (true) {
+        val bufferHex = ByteArray(frameLength)    // Hex buffer : range [0x00 to 0xFF]
+        var rx_size = 0
+        GollumDongle.getInstance(context).rxListen(bufferHex, frameLength) { capturedDataSize, exception ->
+            rx_size = capturedDataSize
         }
     }
-});
+}
 ```
 
 ### Spectrum Analyzer
 ```
 // Set the delay between each RSSI packet
-GollumDongle.getInstance(getActivity()).rfSpecanSetPktDelay(0, progress, new GollumCallbackGetInteger() {
-  @Override
-  public void done(int integer) {
-    Log.d(TAG, "Delay between 2 SpecAn packets set");
-  }
-});
+GollumDongle.getInstance(context).rfSpecanSetPktDelay(0, pktDelayMs) { res, exception ->
+    if (exception == null) {
+        // Success
+    }
+}
 
 ...
 
 // Kick the SpecAn
-GollumDongle.getInstance(getActivity()).rfSpecanStart(0, (int) (basefreqMHz * MHZ_TO_HZ), incHz, specchans, measInterval);
+GollumDongle.getInstance(context).rfSpecanStart(0, startFrequencyHz, incHz, specchans, measInterval)
 
 ...
 
 // Store data (do this from background thread)
 while (true) {
   // Array to store RSSI values
-  byte[] rssi_buffer = new byte[specchans];
-  
-  int numRssiMeas = GollumDongle.getInstance(activity).rfSpecanGetRssi(rssi_buffer, specchans);
-
+  val rssi_buffer = ByteArray(specchans)
+  val numRssiMeas = GollumDongle.getInstance(context).rfSpecanGetRssi(rssi_buffer, specchans)
   // Now display the data...
   ...
 }
@@ -222,47 +223,28 @@ while (true) {
 ...
 
 // Stop the SpecAn
-GollumDongle.getInstance(getActivity()).rfSpecanStop(0, new GollumCallbackGetInteger() {
-  @Override
-  public void done(int integer) {
-    Log.d(TAG, "SpecAn successfully stopped");
-  }
-});
-
+ GollumDongle.getInstance(context).rfSpecanStop(0) { res, exception ->
+    Log.d("SpecAn successfully stopped")
+}
 ```
 
 ### Brute Force
 ```
-GollumDongle.getInstance(getActivity()).rfBruteForceAttackStart(0, 433000000, 5000, 0x30,
-		8, 0, 100,        // CodeWord: 8 bits, starts brute from index 0 to 100
-		5, true, 100,     // repeat each frame 5 times, use Little Endian for transmission, 100ms interframe
-		0x8E, 0xEE, 0x00, 0x00, // Symbols encoding
-		4, "80000000",   // Synchro word
-		new GollumCallbackGetInteger() {
-			@Override
-			public void done(int result) {
-				Log.d(TAG, "Brute Force successfully started");   
-			}
-		});
-
+GollumDongle.getInstance(context).rfBruteForceAttackStart(0, rfSetupParams, bfStartParams) { res, exception ->
+    Log.d("Brute Force successfully started")
+}
 ...
 
 // Get Brute Force status: do this from background thread
-GollumDongle.getInstance(activity).rfBruteForceAttackStatusUpdate(0, new GollumCallbackGetInteger() {
-  @Override
-  public void done(int status) {							
-  		Log.d(TAG, "New Brute force Status update: " + status);    
-    }
-  });   
+GollumDongle.getInstance(activity).rfBruteForceAttackStatusUpdate(0) { status, exception ->
+     Log.d("New Brute force Status update: $status")
+}   
 
 ...
 
-GollumDongle.getInstance(activity).rfBruteForceAttackStop(0, new GollumCallbackGetInteger() {
-	@Override
-	public void done(int result) {
-		Log.d(TAG, "Brute Force finished: " + result);
-	}
-});
+GollumDongle.getInstance(activity).rfBruteForceAttackStop(0) { res, exception ->
+    Log.d(Brute Force finished: $res")
+}
 ```
 
 
