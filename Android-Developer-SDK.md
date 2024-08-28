@@ -184,15 +184,25 @@ while(true) {
 Receive from UI thread:
 ```
 // For capture sync
-GollumDongle.getInstance(context).rxSetup(frequency, modulation, datarate, frameLength, bandwidth, deviation, false) { res, exception ->
-    while (true) {
-        val bufferHex = ByteArray(frameLength)    // Hex buffer : range [0x00 to 0xFF]
-        var rx_size = 0
-        GollumDongle.getInstance(context).rxListen(bufferHex, frameLength) { capturedDataSize, exception ->
-            rx_size = capturedDataSize
+        // set async mode to off (capture sync).
+        GollumDongle.getInstance(applicationContext).writeAsyncMode(Hex.hexStringToByteArray("0"))
+        // set the freq finder rssi threshold + rx rssi threshold, here the matter is the rx rssi
+        // possible values for rx rssi are: [-93, -90, -86, -80, -74, -70, -64]
+        GollumDongle.getInstance(applicationContext).writeRxRssiThreshold(-86, -86)
+        GollumDongle.getInstance(applicationContext).rxSetup(frequency, modulation, datarate, frameLength, 300000, deviation, false) { res, exception ->
+            GlobalScope.launch {
+                withContext(Dispatchers.IO) {
+                    var rx_size = 0 // Hex buffer : range [0x00 to 0xFF]
+                    var bufferHex = ByteArray(frameLength)
+                    while (true) {
+                        rx_size = GollumDongle.getInstance(applicationContext).rxListen(bufferHex, frameLength)
+                        if (rx_size > 0) {
+                            // data received, do something
+                        }
+                    }
+                }
+            }
         }
-    }
-}
 ```
 
 ### Spectrum Analyzer
