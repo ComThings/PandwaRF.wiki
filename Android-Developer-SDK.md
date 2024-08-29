@@ -263,7 +263,7 @@ GollumDongle.getInstance(activity).rfBruteForceAttackStop(0) { res, exception ->
 
 [PandwaRF API documentation can be found here.](https://comthings.github.io/PandwaRF/)
 
-## Check our Sample Android Applications
+## Check our Sample Android Applications (Under maintenance /!\)
 
 [Sample Android Application](https://github.com/ComThings/PandwaRF/tree/master/SW/Android/SampleApps)
 
