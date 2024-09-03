@@ -170,7 +170,8 @@ GollumDongle.getInstance(context).txSend(bytesArray, bytesArray.size, true)
 
 Receive from background task:
 ```
-GollumDongle.getInstance(context).rxSetup(freq, mod, drate, frameLength);
+GollumDongle.getInstance(context).rxSetup(freq, mod, drate, frameLength)
+GollumDongle.getInstance(context).setRxInfiniteMode(0, GollumDongle.getInstance(context).isPandwaRfRogue())
 while(true) {
     byte[] bufferHex = ByteArray(frameLength)    // Hex buffer : range [0x00 to 0xFF]
     val rx_size = GollumDongle.getInstance(context).rxListen(bufferHex , frameLength)
