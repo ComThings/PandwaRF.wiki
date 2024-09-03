@@ -159,7 +159,7 @@ override fun onDestroy() {
 
 ```
 GollumDongle.getInstance(context).txSetup(freq, mod, datarate)
-
+GollumDongle.getInstance(context).setTxInfiniteMode(0,GollumDongle.getInstance(context).isPandwaRfRogue(), 0)
 // txSend() takes an ASCII buffer as input
 // 1 byte = 2 hex digits ==> Eg. "0xAB0F" is stored in data[] as [0x41, 0x42, 0x30, 0x46, ...]
 byte[] data = { 0x41, 0x42, 0x30, 0x46, ... };
