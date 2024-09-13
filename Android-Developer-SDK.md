@@ -193,6 +193,7 @@ Receive from UI thread:
         GollumDongle.getInstance(applicationContext).rxSetup(frequencyHz, modulation, datarate, frameLength, bandwidthHz, deviation, false) { res, exception ->
             GlobalScope.launch {
                 withContext(Dispatchers.IO) {
+                    GollumDongle.getInstance(applicationContext).setRxInfiniteMode(0, GollumDongle.getInstance(context).isPandwaRfRogue)
                     var rx_size = 0 // Hex buffer : range [0x00 to 0xFF]
                     var bufferHex = ByteArray(frameLength)
                     while (true) {
