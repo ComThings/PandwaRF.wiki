@@ -158,6 +158,8 @@ override fun onDestroy() {
 ### Send data
 
 ```
+// You must execute it from a separated thread. /!\ Not from the UI Thread /!\
+
 GollumDongle.getInstance(context).txSetup(freq, mod, datarate, deviation)
 GollumDongle.getInstance(context).setTxInfiniteMode(0,GollumDongle.getInstance(context).isPandwaRfRogue(), 0)
 // txSend() takes an ASCII buffer as input
@@ -168,7 +170,7 @@ GollumDongle.getInstance(context).txSend(bytesArray, bytesArray.size, true)
 
 ### Receive data
 
-Receive from background task:
+Receive from a separated thread:
 ```
 GollumDongle.getInstance(context).rxSetup(freq, mod, drate, frameLength)
 GollumDongle.getInstance(context).setRxInfiniteMode(0, GollumDongle.getInstance(context).isPandwaRfRogue())
