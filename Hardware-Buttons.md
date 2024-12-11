@@ -16,6 +16,7 @@ Use a coin or similar tool as shown in the picture below.
 | SW3         | Transmit config 3 | Factory reset + Whitelist clear procedure                   |
 | SW4         | Transmit config 4 | Clear Alternative Advertizing Device name                   |
 | SW5         |    Reset    | Reset                                                             |
+| SW4 + SW5   |    -        | Recovery Mode                                                     |
 
 
 # Button positions on PandwaRF V4
@@ -29,7 +30,7 @@ Use a coin or similar tool as shown in the picture below.
 | 2  | Transmit config 2 | Whitelist bypass mode                                   |
 | 3  | Transmit config 3 | Factory reset + Whitelist clear procedure               |
 | 4  | Transmit config 4 | Clear Alternative Advertizing Device name               |
-
+| 4 + Toggle Off then On |    -        | Recovery Mode                             |
 
 ## Whitelist bypass mode
 Temporarily turn off usage of the whitelist until next connection.
