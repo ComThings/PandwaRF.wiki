@@ -209,6 +209,12 @@ Receive from UI thread:
         }
 ```
 
+### Stop RX
+
+```
+GollumDongle.getInstance(applicationContext).rxStop();
+```
+
 ### Spectrum Analyzer
 ```
 // Set the delay between each RSSI packet
