@@ -212,7 +212,7 @@ Receive from UI thread:
 ### How to stop radio capture
 
 ```
-// after this call the PandwaRF will will stop capturing data
+// after this call the PandwaRF will stop capturing data
 GollumDongle.getInstance(applicationContext).rxStop();
 ```
 
