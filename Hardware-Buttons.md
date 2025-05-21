@@ -39,8 +39,8 @@ To be granted access to PandwaRF permanently, this phone must then bond.
 
 ## Reset to default settings (factory reset)
 To reset PandwaRF HW settings to factory values:
-- Press SW3/Button 4 for 2s or
-- Press SW3/Button 4 and reset at the same time
+- Press SW3/Button 3 for 2s or
+- Press SW3/Button 3 and reset at the same time
 
 Factory reset will: 
 * Delete all bonding information. This allows any phone to connect to PandwaRF.
