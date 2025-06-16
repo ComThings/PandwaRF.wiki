@@ -6,6 +6,9 @@
 * [[Development Status | Project-Information-Development-Status]]
 * [[Requirements | Project-Information-Requirements]]
 
+**PandwaRF Features**
+* [[Auto Power OFF | Auto Power OFF]]
+
 **PandwaRF Android Application (Normal Mode)**
 * [[Quick Start | Android-Quick-Start]]
 * [[Navigation | Android-Navigation-Drawer]]
