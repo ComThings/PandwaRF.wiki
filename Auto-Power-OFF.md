@@ -1,7 +1,8 @@
 # Overview of Auto Power OFF (APO)
 
 Auto Power OFF (APO) helps conserve energy by automatically turning off the device after a user-defined period (from 3 minutes to 1 day).
-By default, APO is set to 10 minutes.
+
+The APO is set to 10 minutes by the mobile application if the APO value is out of the range [3 min, 1 day].
 
 # Conditions That Automatically Disable APO
 APO is automatically disabled when any of the following conditions are active:
