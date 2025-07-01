@@ -1,53 +1,132 @@
-# Opening the PandwaRF enclosure
-You can access the buttons after opening the PandwaRF enclosure.
-Use a coin or similar tool as shown in the picture below.
+# Buttons Overview
 
-[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_How_to_open_enclosure.jpg| alt=PandwaRF_How_to_open_enclosure.jpg]]
+PandwaRF devices include multiple buttons that perform various functions depending on the model. Button functionality is only active when:
 
+- The device is **not connected** to a host via Bluetooth  
+- Buttons are **enabled in the Android app**
 
-# Button positions on PandwaRF V3
+Pressing a button will cause the **orange LED to blink once**.
 
-[[https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Big_Legend_buttons.jpg| alt=PandwaRF_Big_Legend_buttons.jpg]]
+---
 
-| Buttons     | Short press | Long press (>2s)                                                  |
-|-------------|-------------|-------------------------------------------------------------------|
-| SW1         | Transmit config 1 | Shutdown PandwaRF                                           |
-| SW2         | Transmit config 2 | Whitelist bypass mode                                       |
-| SW3         | Transmit config 3 | Factory reset + Whitelist clear procedure                   |
-| SW4         | Transmit config 4 | Clear Alternative Advertizing Device name                   |
-| SW5         |    Reset    | Reset                                                             |
-| SW4 + SW5   |    -        | Recovery Mode                                                     |
+# I. Buttons Accessibility
 
+## PandwaRF V3
 
-# Button positions on PandwaRF V4
+On V3 models, buttons are **not accessible externally**. To access them, remove the enclosure manually using a flat tool such as a coin:
 
-<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRF_Big_buttons_v4.png" width="300">  
+<img src="https://github.com/ComThings/PandwaRF/raw/master/resources/PandwaRF_How_to_open_enclosure.jpg" alt="PandwaRF_How_to_open_enclosure" width="500" style="display: block; margin: auto;" />
 
+Once opened, you'll find the buttons are part of the PCB. Below are images of different hardware revisions:
 
-| Buttons   | Short press | Long press (>2s)                                              |
-|-----------|-------------|---------------------------------------------------------------|
-| 1  | Transmit config 1 | Shutdown PandwaRF                                       |
-| 2  | Transmit config 2 | Whitelist bypass mode                                   |
-| 3  | Transmit config 3 | Factory reset + Whitelist clear procedure               |
-| 4  | Transmit config 4 | Clear Alternative Advertizing Device name               |
-| 4 + Toggle Off then On |    -        | Recovery Mode                             |
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRFV3_Buttons_revD.png" alt="PandwaRFV3_Buttons_RevD" width="460" style="display: block; margin: auto;" /> <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRFV3_Buttons_revF.png" alt="PandwaRFV3_Buttons_RevF" width="500" style="display: block; margin: auto;" />
 
-## Whitelist bypass mode
-Temporarily turn off usage of the whitelist until next connection.
-Pressing SW2/Button 1 for 2s allows to connect to a phone which is not in whitelist. This is valid for a single connection. 
-To be granted access to PandwaRF permanently, this phone must then bond.
+## PandwaRF V4
 
-## Reset to default settings (factory reset)
-To reset PandwaRF HW settings to factory values:
-- Press SW3/Button 3 for 2s or
-- Press SW3/Button 3 and reset at the same time
+V4 models have externally accessible buttons:
 
-Factory reset will: 
-* Delete all bonding information. This allows any phone to connect to PandwaRF.
-* Disable Auto power off
-* Stop autonomous action (brute force, etc...) (Rogue Pro/Rogue Gov only)
-* Clear Alternative Advertizing Device name (Rogue Gov only)
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRFV4.png" alt="PandwaRF_V4_Rogue_Buttons" width="300" style="display: block; margin: auto;" />
 
+---
 
+# II. Button Functions by Model
 
-  
+## 1. Marauder Basic / Standard
+
+| Button Action        | Short Press                         | Long Press (>2s)                         |
+|----------------------|--------------------------------------|------------------------------------------|
+| Button 1             | Reset Bluetooth advertising to fast | Shutdown                                 |
+| Button 2             | Reset Bluetooth advertising to fast | Whitelist Bypass Mode                    |
+| Button 3             | Reset Bluetooth advertising to fast | Clear bonding & stop RF activity         |
+| Button 4             | Reset Bluetooth advertising to fast | —                                        |
+| Reset Button         | Reset                               | Reset                                    |
+| Button 4 + Reset     | Enter Recovery Mode                 | Enter Recovery Mode                      |
+| Button 1 + 3 + Reset | Factory Reset                       | Factory Reset                            |
+
+## 2. Marauder Ultimate
+
+| Button Action        | Short Press                                         | Long Press (>2s)                         |
+|----------------------|----------------------------------------------------|------------------------------------------|
+| Button 1             | Disable Stealth Mode + Reset advertising to fast   | Shutdown                                 |
+| Button 2             | Disable Stealth Mode + Reset advertising to fast   | Whitelist Bypass Mode                    |
+| Button 3             | Disable Stealth Mode + Reset advertising to fast   | Clear bonding & stop RF activity         |
+| Button 4             | Disable Stealth Mode + Reset advertising to fast   | —                                        |
+| Reset Button         | Reset                                              | Reset                                    |
+| Button 4 + Reset     | Enter Recovery Mode                                | Enter Recovery Mode                      |
+| Button 1 + 3 + Reset | Factory Reset                                      | Factory Reset                            |
+
+## 3. Rogue Pro
+
+| Button Action        | Short Press                                            | Long Press (>2s)                         |
+|----------------------|--------------------------------------------------------|------------------------------------------|
+| Button 1             | Transmit saved config + Reset advertising to fast      | Shutdown                                 |
+| Button 2             | Transmit saved config + Reset advertising to fast      | Whitelist Bypass Mode                    |
+| Button 3             | Transmit saved config + Reset advertising to fast      | Clear bonding & stop RF activity         |
+| Button 4             | Transmit saved config + Reset advertising to fast      | —                                        |
+| Reset Button         | Reset                                                  | Reset                                    |
+| Button 4 + Reset     | Enter Recovery Mode                                    | Enter Recovery Mode                      |
+| Button 1 + 3 + Reset | Factory Reset                                          | Factory Reset                            |
+
+## 4. Rogue Gov
+
+| Button Action        | Short Press                                            | Long Press (>2s)                         |
+|----------------------|--------------------------------------------------------|------------------------------------------|
+| Button 1             | Transmit saved config + Reset advertising to fast      | Shutdown                                 |
+| Button 2             | Transmit saved config + Reset advertising to fast      | Whitelist Bypass Mode                    |
+| Button 3             | Transmit saved config + Reset advertising to fast      | Clear bonding & stop RF activity         |
+| Button 4             | Transmit saved config + Reset advertising to fast      | Clear alternate advertising name         |
+| Reset Button         | Reset                                                  | Reset                                    |
+| Button 4 + Reset     | Enter Recovery Mode                                    | Enter Recovery Mode                      |
+| Button 1 + 3 + Reset | Factory Reset                                          | Factory Reset                            |
+
+---
+
+# III. Functional Descriptions
+
+### 1. Shutdown  
+Long-press **Button 1** to shut down the device and save battery.
+
+### 2. Whitelist Bypass Mode  
+Long-press **Button 2** to temporarily disable the Bluetooth whitelist for one connection. Bonding is required for permanent access.
+
+### 3. Clear Bondings / Stop RF  
+Long-press **Button 3** to clear Bluetooth pairings and stop any ongoing RF activity.
+
+### 4. Clear Alternate Advertising Name *(Rogue Gov only)*  
+Long-press **Button 4** to remove the alternative advertised device name.
+
+### 5. Disable Stealth Mode *(Marauder Ultimate only)*  
+Short-press **any button (1–4)** to disable stealth advertising and restart normal Bluetooth advertising.
+
+### 6. Reset Advertising to Fast  
+Short-press **any button (1–4)** to trigger fast Bluetooth advertising mode.
+
+### 7. Transmit Saved Configuration *(Rogue Pro/Gov only)*  
+Short-press **any button (1–4)** to transmit the pre-configured RF payload mapped to that button.
+
+### 8. Reset  
+Press the **Reset** button (if available) or power-cycle the device via switch to reboot.
+
+### 9. Enter Recovery Mode  
+Press and hold **Button 4**, then reset the device (via Reset button or power switch).  
+Device will stay in Recovery Mode until exited via the Android app or reset again.
+
+### 10. Factory Reset
+
+To perform a factory reset:
+
+1. Hold **Button 1 + Button 3**
+2. Reset the device (via Reset button or power cycle)
+3. Wait until **blue, green, and red LEDs** are ON
+4. Release buttons
+5. Wait for reset to complete (can take several seconds)
+
+**Factory reset actions:**
+
+- Erases all Bluetooth bondings and alternative names  
+- Stops and clears all RF activity  
+- Restores USB wake-up and communication settings  
+- Clears button-to-transmission mappings *(Rogue only)*  
+- Deletes saved captured data *(Marauder only)*  
+- Resets custom battery capacity setting  
+- Resets Auto Power-Off (APO) to default  
