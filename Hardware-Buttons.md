@@ -9,6 +9,18 @@ Pressing a button will cause the **orange LED to blink once**.
 
 ---
 
+# 🔒 Locking Hardware Buttons on PandwaRF
+
+To prevent accidental button presses, **PandwaRF's hardware buttons can be locked**. When locked, pressing any button will **not trigger any action**.
+
+To lock the buttons:
+1. Connect your **PandwaRF** to the **Android application**.
+2. Go to the **Information** page.
+3. In the **Buttons** section, toggle **`HW buttons locked`** to **ON**.
+
+> ⚠️ Once locked, the buttons will remain disabled until you **reboot the PandwaRF** (i.e., power it OFF and ON again).
+---
+
 # I. Buttons Accessibility
 
 ## PandwaRF V3
@@ -19,13 +31,13 @@ On V3 models, buttons are **not accessible externally**. To access them, remove 
 
 Once opened, you'll find the buttons are part of the PCB. Below are images of different hardware revisions:
 
-<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRFV3_Buttons_revD.png" alt="PandwaRFV3_Buttons_RevD" width="460" style="display: block; margin: auto;" /> <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRFV3_Buttons_revF.png" alt="PandwaRFV3_Buttons_RevF" width="500" style="display: block; margin: auto;" />
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRFV3_Buttons_revD.png" alt="PandwaRFV3_Buttons_RevD" width="400" style="display: block; margin: auto;" /> <img src="https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRFV3_Buttons_revF.png" alt="PandwaRFV3_Buttons_RevF" width="430" style="display: block; margin: auto;" />
 
 ## PandwaRF V4
 
 V4 models have externally accessible buttons:
 
-<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRFV4.png" alt="PandwaRF_V4_Rogue_Buttons" width="300" style="display: block; margin: auto;" />
+<img src="https://github.com/ComThings/PandwaRF/blob/master/resources/PandwaRFV4.png" alt="PandwaRF_V4_Rogue_Buttons" width="280" style="display: block; margin: auto;" />
 
 ---
 
