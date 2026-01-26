@@ -11,6 +11,287 @@ If you still can't update Nordic BLE FW, please pay attention to bonding warning
 Please also have a look at [Nordic FW update issue](https://github.com/ComThings/PandwaRF/wiki/Android-Fragment-FW-Update#nordic-fw-update-issue), it may solve a FW update issue.
 Please fill a defect or send us a log if anything fails.
 
+
+## 0.19.0 - 8cb052ea7 - 24 September 2025
+### PandwaRF Big, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2)
+* Fixed DFU failure
+### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: E4,F,F2)
+* Fixed DFU failure
+
+
+## 0.18.0 - 3977e948b - 19 September 2025
+### PandwaRF Big, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2)
+* Fixed CC1111 FW version reporting
+### PandwaRF Marauder Basic (HW: E4,F,F2)
+* Fixed CC1111 FW version reporting
+* Fixed sector download failure with RX compression
+* Fixed status and sector info read failure
+* Fixed RX empty saved sectors
+### PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: E4,F,F2)
+* Fixed CC1111 FW version reporting
+* Fixed sector download failure with RX compression
+* Fixed status and sector info read failure
+* Fixed RX empty saved sectors
+* Support dual-frequency capture in Auto sampling rate mode
+
+
+## 0.17.2 - dbffb598e - 26 August 2025
+### PandwaRF Marauder Basic, PandwaRF Marauder Standard (HW: E4,F,F2)
+* Fixed bug where data was not captured when two frequencies were configured
+### PandwaRF Marauder Ultimate (HW: E4,F,F2)
+* Fixed issue where the blue LED remained ON when stealth mode was activated
+* Fixed bug where data was not captured when two frequencies were configured
+
+
+## 0.17.1 - a8af1ed6d - 09 July 2025
+### PandwaRF Big, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2)
+* Improve battery level accuracy
+* Fix setting custom battery capacity
+* Add new feature factory reset
+* Bug fix Auto Power Off
+* Bug fix device reboot during transmission
+### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: E4,F,F2)
+* Improve battery level accuracy
+* Fix setting custom battery capacity
+* Add new feature factory reset
+* Bug fix Auto Power Off
+
+
+## 0.17.0 - 3558c7061 - 24 June 2025
+### PandwaRF Big, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2)
+* Improve battery level accuracy
+* Fix setting custom battery capacity
+* Add new feature factory reset
+* Bug fix Auto Power Off
+* Bug fix device reboot during transmission
+### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: E4,F,F2)
+* Improve battery level accuracy
+* Fix setting custom battery capacity
+* Add new feature factory reset
+* Bug fix Auto Power Off
+
+
+## 0.16.2 - 88d76e020 - 10 March 2025
+### PandwaRF Big, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2)
+* Fix LED bugs
+* Fix battery level percentage
+### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: E4,F,F2)
+* Fix LED bugs
+* Fix battery level percentage
+
+
+## 0.16.1 - e20b4adb2 - 03 March 2025
+### PandwaRF Big, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2)
+* Fix orange LED turning off when charging is complete
+* Add a new feature to notify the application about battery charging status
+### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: E4,F,F2)
+* Fix orange LED turning off when charging is complete
+* Add a new feature to notify the application about battery charging status
+
+
+## 0.16.0 - a1aefd6b5 - 07 January 2025
+### PandwaRF Big, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2)
+* Fix battery percentage level
+* Fix loss of bonding keys after updates
+### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: E4,F,F2)
+* Fix battery percentage level
+* Fix loss of bonding keys after updates
+
+
+## 0.15.0 - 3bced7189 - 04 July 2024
+### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: 4A)
+* Support for a new feature limit the number of sectors per capture
+
+
+## 0.14.0 - b53e61c18 - 19 June 2024
+### PandwaRF Big (HW: D,DE,E,E4,F,F2)
+* Support to request current RF status
+### PandwaRF Marauder Basic, PandwaRF Marauder Standard (HW: E4,F,F2)
+* Improvement in the storage of data captured in the sectors
+* Support to request current RF status
+* Improvements for asynchronous capture
+### PandwaRF Marauder Ultimate (HW: E4,F,F2)
+* Improvement in the storage of data captured in the sectors
+* Support to request current RF status
+* Improvements for asynchronous capture
+* Fix blue LED blinking when stealth mode is activated
+### PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2)
+* Extend the size of data that can be associated with a button
+* Support to request current RF status
+* Improvements for asynchronous capture
+
+
+## 0.13.16 - 00b105d31 - 27 February 2024
+### PandwaRF Big (HW: D,DE,E,E4,F,F2)
+* Disable buttons when connected via Bluetooth
+* Fix advertising whitelist bypass that remains infinite when activated
+* Restart advertising to fast upon button press
+* Fix a bug in the transmission of data assigned to a button
+### PandwaRF Marauder Basic, PandwaRF Marauder Standard (HW: E4,F,F2)
+* Disable buttons when connected via Bluetooth
+* Fix advertising whitelist bypass that remains infinite when activated
+* Fix crash when all sectors are full
+* Restart advertising to fast upon button press
+* Fix incomplete transmission when transmitting asynchronous captured sectors
+* Fix bug on polarity of asynchronous capture pulses
+### PandwaRF Marauder Ultimate (HW: E4,F,F2)
+* Disable buttons when connected via Bluetooth
+* Fix advertising whitelist bypass that remains infinite when activated
+* Fix crash when all sectors are full
+* Restart advertising to fast upon button press
+* Add RSSI RX threshold feature for Ultimate
+* Fix incomplete transmission when transmitting asynchronous captured sectors
+* Fix bug on polarity of asynchronous capture pulses
+### PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2)
+* Disable buttons when connected via Bluetooth
+* Fix advertising whitelist bypass that remains infinite when activated
+* Restart advertising to fast upon button press
+* Fix a bug in the transmission of data assigned to a button
+* Fix bug on polarity of asynchronous capture pulses
+
+
+## 0.13.15 - 4a4cd6f48 - 17 January 2024
+### PandwaRF Big, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2)
+* Fix blue LED remains on after disconnection
+### PandwaRF Marauder Basic, PandwaRF Marauder Standard (HW: E4,F,F2)
+* Fix blue LED remains on after disconnection
+* Fix the number of sectors available
+* Fix failure of asynchronous ongoing RX capture when dongle is restarted
+* Fix transmission sector failure for asynchronous data
+### PandwaRF Marauder Ultimate (HW: E4,F,F2)
+* Fix blue LED remains on after disconnection
+* Fix the number of sectors available
+* Fix failure of asynchronous ongoing RX capture when dongle is restarted
+* Fix transmission sector failure for asynchronous data
+* Increase the number of capture sectors to 2016 for Ultimate
+
+
+## 0.13.14 - f692298da - 21 November 2023
+### PandwaRF Big (HW: D,DE,E,E4,F,F2)
+* Fix LED issues
+* Fix data loss when entering rfcat
+### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2)
+* Fix LED issues
+* Fix data loss when entering rfcat
+* Fix data loss when USB is plugged in
+
+
+## 0.13.13 - 0b5f51ea6 - 04 September 2023
+### PandwaRF Big, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2)
+* RSSI Threshold: Add a new rfcat msg to set the freqfinder and RX threshold
+* Fix CC1111 non-response when USB is plugged in
+* Add configurable USB wakeup policy
+### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: F,F2)
+* Add configurable USB wakeup policy
+
+
+## 0.13.12 - b5e64488d - 25 August 2023
+### PandwaRF Big, PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2)
+* Fix device disconnection when no battery present
+
+
+## 0.13.11 - 4992b320b - 23 August 2023
+### PandwaRF Big, PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2)
+* SW4: toggle red/blue LED when long press button
+* fix Nordic restart when shutdown & Events not detected when USB is plugged
+
+
+## 0.13.10 - 3c9e3f6c3 - 08 August 2023
+### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: 4A)
+* Async: pulseWidths buffers now allocated from the heap
+* Fix wrong storage of async pulses buffer in SPI memory sector
+### PandwaRF Rogue Pro (HW: 4A)
+* Async: If buffers full, restart capture only when new RF packet detected
+* Async: If GPIOTE Async event missed, switch buffer to not affect new data polarity
+* Use 4x120 dynamic async buffers instead of 2x240
+* Async: Optimizing timeslot management during asynchronous capture
+* Async: Configure timeslot to not be declined by the softDevice
+* Optimize BLE params configurations modes 2/3/4 for transferring large amounts of data
+* Async: pulseWidths buffers now allocated from the heap
+* Async: split long pulse buffer into smaller RfCat msg
+* Defer timeslot request outside interrupt context
+* enable Optimize for Time for Rogue Async V4 Fab/Prod targets
+* Fix the polarity of the first pulse for the current buffer in async mode
+* Async: Only assert CTS if buffer overflow and Synch mode
+* Configure asynchronous RX event to not miss IRQ (except pulse width less than 10us)
+
+
+## 0.13.9 - 0e21e27be - 10 July 2023
+### PandwaRF Big, PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2)
+* BUS config: add BLE param config update
+* Update GPIOTE driver
+
+
+## 0.13.8 - bc2123896 - 14 April 2023
+### PandwaRF Big, PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2)
+* Fix Loss of data for CC1111 at Nordic startup
+
+
+## 0.13.7 - 47a1f8941 - 08 February 2023
+### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: D,DE,E,E4,F,F2)
+* disable Stealth mode on short press
+* Async RX: fix pulses discarded if pulse width measurement timer times out
+### PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2)
+* Buttons: allow button erase
+* Async RX: Send data to BLE only if there are pulses
+* Async RX: fix pulses discarded if pulse width measurement timer times out
+
+
+## 0.13.6 - 5e176bf8e-dirty - 11 January 2023
+### PandwaRF Big (HW: F2)
+* !!!Do not release!!!
+### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2)
+* !!!Do not release!!!
+
+
+## 0.13.5 - d6fa0fbfb - 29 November 2022
+### PandwaRF Big (HW: D,DE,E,E4,F,F2)
+### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: D,DE,E,E4,F,F2)
+* fix button numbering mismatch between schematics & buttons board
+### PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2)
+* add poss to lock SW buttons
+* enable buttons short push to send SPI data from sector 2,3,4,5
+* fix button numbering mismatch between schematics & buttons board
+
+
+## 0.13.4 - d4b16e573 - 21 October 2022
+### PandwaRF Marauder Basic, PandwaRF Marauder Ultimate (HW: D,DE,E,E4,F,F2)
+* Stealth mode: re-enable BLE adv when button pushed even if already on
+* remove delay computation after Auto TX
+* Async TX: fix last pulse of page missing when pulse durations doesn't complete a full XMIT byte
+* Async: fix data length (sizeof) not fitting on 1 byte
+* Async: fixes for Async data in SPI memory
+* Async: TX Async data using pulse to byte conversion
+* add Async TX flag in CMD_NIC_SETUP_ASYNC_MODE
+* Async TX: fast toggle of green LED when receiving Async pulses
+### PandwaRF Marauder Standard (HW: 4A)
+* Async TX: fix last pulse of page missing when pulse durations doesn't complete a full XMIT byte
+* Stealth mode: re-enable BLE adv when button pushed even if already on
+* remove delay computation after Auto TX
+* Async: fix data length (sizeof) not fitting on 1 byte
+* Async: fixes for Async data in SPI memory
+* Async: TX Async data using pulse to byte conversion
+* add Async TX flag in CMD_NIC_SETUP_ASYNC_MODE
+* Async TX: fast toggle of green LED when receiving Async pulses
+### PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2)
+* Async: fixes
+* add Async TX flag in CMD_NIC_SETUP_ASYNC_MODE
+* Async TX: fast toggle of green LED when receiving Async pulses
+
+
+## 0.13.3 - 9b4919d30 - 30 September 2022
+### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: D,DE,E,E4,F,F2)
+* SPI: dynamically get max/mask info about sectors based on HW Rev and not statically
+* do not transmit sector 0 when pushing button SW4
+* SPI: fix wrong address for SPI Security Registers for Rev. E4/F/F2 Adesto AT25SF321
+* Various SPI fixes
+* Async V4: power on CC1111 before sending SYS_CMD_USB_ENABLE
+* Async: do not send RLE & Infinite mode messages in Async mode
+### PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2)
+* Async: fix wrong check of async flag ongoing when testing for buffer overflow
+* SPI: fix wrong address for SPI Security Registers for Rev. E4/F/F2 Adesto AT25SF321
+* Various SPI fixes
+
 ## 0.12.8 - 19112832c - 27 July 2021 - New shipping version, deployed over OTA
 ### Marauder
 * Bug Fix: Ensure that the CC1111 is not shutdown after sector TX when bluetooth is still connected
