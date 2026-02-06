@@ -13,30 +13,30 @@ Please fill a defect or send us a log if anything fails.
 
 
 ## 0.20.0 - 3fab819b8 - 27 January 2026
-### PandwaRF Big, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2)
+### PandwaRF Big, PandwaRF Rogue Pro (HW: D, DE, E, E4, F, F2, 4A)
 * Fixed an issue where the device could reboot when starting RX capture
 * Improved stability and reliability through enhanced memory handling
-### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: E4,F,F2)
+### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: E4, F, F2, 4A)
 * Fixed an issue where the device could reboot when starting RX capture
 * Improved stability and reliability through enhanced memory handling
 
 
 ## 0.19.0 - 8cb052ea7 - 24 September 2025
-### PandwaRF Big, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2)
+### PandwaRF Big, PandwaRF Rogue Pro (HW: D, DE, E, E4, F, F2, 4A)
 * Fixed DFU failure
-### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: E4,F,F2)
+### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: E4, F, F2, 4A)
 * Fixed DFU failure
 
 
 ## 0.18.0 - 3977e948b - 19 September 2025
-### PandwaRF Big, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2)
+### PandwaRF Big, PandwaRF Rogue Pro (HW: D, DE, E, E4, F, F2, 4A)
 * Fixed CC1111 FW version reporting
 ### PandwaRF Marauder Basic (HW: E4,F,F2)
 * Fixed CC1111 FW version reporting
 * Fixed sector download failure with RX compression
 * Fixed status and sector info read failure
 * Fixed RX empty saved sectors
-### PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: E4,F,F2)
+### PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: E4, F, F2, 4A)
 * Fixed CC1111 FW version reporting
 * Fixed sector download failure with RX compression
 * Fixed status and sector info read failure
@@ -45,21 +45,21 @@ Please fill a defect or send us a log if anything fails.
 
 
 ## 0.17.2 - dbffb598e - 26 August 2025
-### PandwaRF Marauder Basic, PandwaRF Marauder Standard (HW: E4,F,F2)
+### PandwaRF Marauder Basic, PandwaRF Marauder Standard (HW: E4, F, F2, 4A)
 * Fixed bug where data was not captured when two frequencies were configured
-### PandwaRF Marauder Ultimate (HW: E4,F,F2)
+### PandwaRF Marauder Ultimate (HW: E4, F, F2, 4A)
 * Fixed issue where the blue LED remained ON when stealth mode was activated
 * Fixed bug where data was not captured when two frequencies were configured
 
 
 ## 0.17.1 - a8af1ed6d - 09 July 2025
-### PandwaRF Big, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2)
+### PandwaRF Big, PandwaRF Rogue Pro (HW: D, DE, E, E4, F, F2, 4A)
 * Improve battery level accuracy
 * Fix setting custom battery capacity
 * Add new feature factory reset
 * Bug fix Auto Power Off
 * Bug fix device reboot during transmission
-### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: E4,F,F2)
+### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: E4, F, F2, 4A)
 * Improve battery level accuracy
 * Fix setting custom battery capacity
 * Add new feature factory reset
@@ -67,13 +67,13 @@ Please fill a defect or send us a log if anything fails.
 
 
 ## 0.17.0 - 3558c7061 - 24 June 2025
-### PandwaRF Big, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2)
+### PandwaRF Big, PandwaRF Rogue Pro (HW: D, DE, E, E4, F, F2, 4A)
 * Improve battery level accuracy
 * Fix setting custom battery capacity
 * Add new feature factory reset
 * Bug fix Auto Power Off
 * Bug fix device reboot during transmission
-### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: E4,F,F2)
+### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: E4, F, F2, 4A)
 * Improve battery level accuracy
 * Fix setting custom battery capacity
 * Add new feature factory reset
@@ -81,28 +81,28 @@ Please fill a defect or send us a log if anything fails.
 
 
 ## 0.16.2 - 88d76e020 - 10 March 2025
-### PandwaRF Big, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2)
+### PandwaRF Big, PandwaRF Rogue Pro (HW: D, DE, E, E4, F, F2, 4A)
 * Fix LED bugs
 * Fix battery level percentage
-### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: E4,F,F2)
+### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: E4, F, F2, 4A)
 * Fix LED bugs
 * Fix battery level percentage
 
 
 ## 0.16.1 - e20b4adb2 - 03 March 2025
-### PandwaRF Big, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2)
+### PandwaRF Big, PandwaRF Rogue Pro (HW: D, DE, E, E4, F, F2, 4A)
 * Fix orange LED turning off when charging is complete
 * Add a new feature to notify the application about battery charging status
-### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: E4,F,F2)
+### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: E4, F, F2, 4A)
 * Fix orange LED turning off when charging is complete
 * Add a new feature to notify the application about battery charging status
 
 
 ## 0.16.0 - a1aefd6b5 - 07 January 2025
-### PandwaRF Big, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2)
+### PandwaRF Big, PandwaRF Rogue Pro (HW: D, DE, E, E4, F, F2, 4A)
 * Fix battery percentage level
 * Fix loss of bonding keys after updates
-### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: E4,F,F2)
+### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: E4, F, F2, 4A)
 * Fix battery percentage level
 * Fix loss of bonding keys after updates
 
@@ -113,18 +113,18 @@ Please fill a defect or send us a log if anything fails.
 
 
 ## 0.14.0 - b53e61c18 - 19 June 2024
-### PandwaRF Big (HW: D,DE,E,E4,F,F2)
+### PandwaRF Big (HW: D, DE, E, E4, F, F2, 4A)
 * Support to request current RF status
-### PandwaRF Marauder Basic, PandwaRF Marauder Standard (HW: E4,F,F2)
+### PandwaRF Marauder Basic, PandwaRF Marauder Standard (HW: E4, F, F2, 4A)
 * Improvement in the storage of data captured in the sectors
 * Support to request current RF status
 * Improvements for asynchronous capture
-### PandwaRF Marauder Ultimate (HW: E4,F,F2)
+### PandwaRF Marauder Ultimate (HW: E4, F, F2, 4A)
 * Improvement in the storage of data captured in the sectors
 * Support to request current RF status
 * Improvements for asynchronous capture
 * Fix blue LED blinking when stealth mode is activated
-### PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2)
+### PandwaRF Rogue Pro (HW: D, DE, E, E4, F, F2, 4A)
 * Extend the size of data that can be associated with a button
 * Support to request current RF status
 * Improvements for asynchronous capture
