@@ -11,13 +11,14 @@ If you still can't update Nordic BLE FW, please pay attention to bonding warning
 Please also have a look at [Nordic FW update issue](https://github.com/ComThings/PandwaRF/wiki/Android-Fragment-FW-Update#nordic-fw-update-issue), it may solve a FW update issue.
 Please fill a defect or send us a log if anything fails.
 
+
 ## 0.20.0 - 3fab819b8 - 27 January 2026
 ### PandwaRF Big, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2)
-* Fixed DFU failure
+* Fixed an issue where the device could reboot when starting RX capture
+* Improved stability and reliability through enhanced memory handling
 ### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: E4,F,F2)
-* Fixed DFU failure
-
-
+* Fixed an issue where the device could reboot when starting RX capture
+* Improved stability and reliability through enhanced memory handling
 
 
 ## 0.19.0 - 8cb052ea7 - 24 September 2025
