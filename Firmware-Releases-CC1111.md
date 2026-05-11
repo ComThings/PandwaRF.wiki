@@ -4,35 +4,35 @@ In the Android app, if you notice you have a "**Current** CC1111 FW Version" hig
 # CC1111 FW releases
 
 ## 1.9.0 - 8dbf3fab7 - 27 April 2026
-### PandwaRF Big, PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate, PandwaRF Rogue Pro (HW: D,DE,E,E4)
+### PandwaRF Big, PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2,4A)
 * Improved RX capture reliability across different RF parameters
 * Improved RX capture reliability for long ranges
 
 ## 1.8.0 - a3972cf46 - 08 October 2025
-### PandwaRF Big, PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate, PandwaRF Rogue Pro (HW: D,DE,E,E4)
+### PandwaRF Big, PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2,4A)
 * Improved RX capture performance at high data rates
 
 
 ## 1.7.0 - d69077bb5 - 17 September 2025
-### PandwaRF Big, PandwaRF Rogue Pro (HW: D,DE,E,E4)
+### PandwaRF Big, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2,4A)
 * Fixed missing RF activity at 348 MHz
 * Other bug fixes and improvements
 ### PandwaRF Marauder Basic (HW: D,DE,E,E4)
 * Fixed missing RF activity at 348 MHz
 * Fixed dual-frequency RX data capture issue
-### PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: D,DE,E,E4)
+### PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: F,F2,4A)
 * Fixed missing RF activity at 348 MHz
 * Fixed dual-frequency RX data capture issue
 * Added support for dual-frequency capture in Auto sampling rate mode
 
 
 ## 1.6.4 - 7a51d5443 - 26 August 2025
-### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: D,DE,E,E4)
+### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: F,F2,4A)
 * Fixed bug where data was not captured when two frequencies were configured
 
 
 ## 1.6.3 - 10972afe4 - 09 July 2025
-### PandwaRF Big, PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate, PandwaRF Rogue Pro (HW: D,DE,E,E4)
+### PandwaRF Big, PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2,4A)
 * Bug fix communication loss during transmission
 * Bug fix for missing transmitted TX data
 * Bug fix for being stuck in TX state after transmission finished
@@ -40,48 +40,48 @@ In the Android app, if you notice you have a "**Current** CC1111 FW Version" hig
 
 
 ## 1.6.2 - ebd559edf - 30 June 2025
-### PandwaRF Big, PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate, PandwaRF Rogue Pro (HW: D,DE,E,E4)
+### PandwaRF Big, PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2,4A)
 * Bug fix communication loss during transmission
 * Bug fix for missing transmitted TX data
 * Bug fix for being stuck in TX state after transmission finished
 
 
 ## 1.6.1 - c6c9ca521 - 03 January 2025
-### PandwaRF Big, PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate, PandwaRF Rogue Pro (HW: D,DE,E,E4)
+### PandwaRF Big, PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2,4A)
 * Enhance data acquisition at high data rates
 
 
 ## 1.6.0 - abb061714 - 18 December 2024
-### PandwaRF Big, PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate, PandwaRF Rogue Pro (HW: D,DE,E,E4)
+### PandwaRF Big, PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2,4A)
 * Bug fix for transmitting TX data
 
 
 ## 1.5.0 - cbcf17d01 - 19 June 2024
-### PandwaRF Big, PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate, PandwaRF Rogue Pro (HW: D,DE,E,E4)
+### PandwaRF Big, PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2,4A)
 * Support providing current RF status
 
 
 ## 1.4.16 - 87777876d - 26 February 2024
-### PandwaRF Big, PandwaRF Rogue Pro (HW: D,DE,E,E4)
+### PandwaRF Big, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2,4A)
 * Fix a bug in the transmission of data assigned to a button
 
 
 ## 1.4.15 - 3c411a557 - 17 January 2024
-### PandwaRF Big, PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate, PandwaRF Rogue Pro (HW: D,DE,E,E4)
+### PandwaRF Big, PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2,4A)
 * Fix antenna power switch
 
 
 ## 1.4.14 - b583c5317 - 21 November 2023
-### PandwaRF Big (HW: D,DE,E,E4)
+### PandwaRF Big (HW: D,DE,E,E4,F,F2)
 * Fix USB bugs
 * Fix erroneous data sent when waking up
 * Improve synchronous capture
-### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: D,DE,E,E4)
+### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: F,F2,4A)
 * Fix USB bugs
 * Fix erroneous data sent when waking up
 * Improve synchronous capture
 * Improve asynchronous capture
-### PandwaRF Rogue Pro (HW: D,DE,E,E4)
+### PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2,4A)
 * Fix USB bugs
 * Fix erroneous data sent when waking up
 * Fix specAn stop when changing packet interval
@@ -90,28 +90,28 @@ In the Android app, if you notice you have a "**Current** CC1111 FW Version" hig
 
 
 ## 1.4.13 - 021e9f7a9 - 04 September 2023
-### PandwaRF Big, PandwaRF Rogue Pro (HW: D,DE,E,E4)
+### PandwaRF Big, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2,4A)
 * Add a programmable RX threshold for RX and FREQFINDER
 * USB: Update product name string
 * Memory optimization
-### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: D,DE,E,E4)
+### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: F,F2,4A)
 * Memory optimization
 
 
 ## 1.4.12 - 6ba66c43e - 23 August 2023
-### PandwaRF Big, PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate, PandwaRF Rogue Pro (HW: D,DE,E,E4)
+### PandwaRF Big, PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2,4A)
 * Fix UART desynchronization when CC1111 goes to sleep
 
 
 ## 1.4.11 - 159946d6c - 10 July 2023
-### PandwaRF Big, PandwaRF Rogue Pro (HW: D,DE,E,E4)
+### PandwaRF Big, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2,4A)
 * Deactivate Clear Channel Assessment (CCA) in TX
 * Fix duplicate STROBE TX in brute force
 * fix operator precedence issue in IS_BRUTE_FORCE_FORWARD macro
 * CMD_RF_BRUTE_FORCE_STOP: remove data in ACK msg
 * deactivate RX/TX LED when entering TX/RX state
 * BF: fix periodicity of CMD_RF_BRUTE_FORCE_STATUS_UPDATE not the same before and after BLE reconnect
-### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: D,DE,E,E4)
+### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: F,F2,4A)
 * Correction of the setDeviation() function: Wrong algorithm for determining deviation
 * Add a configuration for each frequency range and modulation to avoid capturing noise during synchronous RX
 * Fix CC1111 not responding: CTS is held high when Nordic sends two successive commands on UART
@@ -120,12 +120,12 @@ In the Android app, if you notice you have a "**Current** CC1111 FW Version" hig
 
 
 ## 1.4.10 - b576b1bdb - 17 May 2023
-### PandwaRF Big, PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate, PandwaRF Rogue Pro (HW: D,DE,E,E4)
+### PandwaRF Big, PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2,4A)
 * Fix CC1111 UART desynchronisation causing CC1111 not responding
 
 
 ## 1.4.9 - 88d86e771 - 09 May 2023
-### PandwaRF Big (HW: D,DE,E,E4)
+### PandwaRF Big (HW: D,DE,E,E4,F,F2)
 * set interrupt priority of UART0 lower than DMA
 * Clear UART0 RX Interrupt Flag when starting RX DMA, not on DMA RX ISR
 * fix isCmdValid() not checking the app correctly
@@ -136,7 +136,7 @@ In the Android app, if you notice you have a "**Current** CC1111 FW Version" hig
 
 
 ## 1.4.8 - 5fcc47af1 - 19 January 2023
-### PandwaRF Big, PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate, PandwaRF Rogue Pro (HW: D,DE,E,E4)
+### PandwaRF Big, PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2,4A)
 * fix crash after button short press (TX data)
 
 
