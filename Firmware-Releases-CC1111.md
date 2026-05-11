@@ -3,6 +3,10 @@ In the Android app, if you notice you have a "**Current** CC1111 FW Version" hig
 
 # CC1111 FW releases
 
+## 1.9.0 - 8dbf3fab7 - 27 April 2026
+### PandwaRF Big, PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate, PandwaRF Rogue Pro (HW: D,DE,E,E4)
+* Improved RX capture reliability across different RF parameters
+* Improved RX capture reliability for long ranges
 
 ## 1.8.0 - a3972cf46 - 08 October 2025
 ### PandwaRF Big, PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate, PandwaRF Rogue Pro (HW: D,DE,E,E4)
