@@ -31,8 +31,6 @@
 | [ gollumRfTxSend ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrftxsend)                               |  Send Tx message asynchronously over radio interface                  |
 | [ gollumRfTxSendRepeat ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrftxsendrepeat)                   |  Send Tx message asynchronously over radio interface with repetition               |
 | [ gollumRfXmitAsync ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrfxmitasync-deprecated)              |  (DEPRECATED) Send Tx message asynchronously over radio interface with repetition    
-| [ gollumRfStartRfJamming ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrfstartrfjamming)               |  Sends a single msg to start frequency jamming         |
-| [ gollumRfStopRfJamming ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#gollumrfstoprfjamming)                 |  Sends a single msg to stop frequency jamming          |
 
 # [Reception ](https://github.com/ComThings/PandwaRF/wiki/Developer-JavaScript-Functions-Mapping#reception-1)
 
@@ -507,65 +505,6 @@ Usage:
   gollumRfSetBitRate(rate);
   gollumRfSetMaxPower(0);
   gollumRfXmitAsync(word, 10, 0, 0, 1);
-```
-
--------
-
-## gollumRfStartRfJamming
-Sends a single msg to start frequency jamming 
-
-| Parameters | Type | Role |
-|------------|------|------|
-| baseFreq      | uint32_t  | Base frequency in Hz |
-| datarate        | uint32_t  | Data rate for TX in Hz  |
-| mod        | uint16_t  | Modulation  |
-
-| Return value | Type | Role |
-|--------------|------|------|
-| None       | -  | - |
-
-
-Usage:  
-```
- var baseFreq = 434000000;
- var rate = 25449;
- var mod = 0x30;
-
- gollumPrint("-- Start RF jamming --");
- gollumRfStartRfJamming(baseFreq, rate, mod);
-
- gollumRfSleep(6000000); // in microseconds
-
- gollumRfStopRfJamming();
- gollumPrint("-- Stop RF jamming --");
-```
-
--------
-
-## gollumRfStopRfJamming
-Sends a single msg to stop frequency jamming
-
-| Parameter | Type | Role |
-|--------------|------|------|
-| None       | -  | - |  
-
-| Return value | Type | Role |
-|--------------|------|------|
-| None       | -  | - |
-  
-Usage:  
-```
- var baseFreq = 434000000;
- var rate = 25449;
- var mod = 0x30;
-
- gollumPrint("-- Start RF jamming --");
- gollumRfStartRfJamming(baseFreq, rate, mod);
-
- gollumRfSleep(6000000); // in microseconds
-
- gollumRfStopRfJamming();
- gollumPrint("-- Stop RF jamming --");
 ```
 
 -------
