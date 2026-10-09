@@ -3,10 +3,23 @@ In the Android app, if you notice you have a "**Current** CC1111 FW Version" hig
 
 # CC1111 FW releases
 
+## 1.11.0 - a9510274c52c - 6 October 2026
+### PandwaRF Big, PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2,4A)
+* Fixed bugs where some RF data was not handled in TX mode
+* Fixed the commit ID length
+
+
+## 1.10.0 - 1edd035a79 - 16 September 2026
+### PandwaRF Big, PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2,4A)
+* Fixed undesired asynchronous pulse received when starting RX activity
+* Fixed lost messages when leaving low power mode
+
+
 ## 1.9.0 - 8dbf3fab7 - 27 April 2026
 ### PandwaRF Big, PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2,4A)
 * Improved RX capture reliability across different RF parameters
 * Improved RX capture reliability for long ranges
+
 
 ## 1.8.0 - a3972cf46 - 08 October 2025
 ### PandwaRF Big, PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate, PandwaRF Rogue Pro (HW: D,DE,E,E4,F,F2,4A)
