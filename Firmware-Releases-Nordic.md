@@ -11,6 +11,23 @@ If you still can't update Nordic BLE FW, please pay attention to bonding warning
 Please also have a look at [Nordic FW update issue](https://github.com/ComThings/PandwaRF/wiki/Android-Fragment-FW-Update#nordic-fw-update-issue), it may solve a FW update issue.
 Please fill a defect or send us a log if anything fails.
 
+## 0.23.0 - 3b6880fd6a08 - 6 October 2026
+### PandwaRF Big, PandwaRF Rogue Pro (HW: D, DE, E, E4, F, F2, 4A)
+* Fixed the commit ID length
+### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: E4, F, F2, 4A)
+* Fixed the commit ID length
+
+
+## 0.22.0 - d8bdde87e7 - 16 September 2026
+### PandwaRF Big, PandwaRF Rogue Pro (HW: D, DE, E, E4, F, F2, 4A)
+* Fixed CC1111 sometimes staying on instead of shutting down
+* Fixed CC1111 sometimes failing to respond
+### PandwaRF Marauder Basic, PandwaRF Marauder Standard, PandwaRF Marauder Ultimate (HW: E4, F, F2, 4A)
+* Fixed asynchronous RX pulse measurement overflow
+* Fixed CC1111 sometimes staying on instead of shutting down
+* Fixed CC1111 sometimes failing to respond
+
+
 ## 0.21.1 - 7fb7e0778 - 11 May 2026
 ### PandwaRF Big, PandwaRF Rogue Pro (HW: D, DE, E, E4, F, F2, 4A)
 * Fixed missing data during asynchronous RX mode
