@@ -22,4 +22,4 @@ It can connect to an Android smartphone via BLE or USB, and to Linux via USB. Ba
   <img src='https://github.com/ComThings/PandwaRF/blob/master/resources/google-play-badge.png' border='0' alt='PandwaRF Google Play Badge' width="200"/>
 </a>
 
-**Warning:** This wiki is currently under construction. Please be patient and feel free to reach out if something is missing.
+**Note:** This wiki is constantly evolving. Please be patient and feel free to reach out if something is missing.
