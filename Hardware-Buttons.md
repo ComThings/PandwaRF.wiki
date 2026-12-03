@@ -67,6 +67,18 @@ V4 models have externally accessible buttons:
 | Button 4 + Reset     | Enter Recovery Mode                                | Enter Recovery Mode                      |
 | Button 1 + 3 + Reset | Factory Reset                                      | Factory Reset                            |
 
+## 3. Big
+
+| Button Action        | Short Press                                            | Long Press (>2s)                         |
+|----------------------|--------------------------------------------------------|------------------------------------------|
+| Button SW1           | Transmit saved config + Reset advertising to fast      | Shutdown                                 |
+| Button SW2           | Transmit saved config + Reset advertising to fast      | Whitelist Bypass Mode                    |
+| Button SW3           | Transmit saved config + Reset advertising to fast      | Clear bonding & stop RF activity         |
+| Button SW4           | Transmit saved config + Reset advertising to fast      | —                                        |
+| Buton SW5            | Reset                                                  | Reset                                    |
+| Button 4 + Reset     | Enter Recovery Mode                                    | Enter Recovery Mode                      |
+| hold SW1 + SW3 and press SW5 | Factory Reset                                  | Factory Reset                            |
+
 ## 3. Rogue Pro
 
 | Button Action        | Short Press                                            | Long Press (>2s)                         |
